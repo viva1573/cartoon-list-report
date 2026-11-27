@@ -1,0 +1,97 @@
+{
+  "label_probs": {
+    "live_action": 0,
+    "ai_video": 0.08,
+    "avatar": 0,
+    "cg_3d": 0.82,
+    "code_render": 0.02,
+    "screen_capture": 0,
+    "still_motion": 0.03,
+    "static_hold": 0.02,
+    "anim_2d": 0.03,
+    "stop_motion": 0,
+    "film_footage": 0
+  },
+  "image_source": "graphic",
+  "evidence": [
+    "画面主体为无描边圆润卡通3D角色（橙黄鹿角生物、蓝紫 Barbapapa 风格角色）在红黄环形跑道上奔跑，几何干净、材质平滑、光影一致无传感器噪声",
+    "中心叠加竖版 Barbapapa 封面卡（BARBAPAPA 新巴巴爸爸 + 角色群像插画），后期合成卡片，边缘清晰",
+    "时间轴多帧显示角色持续位移与姿态变化，非 Ken Burns 静图推拉；无手指/肢体形变沸腾、无文字乱码",
+    "背景管道/栏杆/圆形场地为规则 3D 场景建模，parallax 弱、运镜近似固定跟主体",
+    "确定性信号 graphic_score 低但 vector_fill=0、几何稳定更符合传统 CG 儿童动画而非 AI 视频"
+  ],
+  "generator_guess": "Blender/C4D 或同类儿童向 3D 动画管线 + 后期合成封面卡（剪映/AE）",
+  "description": "横屏儿童 3D 动画镜头：橙黄色带鹿角的圆润卡通角色背对镜头沿红黄相间环形跑道向右前方奔跑，手持书本状物体；背景为室内游乐/竞技场（金属管道、栏杆、圆形场地）。画面中心后期叠加大尺寸竖版 Barbapapa《新巴巴爸爸》封面插画卡，下方有中文字幕「想象力丰富」与英文 imaginative。景别中全景，机位近似固定略跟跑，柔和漫射主光。",
+  "shot_size": "中景",
+  "camera_move": "固定",
+  "style": "无描边 3D CG 卡通渲染、圆润软体角色次表面/塑料感平滑材质、柔光漫射低反差、轻微景深与背景虚化、儿童向明亮高饱和",
+  "overlay_text": [
+    "想象力丰富",
+    "imaginative",
+    "6巴巴爸爸（部分帧）"
+  ],
+  "aspects": {
+    "framing": {
+      "shot_size": "中景",
+      "camera_angle": "平视",
+      "composition": "主体偏左奔跑、中心大卡片叠压，横屏"
+    },
+    "camera": {
+      "camera_support": "三脚架/支架固定",
+      "lens": "无法判断",
+      "speed": "正常"
+    },
+    "lighting": {
+      "location": "室内；白天；卡通游乐/环形跑道场馆",
+      "key_light": "不适用（CG 场景光）",
+      "light_quality": "柔光",
+      "fill_light": "不适用",
+      "rim_light": "不适用",
+      "catchlight": "不适用",
+      "practicals": "不适用",
+      "color_temp": "暖",
+      "lighting_setup": "不适用"
+    },
+    "grade": {
+      "color_grade": "高饱和儿童卡通明快调，红黄跑道与暖色角色"
+    }
+  },
+  "material_origin": "rendered",
+  "embedded_assets": [
+    {
+      "kind": "ai_image",
+      "description": "中心竖版 Barbapapa 新巴巴爸爸封面插画卡（角色群像+标题），后期叠在 3D 动画上",
+      "is_real_material": false
+    },
+    {
+      "kind": "logo",
+      "description": "封面卡上的 BARBAPAPA 品牌字标与中文标题",
+      "is_real_material": false
+    }
+  ],
+  "ai_edits": [],
+  "performance": {
+    "who": "橙黄鹿角卡通角色",
+    "emotion": "开心",
+    "intensity": "mid",
+    "face": "侧脸可见圆眼张大、嘴角上扬",
+    "body": "全身沿跑道向前跑，四肢摆动，手持书本",
+    "arc": [],
+    "voice": "",
+    "key": false,
+    "move": "",
+    "movers": 0,
+    "full_body": null,
+    "backdrop": "",
+    "en": "round eyes open, mouth corners up; runs forward along track holding a book"
+  },
+  "replication": {
+    "image_prompt": "儿童向无描边 3D CG 卡通中景，平视横屏：橙黄色圆润软体鹿角角色背对镜头略侧，在红黄相间环形跑道上奔跑，右手持棕色书本；背景室内游乐场金属管道与栏杆、圆形场地，柔光漫射暖色高饱和，轻微背景虚化，材质平滑塑料感无黑色线稿描边",
+    "video_prompt": "固定机位中景，橙黄鹿角圆润 3D 卡通角色沿红黄环形跑道持续向前跑，四肢自然摆动，手持书本，核心朝向与跑姿锚定，背景管道栏杆轻微视差；中心始终叠竖版 Barbapapa 封面卡与底部字幕「想象力丰富」「imaginative」；无大幅转身或停步，儿童向明亮柔光",
+    "video_prompt_en": "Locked-off medium shot, orange-yellow round antlered 3D cartoon character runs forward along red-yellow ring track, limbs pumping, holding a book, pose and facing anchored; slight parallax on pipes and rails; centered Barbapapa cover card and bottom subtitles remain; bright soft children's CG lighting",
+    "motion_prompt": "角色沿跑道继续向前跑，四肢循环摆动，手持书本，结束仍在跑；机位固定，背景轻微视差",
+    "motion_prompt_en": "character keeps running forward on the track with looping limb motion, book in hand, ends still running; camera locked, slight background parallax"
+  },
+  "_model": "grok-4.5",
+  "_seconds": 17.5
+}

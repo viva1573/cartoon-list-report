@@ -1,0 +1,4479 @@
+{
+  "text": [
+    {
+      "id": "text_001",
+      "kind": "label",
+      "kind_zh": "文字标注",
+      "t0": 0.0,
+      "t1": 0.6,
+      "text": "动画片黑榜",
+      "lines": [
+        "动画片黑榜"
+      ],
+      "bbox": [
+        0.3641,
+        0.7014,
+        0.2671,
+        0.1153
+      ],
+      "style": {
+        "fill_name": "黑",
+        "fill": "#020504",
+        "stroke_name": "白",
+        "stroke": "#f3fbf9",
+        "stroke_ratio": 0.028,
+        "weight": 0.099
+      },
+      "style_zh": "黑字、白描边、字高 10.8%（约 117px）",
+      "anim_in": null,
+      "anim_out": {
+        "kind": "cut_out",
+        "kind_zh": "直接消失"
+      },
+      "mid_motion": null,
+      "follows": null,
+      "part_of_picture": false,
+      "anchor": null,
+      "persistent": null
+    },
+    {
+      "id": "text_003",
+      "kind": "label",
+      "kind_zh": "文字标注",
+      "t0": 0.9,
+      "t1": 1.5,
+      "text": "建议不看",
+      "lines": [
+        "建议不看"
+      ],
+      "bbox": [
+        0.3906,
+        0.7042,
+        0.2164,
+        0.1222
+      ],
+      "style": {
+        "fill_name": "黑",
+        "fill": "#060304",
+        "stroke_name": "白",
+        "stroke": "#faf9f7",
+        "stroke_ratio": 0.026,
+        "weight": 0.093
+      },
+      "style_zh": "黑字、白描边、字高 12.2%（约 132px）",
+      "anim_in": {
+        "kind": "cut",
+        "kind_zh": "直接出现"
+      },
+      "anim_out": {
+        "kind": "cut_out",
+        "kind_zh": "直接消失"
+      },
+      "mid_motion": null,
+      "follows": null,
+      "part_of_picture": false,
+      "anchor": null,
+      "persistent": null
+    },
+    {
+      "id": "text_004",
+      "kind": "subtitle",
+      "kind_zh": "字幕",
+      "t0": 0.9,
+      "t1": 1.5,
+      "text": "It is recommended not to look at it.",
+      "lines": [
+        "It is recommended not to look at it."
+      ],
+      "bbox": [
+        0.3016,
+        0.8722,
+        0.3922,
+        0.0667
+      ],
+      "style": {
+        "fill_name": "黑",
+        "fill": "#0b0809",
+        "stroke_name": "白",
+        "stroke": "#f3ede8",
+        "stroke_ratio": 0.028,
+        "weight": 0.08
+      },
+      "style_zh": "黑字、白描边、字高 6.7%（约 72px）",
+      "anim_in": {
+        "kind": "cut",
+        "kind_zh": "直接出现"
+      },
+      "anim_out": null,
+      "mid_motion": null,
+      "follows": null,
+      "part_of_picture": false,
+      "anchor": null,
+      "persistent": null
+    },
+    {
+      "id": "text_005",
+      "kind": "huazi",
+      "kind_zh": "花字",
+      "t0": 1.5,
+      "t1": 1.6,
+      "text": "赶汪队立大功",
+      "lines": [
+        "赶汪队立大功"
+      ],
+      "bbox": [
+        0.432,
+        0.5542,
+        0.1289,
+        0.0792
+      ],
+      "style": {
+        "fill_name": "蓝",
+        "fill": "#5084a5",
+        "stroke_name": "白",
+        "stroke": "#e1dfe1",
+        "stroke_ratio": 0.032,
+        "multicolor": true,
+        "highlight_name": "黄",
+        "weight": 0.096
+      },
+      "style_zh": "蓝字、白描边、关键词黄色高亮、字高 7.9%（约 86px）",
+      "anim_in": {
+        "kind": "cut",
+        "kind_zh": "直接出现"
+      },
+      "anim_out": {
+        "kind": "cut_out",
+        "kind_zh": "直接消失"
+      },
+      "mid_motion": null,
+      "follows": null,
+      "part_of_picture": false,
+      "anchor": null,
+      "persistent": null
+    },
+    {
+      "id": "text_006",
+      "kind": "label",
+      "kind_zh": "文字标注",
+      "t0": 1.5,
+      "t1": 2.1,
+      "text": "汪汪队",
+      "lines": [
+        "汪汪队"
+      ],
+      "bbox": [
+        0.4398,
+        0.7028,
+        0.1673,
+        0.1097
+      ],
+      "style": {
+        "fill_name": "黑",
+        "fill": "#0d0e10",
+        "stroke_name": "白",
+        "stroke": "#f3f7f8",
+        "stroke_ratio": 0.038,
+        "weight": 0.104
+      },
+      "style_zh": "黑字、白描边、字高 10.3%（约 111px）",
+      "anim_in": null,
+      "anim_out": {
+        "kind": "cut_out",
+        "kind_zh": "直接消失"
+      },
+      "mid_motion": null,
+      "follows": null,
+      "part_of_picture": false,
+      "anchor": null,
+      "persistent": null
+    },
+    {
+      "id": "text_007",
+      "kind": "label",
+      "kind_zh": "文字标注",
+      "t0": 1.5,
+      "t1": 1.6,
+      "text": "第二季",
+      "lines": [
+        "第二季"
+      ],
+      "bbox": [
+        0.4648,
+        0.8042,
+        0.0539,
+        0.0417
+      ],
+      "style": {
+        "fill_name": "灰",
+        "fill": "#7b6a57",
+        "stroke_name": "蓝",
+        "stroke": "#4c3f82",
+        "stroke_ratio": 0.056,
+        "multicolor": true,
+        "highlight_name": "蓝",
+        "weight": 0.064
+      },
+      "style_zh": "灰字、蓝描边、关键词蓝色高亮、字高 4.2%（约 45px）",
+      "anim_in": {
+        "kind": "cut",
+        "kind_zh": "直接出现"
+      },
+      "anim_out": {
+        "kind": "cut_out",
+        "kind_zh": "直接消失"
+      },
+      "mid_motion": null,
+      "follows": null,
+      "part_of_picture": false,
+      "anchor": null,
+      "persistent": null
+    },
+    {
+      "id": "text_009",
+      "kind": "label",
+      "kind_zh": "文字标注",
+      "t0": 2.0,
+      "t1": 4.5,
+      "text": "赶汪队立大功",
+      "lines": [
+        "赶汪队立大功"
+      ],
+      "bbox": [
+        0.4312,
+        0.3556,
+        0.1312,
+        0.0847
+      ],
+      "style": {
+        "fill_name": "蓝",
+        "fill": "#4e88aa",
+        "stroke_name": "白",
+        "stroke": "#e7e9ec",
+        "stroke_ratio": 0.03,
+        "multicolor": true,
+        "highlight_name": "红",
+        "weight": 0.09
+      },
+      "style_zh": "蓝字、白描边、关键词红色高亮、字高 8.5%（约 91px）",
+      "anim_in": {
+        "kind": "cut",
+        "kind_zh": "直接出现"
+      },
+      "anim_out": null,
+      "mid_motion": null,
+      "follows": null,
+      "part_of_picture": false,
+      "anchor": null,
+      "persistent": null
+    },
+    {
+      "id": "text_011",
+      "kind": "label",
+      "kind_zh": "文字标注",
+      "t0": 2.0,
+      "t1": 3.1,
+      "text": "PATROL",
+      "lines": [
+        "PATROL"
+      ],
+      "bbox": [
+        0.4523,
+        0.5472,
+        0.0875,
+        0.0458
+      ],
+      "style": {
+        "fill_name": "蓝",
+        "fill": "#4987b3",
+        "box": true,
+        "box_name": "白",
+        "box_color": "#fffefc",
+        "weight": 0.155
+      },
+      "style_zh": "蓝字、白底框、字高 4.2%（约 45px）",
+      "anim_in": {
+        "kind": "cut",
+        "kind_zh": "直接出现"
+      },
+      "anim_out": {
+        "kind": "cut_out",
+        "kind_zh": "直接消失"
+      },
+      "mid_motion": null,
+      "follows": null,
+      "part_of_picture": false,
+      "anchor": null,
+      "persistent": null
+    },
+    {
+      "id": "text_012",
+      "kind": "label",
+      "kind_zh": "文字标注",
+      "t0": 2.0,
+      "t1": 4.6,
+      "text": "第二季",
+      "lines": [
+        "第二季"
+      ],
+      "bbox": [
+        0.4664,
+        0.6111,
+        0.0484,
+        0.0375
+      ],
+      "style": {
+        "fill_name": "黄",
+        "fill": "#d8d9b7",
+        "stroke_name": "蓝",
+        "stroke": "#453985",
+        "stroke_ratio": 0.08,
+        "multicolor": true,
+        "highlight_name": "灰",
+        "weight": 0.072
+      },
+      "style_zh": "黄字、蓝描边、关键词灰色高亮、字高 3.8%（约 40px）",
+      "anim_in": {
+        "kind": "cut",
+        "kind_zh": "直接出现"
+      },
+      "anim_out": null,
+      "mid_motion": null,
+      "follows": null,
+      "part_of_picture": false,
+      "anchor": null,
+      "persistent": null
+    },
+    {
+      "id": "text_013",
+      "kind": "label",
+      "kind_zh": "文字标注",
+      "t0": 2.5,
+      "t1": 2.6,
+      "text": "AW",
+      "lines": [
+        "AW"
+      ],
+      "bbox": [
+        0.4586,
+        0.4278,
+        0.0891,
+        0.1111
+      ],
+      "style": {
+        "fill_name": "蓝",
+        "fill": "#34546d",
+        "multicolor": true,
+        "highlight_name": "红",
+        "weight": 0.048
+      },
+      "style_zh": "蓝字、关键词红色高亮、字高 11.1%（约 120px）",
+      "anim_in": null,
+      "anim_out": {
+        "kind": "cut_out",
+        "kind_zh": "直接消失"
+      },
+      "mid_motion": null,
+      "follows": null,
+      "part_of_picture": false,
+      "anchor": null,
+      "persistent": null
+    },
+    {
+      "id": "text_017",
+      "kind": "huazi",
+      "kind_zh": "花字",
+      "t0": 3.5,
+      "t1": 4.1,
+      "text": "ROI",
+      "lines": [
+        "ROI"
+      ],
+      "bbox": [
+        0.4961,
+        0.5583,
+        0.0383,
+        0.025
+      ],
+      "style": {
+        "fill_name": "蓝",
+        "fill": "#4078a4",
+        "box": true,
+        "box_name": "白",
+        "box_color": "#fdfdfd",
+        "gradient": true,
+        "weight": 0.212
+      },
+      "style_zh": "蓝字、白底框、渐变、粗体、字高 2.5%（约 27px）",
+      "anim_in": null,
+      "anim_out": null,
+      "mid_motion": null,
+      "follows": null,
+      "part_of_picture": false,
+      "anchor": {
+        "line": "text_019",
+        "text": "It's easy to disrupt concentration.",
+        "rel": "during",
+        "dt": 0.0,
+        "word": null
+      },
+      "persistent": null
+    },
+    {
+      "id": "text_018",
+      "kind": "label",
+      "kind_zh": "文字标注",
+      "t0": 3.5,
+      "t1": 4.5,
+      "text": "容易破坏专注力",
+      "lines": [
+        "容易破坏专注力"
+      ],
+      "bbox": [
+        0.3172,
+        0.7111,
+        0.3617,
+        0.1028
+      ],
+      "style": {
+        "fill_name": "黑",
+        "fill": "#000204",
+        "stroke_name": "白",
+        "stroke": "#f6fafb",
+        "stroke_ratio": 0.035,
+        "weight": 0.103
+      },
+      "style_zh": "黑字、白描边、字高 10.3%（约 111px）",
+      "anim_in": {
+        "kind": "fade",
+        "kind_zh": "淡入"
+      },
+      "anim_out": {
+        "kind": "fade_out",
+        "kind_zh": "淡出"
+      },
+      "mid_motion": null,
+      "follows": null,
+      "part_of_picture": false,
+      "anchor": null,
+      "persistent": null
+    },
+    {
+      "id": "text_019",
+      "kind": "subtitle",
+      "kind_zh": "字幕",
+      "t0": 3.5,
+      "t1": 4.3,
+      "text": "It's easy to disrupt concentration.",
+      "lines": [
+        "It's easy to disrupt concentration."
+      ],
+      "bbox": [
+        0.3133,
+        0.8792,
+        0.3742,
+        0.0528
+      ],
+      "style": {
+        "fill_name": "黑",
+        "fill": "#030c07",
+        "stroke_name": "白",
+        "stroke": "#d7efe3",
+        "stroke_ratio": 0.043,
+        "weight": 0.105
+      },
+      "style_zh": "黑字、白描边、字高 5.1%（约 55px）",
+      "anim_in": {
+        "kind": "cut",
+        "kind_zh": "直接出现"
+      },
+      "anim_out": {
+        "kind": "slide_out",
+        "kind_zh": "滑出"
+      },
+      "mid_motion": null,
+      "follows": null,
+      "part_of_picture": false,
+      "anchor": null,
+      "persistent": null
+    },
+    {
+      "id": "text_021",
+      "kind": "subtitle",
+      "kind_zh": "字幕",
+      "t0": 4.5,
+      "t1": 8.5,
+      "text": "小猪佩奇",
+      "lines": [
+        "小猪佩奇"
+      ],
+      "bbox": [
+        0.3992,
+        0.2333,
+        0.1516,
+        0.0708
+      ],
+      "style": {
+        "fill_name": "粉",
+        "fill": "#ba92ba",
+        "weight": 0.109
+      },
+      "style_zh": "粉字、字高 4.2%（约 45px）",
+      "anim_in": {
+        "kind": "pop",
+        "kind_zh": "缩放弹出"
+      },
+      "anim_out": {
+        "kind": "cut_out",
+        "kind_zh": "直接消失"
+      },
+      "mid_motion": null,
+      "follows": null,
+      "part_of_picture": false,
+      "anchor": null,
+      "persistent": null
+    },
+    {
+      "id": "text_023",
+      "kind": "label",
+      "kind_zh": "文字标注",
+      "t0": 4.5,
+      "t1": 6.0,
+      "text": "2小猪佩奇",
+      "lines": [
+        "2小猪佩奇"
+      ],
+      "bbox": [
+        0.375,
+        0.6903,
+        0.2477,
+        0.125
+      ],
+      "style": {
+        "fill_name": "黑",
+        "fill": "#76ae72",
+        "stroke_name": "白",
+        "stroke": "#f6faf7",
+        "stroke_ratio": 0.031,
+        "weight": 0.102
+      },
+      "style_zh": "黑字、白描边、字高 10.5%（约 113px）",
+      "anim_in": null,
+      "anim_out": {
+        "kind": "cut_out",
+        "kind_zh": "直接消失"
+      },
+      "mid_motion": null,
+      "follows": true,
+      "part_of_picture": false,
+      "anchor": null,
+      "persistent": null
+    },
+    {
+      "id": "text_025",
+      "kind": "label",
+      "kind_zh": "文字标注",
+      "t0": 6.0,
+      "t1": 6.9,
+      "text": "消极情节多",
+      "lines": [
+        "消极情节多"
+      ],
+      "bbox": [
+        0.3664,
+        0.7056,
+        0.2633,
+        0.1111
+      ],
+      "style": {
+        "fill_name": "黑",
+        "fill": "#040404",
+        "stroke_name": "白",
+        "stroke": "#fafcfa",
+        "stroke_ratio": 0.028,
+        "weight": 0.096
+      },
+      "style_zh": "黑字、白描边、字高 11.0%（约 119px）",
+      "anim_in": null,
+      "anim_out": {
+        "kind": "cut_out",
+        "kind_zh": "直接消失"
+      },
+      "mid_motion": null,
+      "follows": null,
+      "part_of_picture": false,
+      "anchor": null,
+      "persistent": null
+    },
+    {
+      "id": "text_026",
+      "kind": "subtitle",
+      "kind_zh": "字幕",
+      "t0": 6.0,
+      "t1": 6.9,
+      "text": "More negative episodes",
+      "lines": [
+        "More negative episodes"
+      ],
+      "bbox": [
+        0.3672,
+        0.8764,
+        0.2664,
+        0.0569
+      ],
+      "style": {
+        "fill_name": "黑",
+        "fill": "#030c07",
+        "stroke_name": "白",
+        "stroke": "#d7efe3",
+        "stroke_ratio": 0.043,
+        "weight": 0.093
+      },
+      "style_zh": "黑字、白描边、字高 5.7%（约 61px）",
+      "anim_in": null,
+      "anim_out": null,
+      "mid_motion": null,
+      "follows": null,
+      "part_of_picture": false,
+      "anchor": null,
+      "persistent": null
+    },
+    {
+      "id": "text_027",
+      "kind": "label",
+      "kind_zh": "文字标注",
+      "t0": 7.0,
+      "t1": 7.1,
+      "text": "容易学坏",
+      "lines": [
+        "容易学坏"
+      ],
+      "bbox": [
+        0.393,
+        0.7083,
+        0.2164,
+        0.1056
+      ],
+      "style": {
+        "fill_name": "黑",
+        "fill": "#020305",
+        "stroke_name": "白",
+        "stroke": "#f8fbfa",
+        "stroke_ratio": 0.03,
+        "weight": 0.101
+      },
+      "style_zh": "黑字、白描边、字高 10.6%（约 114px）",
+      "anim_in": {
+        "kind": "cut",
+        "kind_zh": "直接出现"
+      },
+      "anim_out": {
+        "kind": "cut_out",
+        "kind_zh": "直接消失"
+      },
+      "mid_motion": null,
+      "follows": null,
+      "part_of_picture": false,
+      "anchor": null,
+      "persistent": null
+    },
+    {
+      "id": "text_028",
+      "kind": "subtitle",
+      "kind_zh": "字幕",
+      "t0": 6.9,
+      "t1": 7.2,
+      "text": "easy to learn bad",
+      "lines": [
+        "easy to learn bad"
+      ],
+      "bbox": [
+        0.4031,
+        0.8778,
+        0.1938,
+        0.0528
+      ],
+      "style": {
+        "fill_name": "黑",
+        "fill": "#030c07",
+        "stroke_name": "白",
+        "stroke": "#d7efe3",
+        "stroke_ratio": 0.043,
+        "weight": 0.072
+      },
+      "style_zh": "黑字、白描边、字高 5.3%（约 57px）",
+      "anim_in": null,
+      "anim_out": {
+        "kind": "fade_out",
+        "kind_zh": "淡出"
+      },
+      "mid_motion": null,
+      "follows": null,
+      "part_of_picture": false,
+      "anchor": null,
+      "persistent": null
+    },
+    {
+      "id": "text_029",
+      "kind": "label",
+      "kind_zh": "文字标注",
+      "t0": 7.5,
+      "t1": 8.5,
+      "text": "脾气变差",
+      "lines": [
+        "脾气变差"
+      ],
+      "bbox": [
+        0.3898,
+        0.6986,
+        0.2172,
+        0.1222
+      ],
+      "style": {
+        "fill_name": "黑",
+        "fill": "#030606",
+        "stroke_name": "白",
+        "stroke": "#f6fcfa",
+        "stroke_ratio": 0.026,
+        "weight": 0.09
+      },
+      "style_zh": "黑字、白描边、字高 11.8%（约 127px）",
+      "anim_in": {
+        "kind": "cut",
+        "kind_zh": "直接出现"
+      },
+      "anim_out": {
+        "kind": "cut_out",
+        "kind_zh": "直接消失"
+      },
+      "mid_motion": null,
+      "follows": true,
+      "part_of_picture": false,
+      "anchor": null,
+      "persistent": null
+    },
+    {
+      "id": "text_031",
+      "kind": "subtitle",
+      "kind_zh": "字幕",
+      "t0": 7.5,
+      "t1": 8.5,
+      "text": "bad temper",
+      "lines": [
+        "bad temper"
+      ],
+      "bbox": [
+        0.4312,
+        0.875,
+        0.1375,
+        0.0611
+      ],
+      "style": {
+        "fill_name": "黑",
+        "fill": "#030c07",
+        "stroke_name": "白",
+        "stroke": "#d7efe3",
+        "stroke_ratio": 0.043,
+        "weight": 0.067
+      },
+      "style_zh": "黑字、白描边、字高 5.7%（约 61px）",
+      "anim_in": {
+        "kind": "reveal",
+        "kind_zh": "逐字出现"
+      },
+      "anim_out": {
+        "kind": "cut_out",
+        "kind_zh": "直接消失"
+      },
+      "mid_motion": null,
+      "follows": null,
+      "part_of_picture": false,
+      "anchor": null,
+      "persistent": null
+    },
+    {
+      "id": "text_038",
+      "kind": "label",
+      "kind_zh": "文字标注",
+      "t0": 8.5,
+      "t1": 10.3,
+      "text": "3超级宝贝JOJO",
+      "lines": [
+        "3超级宝贝JOJO"
+      ],
+      "bbox": [
+        0.3062,
+        0.7014,
+        0.386,
+        0.1125
+      ],
+      "style": {
+        "fill_name": "黑",
+        "fill": "#0f0e0c",
+        "stroke_name": "白",
+        "stroke": "#f9f9f2",
+        "stroke_ratio": 0.037,
+        "weight": 0.105
+      },
+      "style_zh": "黑字、白描边、字高 10.1%（约 109px）",
+      "anim_in": null,
+      "anim_out": {
+        "kind": "cut_out",
+        "kind_zh": "直接消失"
+      },
+      "mid_motion": null,
+      "follows": true,
+      "part_of_picture": false,
+      "anchor": null,
+      "persistent": null
+    },
+    {
+      "id": "text_039",
+      "kind": "subtitle",
+      "kind_zh": "字幕",
+      "t0": 8.5,
+      "t1": 10.3,
+      "text": "3 Super Baby JOJO",
+      "lines": [
+        "3 Super Baby JOJO"
+      ],
+      "bbox": [
+        0.3898,
+        0.875,
+        0.2188,
+        0.0583
+      ],
+      "style": {
+        "fill_name": "黑",
+        "fill": "#030c07",
+        "stroke_name": "白",
+        "stroke": "#d7efe3",
+        "stroke_ratio": 0.043,
+        "weight": 0.067
+      },
+      "style_zh": "黑字、白描边、字高 5.7%（约 61px）",
+      "anim_in": null,
+      "anim_out": {
+        "kind": "fade_out",
+        "kind_zh": "淡出"
+      },
+      "mid_motion": null,
+      "follows": null,
+      "part_of_picture": false,
+      "anchor": null,
+      "persistent": null
+    },
+    {
+      "id": "text_047",
+      "kind": "subtitle",
+      "kind_zh": "字幕",
+      "t0": 10.5,
+      "t1": 11.6,
+      "text": "Weird expression",
+      "lines": [
+        "Weird expression"
+      ],
+      "bbox": [
+        0.4008,
+        0.875,
+        0.1968,
+        0.0583
+      ],
+      "style": {
+        "fill_name": "黑",
+        "fill": "#030c07",
+        "stroke_name": "白",
+        "stroke": "#d7efe3",
+        "stroke_ratio": 0.043,
+        "weight": 0.067
+      },
+      "style_zh": "黑字、白描边、字高 5.7%（约 61px）",
+      "anim_in": {
+        "kind": "reveal",
+        "kind_zh": "逐字出现"
+      },
+      "anim_out": null,
+      "mid_motion": null,
+      "follows": true,
+      "part_of_picture": false,
+      "anchor": null,
+      "persistent": null
+    },
+    {
+      "id": "text_048",
+      "kind": "label",
+      "kind_zh": "文字标注",
+      "t0": 10.8,
+      "t1": 11.6,
+      "text": "爱做怪表情",
+      "lines": [
+        "爱做怪表情"
+      ],
+      "bbox": [
+        0.3656,
+        0.7097,
+        0.2665,
+        0.1083
+      ],
+      "style": {
+        "fill_name": "黑",
+        "fill": "#101010",
+        "stroke_name": "白",
+        "stroke": "#f7f6ee",
+        "stroke_ratio": 0.026,
+        "gradient": true,
+        "weight": 0.095
+      },
+      "style_zh": "黑字、白描边、渐变、字高 10.4%（约 113px）",
+      "anim_in": {
+        "kind": "cut",
+        "kind_zh": "直接出现"
+      },
+      "anim_out": {
+        "kind": "cut_out",
+        "kind_zh": "直接消失"
+      },
+      "mid_motion": null,
+      "follows": true,
+      "part_of_picture": false,
+      "anchor": null,
+      "persistent": null
+    },
+    {
+      "id": "text_050",
+      "kind": "label",
+      "kind_zh": "文字标注",
+      "t0": 12.0,
+      "t1": 13.5,
+      "text": "坏习惯一学就会",
+      "lines": [
+        "坏习惯一学就会"
+      ],
+      "bbox": [
+        0.3086,
+        0.7,
+        0.3782,
+        0.1208
+      ],
+      "style": {
+        "fill_name": "黑",
+        "fill": "#07060c",
+        "stroke_name": "白",
+        "stroke": "#faf9fb",
+        "stroke_ratio": 0.032,
+        "weight": 0.097
+      },
+      "style_zh": "黑字、白描边、字高 11.1%（约 120px）",
+      "anim_in": null,
+      "anim_out": {
+        "kind": "slide_out",
+        "kind_zh": "滑出"
+      },
+      "mid_motion": null,
+      "follows": true,
+      "part_of_picture": false,
+      "anchor": null,
+      "persistent": null
+    },
+    {
+      "id": "text_051",
+      "kind": "subtitle",
+      "kind_zh": "字幕",
+      "t0": 12.0,
+      "t1": 13.3,
+      "text": "Bad habits are easy to learn",
+      "lines": [
+        "Bad habits are easy to learn"
+      ],
+      "bbox": [
+        0.3445,
+        0.875,
+        0.311,
+        0.0569
+      ],
+      "style": {
+        "fill_name": "黑",
+        "fill": "#030c07",
+        "stroke_name": "白",
+        "stroke": "#d7efe3",
+        "stroke_ratio": 0.043,
+        "weight": 0.074
+      },
+      "style_zh": "黑字、白描边、字高 5.3%（约 57px）",
+      "anim_in": null,
+      "anim_out": null,
+      "mid_motion": null,
+      "follows": true,
+      "part_of_picture": false,
+      "anchor": null,
+      "persistent": null
+    },
+    {
+      "id": "text_053",
+      "kind": "label",
+      "kind_zh": "文字标注",
+      "t0": 13.5,
+      "t1": 14.8,
+      "text": "4小公主戴安娜",
+      "lines": [
+        "4小公主戴安娜"
+      ],
+      "bbox": [
+        0.3234,
+        0.7069,
+        0.3516,
+        0.1069
+      ],
+      "style": {
+        "fill_name": "黑",
+        "fill": "#000204",
+        "stroke_name": "白",
+        "stroke": "#f8f9fb",
+        "stroke_ratio": 0.033,
+        "weight": 0.106
+      },
+      "style_zh": "黑字、白描边、字高 10.0%（约 108px）",
+      "anim_in": null,
+      "anim_out": {
+        "kind": "fade_out",
+        "kind_zh": "淡出"
+      },
+      "mid_motion": null,
+      "follows": true,
+      "part_of_picture": false,
+      "anchor": null,
+      "persistent": null
+    },
+    {
+      "id": "text_054",
+      "kind": "subtitle",
+      "kind_zh": "字幕",
+      "t0": 13.5,
+      "t1": 15.0,
+      "text": "4 Little Princess Diana",
+      "lines": [
+        "4 Little Princess Diana"
+      ],
+      "bbox": [
+        0.375,
+        0.8764,
+        0.2492,
+        0.0556
+      ],
+      "style": {
+        "fill_name": "黑",
+        "fill": "#030c07",
+        "stroke_name": "白",
+        "stroke": "#d7efe3",
+        "stroke_ratio": 0.043,
+        "weight": 0.103
+      },
+      "style_zh": "黑字、白描边、字高 5.1%（约 56px）",
+      "anim_in": {
+        "kind": "reveal",
+        "kind_zh": "逐字出现"
+      },
+      "anim_out": {
+        "kind": "slide_out",
+        "kind_zh": "滑出"
+      },
+      "mid_motion": null,
+      "follows": true,
+      "part_of_picture": false,
+      "anchor": null,
+      "persistent": null
+    },
+    {
+      "id": "text_056",
+      "kind": "label",
+      "kind_zh": "文字标注",
+      "t0": 15.0,
+      "t1": 15.6,
+      "text": "爱发脾气",
+      "lines": [
+        "爱发脾气"
+      ],
+      "bbox": [
+        0.3891,
+        0.7014,
+        0.2172,
+        0.1236
+      ],
+      "style": {
+        "fill_name": "黑",
+        "fill": "#060306",
+        "stroke_name": "白",
+        "stroke": "#fbf7fa",
+        "stroke_ratio": 0.024,
+        "weight": 0.092
+      },
+      "style_zh": "黑字、白描边、字高 11.5%（约 124px）",
+      "anim_in": null,
+      "anim_out": {
+        "kind": "cut_out",
+        "kind_zh": "直接消失"
+      },
+      "mid_motion": null,
+      "follows": true,
+      "part_of_picture": false,
+      "anchor": null,
+      "persistent": null
+    },
+    {
+      "id": "text_057",
+      "kind": "subtitle",
+      "kind_zh": "字幕",
+      "t0": 15.0,
+      "t1": 15.6,
+      "text": "lose yourtemper",
+      "lines": [
+        "lose yourtemper"
+      ],
+      "bbox": [
+        0.4023,
+        0.8736,
+        0.1961,
+        0.0639
+      ],
+      "style": {
+        "fill_name": "黑",
+        "fill": "#030c07",
+        "stroke_name": "白",
+        "stroke": "#d7efe3",
+        "stroke_ratio": 0.043,
+        "multicolor": true,
+        "highlight_name": "黑",
+        "weight": 0.086
+      },
+      "style_zh": "黑字、白描边、关键词黑色高亮、字高 6.2%（约 67px）",
+      "anim_in": null,
+      "anim_out": {
+        "kind": "cut_out",
+        "kind_zh": "直接消失"
+      },
+      "mid_motion": null,
+      "follows": true,
+      "part_of_picture": false,
+      "anchor": null,
+      "persistent": null
+    },
+    {
+      "id": "text_058",
+      "kind": "label",
+      "kind_zh": "文字标注",
+      "t0": 16.0,
+      "t1": 16.8,
+      "text": "挑三拣四",
+      "lines": [
+        "挑三拣四"
+      ],
+      "bbox": [
+        0.3922,
+        0.7097,
+        0.211,
+        0.1042
+      ],
+      "style": {
+        "fill_name": "黑",
+        "fill": "#030406",
+        "stroke_name": "白",
+        "stroke": "#fafbfc",
+        "stroke_ratio": 0.034,
+        "weight": 0.103
+      },
+      "style_zh": "黑字、白描边、字高 10.3%（约 111px）",
+      "anim_in": null,
+      "anim_out": {
+        "kind": "pop_out",
+        "kind_zh": "缩小消失"
+      },
+      "mid_motion": null,
+      "follows": null,
+      "part_of_picture": false,
+      "anchor": null,
+      "persistent": null
+    },
+    {
+      "id": "text_059",
+      "kind": "subtitle",
+      "kind_zh": "字幕",
+      "t0": 16.0,
+      "t1": 16.6,
+      "text": "picky",
+      "lines": [
+        "picky"
+      ],
+      "bbox": [
+        0.4648,
+        0.8708,
+        0.0703,
+        0.0695
+      ],
+      "style": {
+        "fill_name": "黑",
+        "fill": "#030c07",
+        "stroke_name": "白",
+        "stroke": "#d7efe3",
+        "stroke_ratio": 0.043,
+        "weight": 0.056
+      },
+      "style_zh": "黑字、白描边、字高 6.8%（约 74px）",
+      "anim_in": {
+        "kind": "cut",
+        "kind_zh": "直接出现"
+      },
+      "anim_out": {
+        "kind": "cut_out",
+        "kind_zh": "直接消失"
+      },
+      "mid_motion": null,
+      "follows": null,
+      "part_of_picture": false,
+      "anchor": null,
+      "persistent": null
+    },
+    {
+      "id": "text_060",
+      "kind": "label",
+      "kind_zh": "文字标注",
+      "t0": 16.9,
+      "t1": 18.5,
+      "text": "看完孩子脾气变差",
+      "lines": [
+        "看完孩子脾气变差"
+      ],
+      "bbox": [
+        0.2898,
+        0.7111,
+        0.4188,
+        0.1014
+      ],
+      "style": {
+        "fill_name": "黑",
+        "fill": "#000204",
+        "stroke_name": "白",
+        "stroke": "#fafafa",
+        "stroke_ratio": 0.031,
+        "weight": 0.105
+      },
+      "style_zh": "黑字、白描边、字高 10.1%（约 110px）",
+      "anim_in": null,
+      "anim_out": {
+        "kind": "cut_out",
+        "kind_zh": "直接消失"
+      },
+      "mid_motion": null,
+      "follows": null,
+      "part_of_picture": false,
+      "anchor": null,
+      "persistent": null
+    },
+    {
+      "id": "text_061",
+      "kind": "subtitle",
+      "kind_zh": "字幕",
+      "t0": 17.0,
+      "t1": 18.5,
+      "text": "Afterwatching the child'stemperbecomes worse",
+      "lines": [
+        "Afterwatching the child'stemperbecomes worse"
+      ],
+      "bbox": [
+        0.2266,
+        0.8778,
+        0.55,
+        0.0514
+      ],
+      "style": {
+        "fill_name": "黑",
+        "fill": "#030c07",
+        "stroke_name": "白",
+        "stroke": "#d7efe3",
+        "stroke_ratio": 0.043,
+        "weight": 0.103
+      },
+      "style_zh": "黑字、白描边、字高 5.1%（约 56px）",
+      "anim_in": {
+        "kind": "reveal",
+        "kind_zh": "逐字出现"
+      },
+      "anim_out": {
+        "kind": "cut_out",
+        "kind_zh": "直接消失"
+      },
+      "mid_motion": null,
+      "follows": null,
+      "part_of_picture": false,
+      "anchor": null,
+      "persistent": null
+    },
+    {
+      "id": "text_063",
+      "kind": "label",
+      "kind_zh": "文字标注",
+      "t0": 18.5,
+      "t1": 20.1,
+      "text": "爆喜年华2",
+      "lines": [
+        "爆喜年华2"
+      ],
+      "bbox": [
+        0.3953,
+        0.2278,
+        0.2062,
+        0.1347
+      ],
+      "style": {
+        "fill_name": "白",
+        "fill": "#def5f8",
+        "stroke_name": "蓝",
+        "stroke": "#219acc",
+        "stroke_ratio": 0.016,
+        "box": true,
+        "box_name": "蓝",
+        "box_color": "#39bffd",
+        "weight": 0.061
+      },
+      "style_zh": "白字、蓝描边、蓝底框、字高 11.8%（约 128px）",
+      "anim_in": {
+        "kind": "cut",
+        "kind_zh": "直接出现"
+      },
+      "anim_out": {
+        "kind": "pop_out",
+        "kind_zh": "缩小消失"
+      },
+      "mid_motion": null,
+      "follows": null,
+      "part_of_picture": false,
+      "anchor": null,
+      "persistent": null
+    },
+    {
+      "id": "text_064",
+      "kind": "label",
+      "kind_zh": "文字标注",
+      "t0": 18.5,
+      "t1": 18.6,
+      "text": "5奶力",
+      "lines": [
+        "5奶力"
+      ],
+      "bbox": [
+        0.4086,
+        0.7056,
+        0.1562,
+        0.1111
+      ],
+      "style": {
+        "fill_name": "灰",
+        "fill": "#687057",
+        "stroke_name": "白",
+        "stroke": "#f1f3e4",
+        "stroke_ratio": 0.024,
+        "multicolor": true,
+        "highlight_name": "黑",
+        "weight": 0.072
+      },
+      "style_zh": "灰字、白描边、关键词黑色高亮、字高 11.1%（约 120px）",
+      "anim_in": {
+        "kind": "cut",
+        "kind_zh": "直接出现"
+      },
+      "anim_out": {
+        "kind": "cut_out",
+        "kind_zh": "直接消失"
+      },
+      "mid_motion": null,
+      "follows": null,
+      "part_of_picture": false,
+      "anchor": null,
+      "persistent": null
+    },
+    {
+      "id": "text_065",
+      "kind": "label",
+      "kind_zh": "文字标注",
+      "t0": 18.5,
+      "t1": 19.4,
+      "text": "5 milk dragon",
+      "lines": [
+        "5 milk dragon"
+      ],
+      "bbox": [
+        0.4195,
+        0.8722,
+        0.1594,
+        0.0639
+      ],
+      "style": {
+        "fill_name": "绿",
+        "fill": "#74a072",
+        "stroke_name": "白",
+        "stroke": "#edf8eb",
+        "stroke_ratio": 0.035,
+        "multicolor": true,
+        "highlight_name": "绿",
+        "weight": 0.095
+      },
+      "style_zh": "绿字、白描边、关键词绿色高亮、字高 6.2%（约 67px）",
+      "anim_in": null,
+      "anim_out": {
+        "kind": "cut_out",
+        "kind_zh": "直接消失"
+      },
+      "mid_motion": null,
+      "follows": null,
+      "part_of_picture": false,
+      "anchor": null,
+      "persistent": null
+    },
+    {
+      "id": "text_066",
+      "kind": "label",
+      "kind_zh": "文字标注",
+      "t0": 18.7,
+      "t1": 19.5,
+      "text": "奶龙",
+      "lines": [
+        "奶龙"
+      ],
+      "bbox": [
+        0.4406,
+        0.7083,
+        0.1469,
+        0.1056
+      ],
+      "style": {
+        "fill_name": "黑",
+        "fill": "#030606",
+        "stroke_name": "白",
+        "stroke": "#f6f7ec",
+        "stroke_ratio": 0.037,
+        "weight": 0.101
+      },
+      "style_zh": "黑字、白描边、字高 10.6%（约 114px）",
+      "anim_in": {
+        "kind": "cut",
+        "kind_zh": "直接出现"
+      },
+      "anim_out": {
+        "kind": "cut_out",
+        "kind_zh": "直接消失"
+      },
+      "mid_motion": null,
+      "follows": null,
+      "part_of_picture": false,
+      "anchor": null,
+      "persistent": null
+    },
+    {
+      "id": "text_067",
+      "kind": "label",
+      "kind_zh": "文字标注",
+      "t0": 18.6,
+      "t1": 20.7,
+      "text": "全是网络烂梗",
+      "lines": [
+        "全是网络烂梗"
+      ],
+      "bbox": [
+        0.3445,
+        0.7125,
+        0.3141,
+        0.0986
+      ],
+      "style": {
+        "fill_name": "黑",
+        "fill": "#030606",
+        "stroke_name": "白",
+        "stroke": "#f5faf2",
+        "stroke_ratio": 0.035,
+        "weight": 0.108
+      },
+      "style_zh": "黑字、白描边、字高 9.9%（约 106px）",
+      "anim_in": null,
+      "anim_out": {
+        "kind": "cut_out",
+        "kind_zh": "直接消失"
+      },
+      "mid_motion": null,
+      "follows": true,
+      "part_of_picture": false,
+      "anchor": null,
+      "persistent": {
+        "cuts": 1
+      }
+    },
+    {
+      "id": "text_068",
+      "kind": "subtitle",
+      "kind_zh": "字幕",
+      "t0": 19.5,
+      "t1": 20.1,
+      "text": "It's all internet crap",
+      "lines": [
+        "It's all internet crap"
+      ],
+      "bbox": [
+        0.3898,
+        0.875,
+        0.2203,
+        0.0583
+      ],
+      "style": {
+        "fill_name": "黑",
+        "fill": "#030c07",
+        "stroke_name": "白",
+        "stroke": "#d7efe3",
+        "stroke_ratio": 0.043,
+        "weight": 0.065
+      },
+      "style_zh": "黑字、白描边、字高 5.8%（约 63px）",
+      "anim_in": {
+        "kind": "cut",
+        "kind_zh": "直接出现"
+      },
+      "anim_out": null,
+      "mid_motion": null,
+      "follows": null,
+      "part_of_picture": false,
+      "anchor": null,
+      "persistent": null
+    },
+    {
+      "id": "text_070",
+      "kind": "subtitle",
+      "kind_zh": "字幕",
+      "t0": 20.5,
+      "t1": 21.5,
+      "text": "exaggerated expression",
+      "lines": [
+        "exaggerated expression"
+      ],
+      "bbox": [
+        0.3664,
+        0.8792,
+        0.2672,
+        0.0542
+      ],
+      "style": {
+        "fill_name": "黑",
+        "fill": "#030c07",
+        "stroke_name": "白",
+        "stroke": "#d7efe3",
+        "stroke_ratio": 0.043,
+        "weight": 0.07
+      },
+      "style_zh": "黑字、白描边、字高 4.1%（约 44px）",
+      "anim_in": {
+        "kind": "cut",
+        "kind_zh": "直接出现"
+      },
+      "anim_out": {
+        "kind": "cut_out",
+        "kind_zh": "直接消失"
+      },
+      "mid_motion": null,
+      "follows": true,
+      "part_of_picture": false,
+      "anchor": null,
+      "persistent": null
+    },
+    {
+      "id": "text_071",
+      "kind": "label",
+      "kind_zh": "文字标注",
+      "t0": 20.7,
+      "t1": 21.5,
+      "text": "表情夸张",
+      "lines": [
+        "表情夸张"
+      ],
+      "bbox": [
+        0.393,
+        0.7083,
+        0.2148,
+        0.1056
+      ],
+      "style": {
+        "fill_name": "黑",
+        "fill": "#040404",
+        "stroke_name": "白",
+        "stroke": "#f3f7f4",
+        "stroke_ratio": 0.032,
+        "weight": 0.101
+      },
+      "style_zh": "黑字、白描边、字高 10.6%（约 114px）",
+      "anim_in": null,
+      "anim_out": {
+        "kind": "cut_out",
+        "kind_zh": "直接消失"
+      },
+      "mid_motion": null,
+      "follows": null,
+      "part_of_picture": false,
+      "anchor": null,
+      "persistent": null
+    },
+    {
+      "id": "text_072",
+      "kind": "label",
+      "kind_zh": "文字标注",
+      "t0": 21.5,
+      "t1": 22.5,
+      "text": "孩子容易模仿",
+      "lines": [
+        "孩子容易模仿"
+      ],
+      "bbox": [
+        0.343,
+        0.7083,
+        0.3148,
+        0.1056
+      ],
+      "style": {
+        "fill_name": "黑",
+        "fill": "#060606",
+        "stroke_name": "白",
+        "stroke": "#f8fbfa",
+        "stroke_ratio": 0.03,
+        "weight": 0.104
+      },
+      "style_zh": "黑字、白描边、字高 10.3%（约 111px）",
+      "anim_in": null,
+      "anim_out": {
+        "kind": "cut_out",
+        "kind_zh": "直接消失"
+      },
+      "mid_motion": null,
+      "follows": null,
+      "part_of_picture": false,
+      "anchor": null,
+      "persistent": null
+    },
+    {
+      "id": "text_076",
+      "kind": "label",
+      "kind_zh": "文字标注",
+      "t0": 22.5,
+      "t1": 24.0,
+      "text": "工程队乐园",
+      "lines": [
+        "工程队乐园"
+      ],
+      "bbox": [
+        0.3984,
+        0.7056,
+        0.2618,
+        0.1096
+      ],
+      "style": {
+        "fill_name": "黑",
+        "fill": "#060707",
+        "stroke_name": "白",
+        "stroke": "#f6f9f8",
+        "stroke_ratio": 0.035,
+        "weight": 0.099
+      },
+      "style_zh": "黑字、白描边、字高 10.7%（约 115px）",
+      "anim_in": null,
+      "anim_out": {
+        "kind": "slide_out",
+        "kind_zh": "滑出"
+      },
+      "mid_motion": null,
+      "follows": null,
+      "part_of_picture": false,
+      "anchor": null,
+      "persistent": null
+    },
+    {
+      "id": "text_077",
+      "kind": "subtitle",
+      "kind_zh": "字幕",
+      "t0": 22.5,
+      "t1": 23.7,
+      "text": "6 Engineering team paradise",
+      "lines": [
+        "6 Engineering team paradise"
+      ],
+      "bbox": [
+        0.3398,
+        0.8764,
+        0.3211,
+        0.0597
+      ],
+      "style": {
+        "fill_name": "黑",
+        "fill": "#030c07",
+        "stroke_name": "白",
+        "stroke": "#d7efe3",
+        "stroke_ratio": 0.043,
+        "weight": 0.098
+      },
+      "style_zh": "黑字、白描边、字高 5.4%（约 59px）",
+      "anim_in": null,
+      "anim_out": {
+        "kind": "cut_out",
+        "kind_zh": "直接消失"
+      },
+      "mid_motion": null,
+      "follows": true,
+      "part_of_picture": false,
+      "anchor": null,
+      "persistent": null
+    },
+    {
+      "id": "text_080",
+      "kind": "label",
+      "kind_zh": "文字标注",
+      "t0": 24.0,
+      "t1": 25.3,
+      "text": "画面闪烁刺眼",
+      "lines": [
+        "画面闪烁刺眼"
+      ],
+      "bbox": [
+        0.3438,
+        0.7042,
+        0.3125,
+        0.1111
+      ],
+      "style": {
+        "fill_name": "黑",
+        "fill": "#030303",
+        "stroke_name": "白",
+        "stroke": "#f6f9f8",
+        "stroke_ratio": 0.032,
+        "weight": 0.106
+      },
+      "style_zh": "黑字、白描边、字高 10.0%（约 108px）",
+      "anim_in": null,
+      "anim_out": {
+        "kind": "cut_out",
+        "kind_zh": "直接消失"
+      },
+      "mid_motion": null,
+      "follows": true,
+      "part_of_picture": false,
+      "anchor": null,
+      "persistent": null
+    },
+    {
+      "id": "text_082",
+      "kind": "label",
+      "kind_zh": "文字标注",
+      "t0": 25.3,
+      "t1": 27.0,
+      "text": "伤眼睛还影响专注力",
+      "lines": [
+        "伤眼睛还影响专注力"
+      ],
+      "bbox": [
+        0.268,
+        0.7125,
+        0.4648,
+        0.0986
+      ],
+      "style": {
+        "fill_name": "黑",
+        "fill": "#020202",
+        "stroke_name": "白",
+        "stroke": "#f7faf9",
+        "stroke_ratio": 0.034,
+        "weight": 0.108
+      },
+      "style_zh": "黑字、白描边、字高 9.9%（约 106px）",
+      "anim_in": null,
+      "anim_out": null,
+      "mid_motion": null,
+      "follows": null,
+      "part_of_picture": false,
+      "anchor": null,
+      "persistent": null
+    },
+    {
+      "id": "text_083",
+      "kind": "subtitle",
+      "kind_zh": "字幕",
+      "t0": 25.4,
+      "t1": 26.6,
+      "text": "Eye damage also affects concentration",
+      "lines": [
+        "Eye damage also affects concentration"
+      ],
+      "bbox": [
+        0.2859,
+        0.8722,
+        0.4305,
+        0.0611
+      ],
+      "style": {
+        "fill_name": "黑",
+        "fill": "#030c07",
+        "stroke_name": "白",
+        "stroke": "#d7efe3",
+        "stroke_ratio": 0.043,
+        "weight": 0.087
+      },
+      "style_zh": "黑字、白描边、字高 6.1%（约 66px）",
+      "anim_in": {
+        "kind": "cut",
+        "kind_zh": "直接出现"
+      },
+      "anim_out": {
+        "kind": "slide_out",
+        "kind_zh": "滑出"
+      },
+      "mid_motion": null,
+      "follows": null,
+      "part_of_picture": false,
+      "anchor": null,
+      "persistent": null
+    },
+    {
+      "id": "text_084",
+      "kind": "label",
+      "kind_zh": "文字标注",
+      "t0": 27.0,
+      "t1": 28.5,
+      "text": "动画片白榜一定要看",
+      "lines": [
+        "动画片白榜一定要看"
+      ],
+      "bbox": [
+        0.2633,
+        0.7,
+        0.4734,
+        0.1194
+      ],
+      "style": {
+        "fill_name": "黑",
+        "fill": "#030303",
+        "stroke_name": "白",
+        "stroke": "#f7f6ee",
+        "stroke_ratio": 0.032,
+        "multicolor": true,
+        "highlight_name": "橙",
+        "weight": 0.098
+      },
+      "style_zh": "黑字、白描边、关键词橙色高亮、字高 10.8%（约 117px）",
+      "anim_in": null,
+      "anim_out": null,
+      "mid_motion": null,
+      "follows": true,
+      "part_of_picture": false,
+      "anchor": null,
+      "persistent": null
+    },
+    {
+      "id": "text_085",
+      "kind": "subtitle",
+      "kind_zh": "字幕",
+      "t0": 27.0,
+      "t1": 28.5,
+      "text": "You must watch the cartoon white list",
+      "lines": [
+        "You must watch the cartoon white list"
+      ],
+      "bbox": [
+        0.2898,
+        0.8819,
+        0.4219,
+        0.0472
+      ],
+      "style": {
+        "fill_name": "黑",
+        "fill": "#030c07",
+        "stroke_name": "白",
+        "stroke": "#d7efe3",
+        "stroke_ratio": 0.043,
+        "multicolor": true,
+        "highlight_name": "黄",
+        "weight": 0.116
+      },
+      "style_zh": "黑字、白描边、关键词黄色高亮、字高 4.6%（约 49px）",
+      "anim_in": null,
+      "anim_out": null,
+      "mid_motion": null,
+      "follows": true,
+      "part_of_picture": false,
+      "anchor": null,
+      "persistent": null
+    },
+    {
+      "id": "text_087",
+      "kind": "label",
+      "kind_zh": "文字标注",
+      "t0": 28.5,
+      "t1": 28.6,
+      "text": "Bluey",
+      "lines": [
+        "Bluey"
+      ],
+      "bbox": [
+        0.5625,
+        0.3917,
+        0.125,
+        0.1042
+      ],
+      "style": {
+        "fill_name": "白",
+        "fill": "#f4f8f9",
+        "stroke_name": "蓝",
+        "stroke": "#174c8f",
+        "stroke_ratio": 0.012,
+        "weight": 0.127
+      },
+      "style_zh": "白字、蓝描边、字高 10.4%（约 113px）",
+      "anim_in": {
+        "kind": "cut",
+        "kind_zh": "直接出现"
+      },
+      "anim_out": {
+        "kind": "cut_out",
+        "kind_zh": "直接消失"
+      },
+      "mid_motion": null,
+      "follows": null,
+      "part_of_picture": false,
+      "anchor": null,
+      "persistent": null
+    },
+    {
+      "id": "text_088",
+      "kind": "label",
+      "kind_zh": "文字标注",
+      "t0": 28.5,
+      "t1": 29.1,
+      "text": "布鲁伊",
+      "lines": [
+        "布鲁伊"
+      ],
+      "bbox": [
+        0.3977,
+        0.6958,
+        0.2109,
+        0.1292
+      ],
+      "style": {
+        "fill_name": "黑",
+        "fill": "#030406",
+        "stroke_name": "白",
+        "stroke": "#ecf2f0",
+        "stroke_ratio": 0.026,
+        "weight": 0.087
+      },
+      "style_zh": "黑字、白描边、字高 12.2%（约 132px）",
+      "anim_in": null,
+      "anim_out": {
+        "kind": "cut_out",
+        "kind_zh": "直接消失"
+      },
+      "mid_motion": null,
+      "follows": null,
+      "part_of_picture": false,
+      "anchor": null,
+      "persistent": null
+    },
+    {
+      "id": "text_089",
+      "kind": "label",
+      "kind_zh": "文字标注",
+      "t0": 28.5,
+      "t1": 28.6,
+      "text": "学会生活化地道口语",
+      "lines": [
+        "学会生活化地道口语"
+      ],
+      "bbox": [
+        0.5453,
+        0.8056,
+        0.1805,
+        0.0444
+      ],
+      "style": {
+        "fill_name": "白",
+        "fill": "#f0f3e8",
+        "stroke_name": "灰",
+        "stroke": "#6c8160",
+        "stroke_ratio": 0.024,
+        "multicolor": true,
+        "highlight_name": "绿",
+        "weight": 0.119
+      },
+      "style_zh": "白字、灰描边、关键词绿色高亮、字高 4.4%（约 48px）",
+      "anim_in": {
+        "kind": "cut",
+        "kind_zh": "直接出现"
+      },
+      "anim_out": {
+        "kind": "cut_out",
+        "kind_zh": "直接消失"
+      },
+      "mid_motion": null,
+      "follows": null,
+      "part_of_picture": false,
+      "anchor": null,
+      "persistent": null
+    },
+    {
+      "id": "text_090",
+      "kind": "subtitle",
+      "kind_zh": "字幕",
+      "t0": 28.5,
+      "t1": 29.4,
+      "text": "A Bruy",
+      "lines": [
+        "A Bruy"
+      ],
+      "bbox": [
+        0.4586,
+        0.875,
+        0.0805,
+        0.0625
+      ],
+      "style": {
+        "fill_name": "黑",
+        "fill": "#030c07",
+        "stroke_name": "白",
+        "stroke": "#d7efe3",
+        "stroke_ratio": 0.043,
+        "weight": 0.061
+      },
+      "style_zh": "黑字、白描边、字高 6.2%（约 67px）",
+      "anim_in": {
+        "kind": "cut",
+        "kind_zh": "直接出现"
+      },
+      "anim_out": null,
+      "mid_motion": null,
+      "follows": null,
+      "part_of_picture": false,
+      "anchor": null,
+      "persistent": null
+    },
+    {
+      "id": "text_093",
+      "kind": "label",
+      "kind_zh": "文字标注",
+      "t0": 29.5,
+      "t1": 29.6,
+      "text": "治愈暖心",
+      "lines": [
+        "治愈暖心"
+      ],
+      "bbox": [
+        0.3914,
+        0.7056,
+        0.2133,
+        0.1111
+      ],
+      "style": {
+        "fill_name": "黑",
+        "fill": "#060606",
+        "stroke_name": "白",
+        "stroke": "#f1f7f8",
+        "stroke_ratio": 0.029,
+        "weight": 0.095
+      },
+      "style_zh": "黑字、白描边、字高 11.1%（约 120px）",
+      "anim_in": {
+        "kind": "cut",
+        "kind_zh": "直接出现"
+      },
+      "anim_out": {
+        "kind": "cut_out",
+        "kind_zh": "直接消失"
+      },
+      "mid_motion": null,
+      "follows": null,
+      "part_of_picture": false,
+      "anchor": null,
+      "persistent": null
+    },
+    {
+      "id": "text_095",
+      "kind": "label",
+      "kind_zh": "文字标注",
+      "t0": 30.0,
+      "t1": 31.5,
+      "text": "教会孩子情绪管理",
+      "lines": [
+        "教会孩子情绪管理"
+      ],
+      "bbox": [
+        0.2883,
+        0.7056,
+        0.4234,
+        0.1139
+      ],
+      "style": {
+        "fill_name": "黑",
+        "fill": "#030303",
+        "stroke_name": "白",
+        "stroke": "#ebf2f2",
+        "stroke_ratio": 0.031,
+        "weight": 0.108
+      },
+      "style_zh": "黑字、白描边、字高 9.9%（约 106px）",
+      "anim_in": null,
+      "anim_out": null,
+      "mid_motion": null,
+      "follows": true,
+      "part_of_picture": false,
+      "anchor": null,
+      "persistent": null
+    },
+    {
+      "id": "text_096",
+      "kind": "subtitle",
+      "kind_zh": "字幕",
+      "t0": 30.0,
+      "t1": 31.3,
+      "text": "Teach children to manage their emotions",
+      "lines": [
+        "Teach children to manage their emotions"
+      ],
+      "bbox": [
+        0.2711,
+        0.8778,
+        0.4594,
+        0.0514
+      ],
+      "style": {
+        "fill_name": "黑",
+        "fill": "#030c07",
+        "stroke_name": "白",
+        "stroke": "#d7efe3",
+        "stroke_ratio": 0.043,
+        "weight": 0.112
+      },
+      "style_zh": "黑字、白描边、字高 4.7%（约 51px）",
+      "anim_in": {
+        "kind": "reveal",
+        "kind_zh": "逐字出现"
+      },
+      "anim_out": {
+        "kind": "slide_out",
+        "kind_zh": "滑出"
+      },
+      "mid_motion": true,
+      "follows": true,
+      "part_of_picture": false,
+      "anchor": null,
+      "persistent": null
+    },
+    {
+      "id": "text_100",
+      "kind": "label",
+      "kind_zh": "文字标注",
+      "t0": 32.5,
+      "t1": 34.9,
+      "text": "科普生活常识和简单科学知识",
+      "lines": [
+        "科普生活常识和简单科学知识"
+      ],
+      "bbox": [
+        0.1602,
+        0.7056,
+        0.6765,
+        0.1069
+      ],
+      "style": {
+        "fill_name": "黑",
+        "fill": "#000204",
+        "stroke_name": "白",
+        "stroke": "#f0f8f6",
+        "stroke_ratio": 0.039,
+        "weight": 0.114
+      },
+      "style_zh": "黑字、白描边、字高 9.3%（约 101px）",
+      "anim_in": null,
+      "anim_out": {
+        "kind": "cut_out",
+        "kind_zh": "直接消失"
+      },
+      "mid_motion": null,
+      "follows": true,
+      "part_of_picture": false,
+      "anchor": null,
+      "persistent": {
+        "cuts": 2
+      }
+    },
+    {
+      "id": "text_101",
+      "kind": "subtitle",
+      "kind_zh": "字幕",
+      "t0": 32.5,
+      "t1": 34.6,
+      "text": "Popular life common sense and simple scientific",
+      "lines": [
+        "Popular life common sense and simple scientific"
+      ],
+      "bbox": [
+        0.2297,
+        0.8569,
+        0.536,
+        0.0986
+      ],
+      "style": {
+        "fill_name": "黑",
+        "fill": "#030c07",
+        "stroke_name": "白",
+        "stroke": "#d7efe3",
+        "stroke_ratio": 0.043,
+        "weight": 0.101
+      },
+      "style_zh": "黑字、白描边、字高 5.3%（约 57px）",
+      "anim_in": null,
+      "anim_out": {
+        "kind": "pop_out",
+        "kind_zh": "缩小消失"
+      },
+      "mid_motion": null,
+      "follows": true,
+      "part_of_picture": false,
+      "anchor": null,
+      "persistent": null
+    },
+    {
+      "id": "text_102",
+      "kind": "subtitle",
+      "kind_zh": "字幕",
+      "t0": 33.5,
+      "t1": 34.6,
+      "text": "knowledge",
+      "lines": [
+        "knowledge"
+      ],
+      "bbox": [
+        0.4367,
+        0.8958,
+        0.1274,
+        0.0583
+      ],
+      "style": {
+        "fill_name": "黑",
+        "fill": "#0b0809",
+        "stroke_name": "白",
+        "stroke": "#f3ede8",
+        "stroke_ratio": 0.028,
+        "multicolor": true,
+        "highlight_name": "红",
+        "weight": 0.093
+      },
+      "style_zh": "黑字、白描边、关键词红色高亮、字高 5.7%（约 61px）",
+      "anim_in": {
+        "kind": "cut",
+        "kind_zh": "直接出现"
+      },
+      "anim_out": {
+        "kind": "cut_out",
+        "kind_zh": "直接消失"
+      },
+      "mid_motion": null,
+      "follows": null,
+      "part_of_picture": false,
+      "anchor": null,
+      "persistent": null
+    },
+    {
+      "id": "text_103",
+      "kind": "label",
+      "kind_zh": "文字标注",
+      "t0": 35.0,
+      "t1": 36.6,
+      "text": "蓝色/小考拉",
+      "lines": [
+        "蓝色",
+        "小考拉"
+      ],
+      "bbox": [
+        0.5992,
+        0.1847,
+        0.2945,
+        0.2223
+      ],
+      "style": {
+        "fill_name": "蓝",
+        "fill": "#00368a",
+        "stroke_name": "白",
+        "stroke": "#eff6fc",
+        "stroke_ratio": 0.031,
+        "multicolor": true,
+        "highlight_name": "橙",
+        "weight": 0.106
+      },
+      "style_zh": "蓝字、白描边、关键词橙色高亮、字高 11.3%（约 123px）",
+      "anim_in": {
+        "kind": "reveal",
+        "kind_zh": "逐字出现"
+      },
+      "anim_out": {
+        "kind": "cut_out",
+        "kind_zh": "直接消失"
+      },
+      "mid_motion": true,
+      "follows": true,
+      "part_of_picture": false,
+      "anchor": null,
+      "persistent": null
+    },
+    {
+      "id": "text_104",
+      "kind": "label",
+      "kind_zh": "文字标注",
+      "t0": 34.9,
+      "t1": 35.1,
+      "text": "小考拉",
+      "lines": [
+        "小考拉"
+      ],
+      "bbox": [
+        0.7602,
+        0.3069,
+        0.1383,
+        0.0986
+      ],
+      "style": {
+        "fill_name": "蓝",
+        "fill": "#053788",
+        "stroke_name": "白",
+        "stroke": "#f0f6fa",
+        "stroke_ratio": 0.032,
+        "multicolor": true,
+        "highlight_name": "橙",
+        "weight": 0.116
+      },
+      "style_zh": "蓝字、白描边、关键词橙色高亮、字高 9.9%（约 106px）",
+      "anim_in": {
+        "kind": "cut",
+        "kind_zh": "直接出现"
+      },
+      "anim_out": {
+        "kind": "cut_out",
+        "kind_zh": "直接消失"
+      },
+      "mid_motion": null,
+      "follows": null,
+      "part_of_picture": false,
+      "anchor": null,
+      "persistent": null
+    },
+    {
+      "id": "text_105",
+      "kind": "label",
+      "kind_zh": "文字标注",
+      "t0": 35.0,
+      "t1": 38.3,
+      "text": "Penelope",
+      "lines": [
+        "Penelope"
+      ],
+      "bbox": [
+        0.6031,
+        0.4083,
+        0.2946,
+        0.0722
+      ],
+      "style": {
+        "fill_name": "蓝",
+        "fill": "#0c3481",
+        "stroke_name": "白",
+        "stroke": "#eff3fa",
+        "stroke_ratio": 0.033,
+        "box": true,
+        "box_name": "蓝",
+        "box_color": "#a9dfff",
+        "weight": 0.11
+      },
+      "style_zh": "蓝字、白描边、蓝底框、字高 7.2%（约 78px）",
+      "anim_in": {
+        "kind": "slide",
+        "kind_zh": "滑入"
+      },
+      "anim_out": {
+        "kind": "cut_out",
+        "kind_zh": "直接消失"
+      },
+      "mid_motion": null,
+      "follows": true,
+      "part_of_picture": false,
+      "anchor": null,
+      "persistent": null
+    },
+    {
+      "id": "text_107",
+      "kind": "label",
+      "kind_zh": "文字标注",
+      "t0": 35.0,
+      "t1": 37.0,
+      "text": "3蓝色小考拉低幼友好",
+      "lines": [
+        "3蓝色小考拉低幼友好"
+      ],
+      "bbox": [
+        0.2484,
+        0.7042,
+        0.5016,
+        0.1125
+      ],
+      "style": {
+        "fill_name": "黑",
+        "fill": "#000204",
+        "stroke_name": "白",
+        "stroke": "#f5f9fa",
+        "stroke_ratio": 0.033,
+        "weight": 0.094
+      },
+      "style_zh": "黑字、白描边、字高 11.2%（约 122px）",
+      "anim_in": {
+        "kind": "slide",
+        "kind_zh": "滑入"
+      },
+      "anim_out": {
+        "kind": "cut_out",
+        "kind_zh": "直接消失"
+      },
+      "mid_motion": null,
+      "follows": null,
+      "part_of_picture": false,
+      "anchor": null,
+      "persistent": null
+    },
+    {
+      "id": "text_108",
+      "kind": "subtitle",
+      "kind_zh": "字幕",
+      "t0": 35.0,
+      "t1": 37.0,
+      "text": "3 blue koalas are young and friendly",
+      "lines": [
+        "3 blue koalas are young and friendly"
+      ],
+      "bbox": [
+        0.2961,
+        0.8764,
+        0.4047,
+        0.0569
+      ],
+      "style": {
+        "fill_name": "黑",
+        "fill": "#030c07",
+        "stroke_name": "白",
+        "stroke": "#d7efe3",
+        "stroke_ratio": 0.043,
+        "multicolor": true,
+        "highlight_name": "红",
+        "weight": 0.093
+      },
+      "style_zh": "黑字、白描边、关键词红色高亮、字高 5.7%（约 61px）",
+      "anim_in": null,
+      "anim_out": {
+        "kind": "cut_out",
+        "kind_zh": "直接消失"
+      },
+      "mid_motion": null,
+      "follows": null,
+      "part_of_picture": false,
+      "anchor": null,
+      "persistent": null
+    },
+    {
+      "id": "text_109",
+      "kind": "label",
+      "kind_zh": "文字标注",
+      "t0": 37.0,
+      "t1": 38.1,
+      "text": "蓝色/小考拉",
+      "lines": [
+        "蓝色",
+        "小考拉"
+      ],
+      "bbox": [
+        0.5984,
+        0.1819,
+        0.1398,
+        0.2251
+      ],
+      "style": {
+        "fill_name": "蓝",
+        "fill": "#023688",
+        "stroke_name": "白",
+        "stroke": "#f2f7fa",
+        "stroke_ratio": 0.031,
+        "multicolor": true,
+        "highlight_name": "橙",
+        "weight": 0.105
+      },
+      "style_zh": "蓝字、白描边、关键词橙色高亮、字高 11.4%（约 123px）",
+      "anim_in": {
+        "kind": "reveal",
+        "kind_zh": "逐字出现"
+      },
+      "anim_out": {
+        "kind": "slide_out",
+        "kind_zh": "滑出"
+      },
+      "mid_motion": null,
+      "follows": true,
+      "part_of_picture": false,
+      "anchor": null,
+      "persistent": null
+    },
+    {
+      "id": "text_110",
+      "kind": "label",
+      "kind_zh": "文字标注",
+      "t0": 37.0,
+      "t1": 37.1,
+      "text": "小考拉",
+      "lines": [
+        "小考拉"
+      ],
+      "bbox": [
+        0.5984,
+        0.3056,
+        0.1398,
+        0.1014
+      ],
+      "style": {
+        "fill_name": "蓝",
+        "fill": "#023787",
+        "stroke_name": "白",
+        "stroke": "#f1f7fc",
+        "stroke_ratio": 0.031,
+        "multicolor": true,
+        "highlight_name": "橙",
+        "weight": 0.105
+      },
+      "style_zh": "蓝字、白描边、关键词橙色高亮、字高 10.1%（约 110px）",
+      "anim_in": {
+        "kind": "cut",
+        "kind_zh": "直接出现"
+      },
+      "anim_out": {
+        "kind": "cut_out",
+        "kind_zh": "直接消失"
+      },
+      "mid_motion": null,
+      "follows": null,
+      "part_of_picture": false,
+      "anchor": null,
+      "persistent": null
+    },
+    {
+      "id": "text_112",
+      "kind": "label",
+      "kind_zh": "文字标注",
+      "t0": 37.0,
+      "t1": 38.3,
+      "text": "适合英语启蒙",
+      "lines": [
+        "适合英语启蒙"
+      ],
+      "bbox": [
+        0.3414,
+        0.7042,
+        0.3156,
+        0.1125
+      ],
+      "style": {
+        "fill_name": "黑",
+        "fill": "#020305",
+        "stroke_name": "白",
+        "stroke": "#f3f8fb",
+        "stroke_ratio": 0.03,
+        "weight": 0.095
+      },
+      "style_zh": "黑字、白描边、字高 11.1%（约 120px）",
+      "anim_in": null,
+      "anim_out": {
+        "kind": "cut_out",
+        "kind_zh": "直接消失"
+      },
+      "mid_motion": null,
+      "follows": null,
+      "part_of_picture": false,
+      "anchor": null,
+      "persistent": null
+    },
+    {
+      "id": "text_113",
+      "kind": "subtitle",
+      "kind_zh": "字幕",
+      "t0": 37.0,
+      "t1": 38.3,
+      "text": "Suitable for English enlightenment",
+      "lines": [
+        "Suitable for English enlightenment"
+      ],
+      "bbox": [
+        0.3047,
+        0.8764,
+        0.3914,
+        0.0583
+      ],
+      "style": {
+        "fill_name": "黑",
+        "fill": "#030c07",
+        "stroke_name": "白",
+        "stroke": "#d7efe3",
+        "stroke_ratio": 0.043,
+        "weight": 0.093
+      },
+      "style_zh": "黑字、白描边、字高 5.7%（约 61px）",
+      "anim_in": null,
+      "anim_out": {
+        "kind": "cut_out",
+        "kind_zh": "直接消失"
+      },
+      "mid_motion": null,
+      "follows": null,
+      "part_of_picture": false,
+      "anchor": null,
+      "persistent": null
+    },
+    {
+      "id": "text_114",
+      "kind": "label",
+      "kind_zh": "文字标注",
+      "t0": 38.5,
+      "t1": 40.6,
+      "text": "雨果带你/看世界",
+      "lines": [
+        "雨果带你",
+        "看世界"
+      ],
+      "bbox": [
+        0.3594,
+        0.275,
+        0.1609,
+        0.1209
+      ],
+      "style": {
+        "fill_name": "黄",
+        "fill": "#fbf633",
+        "stroke_name": "棕",
+        "stroke": "#7f481d",
+        "stroke_ratio": 0.02,
+        "multicolor": true,
+        "highlight_name": "黄",
+        "weight": 0.099
+      },
+      "style_zh": "黄字、棕描边、关键词黄色高亮、字高 5.3%（约 57px）",
+      "anim_in": {
+        "kind": "reveal",
+        "kind_zh": "逐字出现"
+      },
+      "anim_out": {
+        "kind": "cut_out",
+        "kind_zh": "直接消失"
+      },
+      "mid_motion": null,
+      "follows": true,
+      "part_of_picture": false,
+      "anchor": null,
+      "persistent": {
+        "cuts": 1
+      }
+    },
+    {
+      "id": "text_118",
+      "kind": "label",
+      "kind_zh": "文字标注",
+      "t0": 38.4,
+      "t1": 39.8,
+      "text": "4雨果带你看世界",
+      "lines": [
+        "4雨果带你看世界"
+      ],
+      "bbox": [
+        0.3016,
+        0.7125,
+        0.3969,
+        0.0986
+      ],
+      "style": {
+        "fill_name": "黑",
+        "fill": "#000204",
+        "stroke_name": "白",
+        "stroke": "#fafafa",
+        "stroke_ratio": 0.033,
+        "weight": 0.108
+      },
+      "style_zh": "黑字、白描边、字高 9.9%（约 106px）",
+      "anim_in": {
+        "kind": "pop",
+        "kind_zh": "缩放弹出"
+      },
+      "anim_out": {
+        "kind": "cut_out",
+        "kind_zh": "直接消失"
+      },
+      "mid_motion": null,
+      "follows": null,
+      "part_of_picture": false,
+      "anchor": null,
+      "persistent": null
+    },
+    {
+      "id": "text_119",
+      "kind": "subtitle",
+      "kind_zh": "字幕",
+      "t0": 38.5,
+      "t1": 39.8,
+      "text": "4 Hugo shows you the world",
+      "lines": [
+        "4 Hugo shows you the world"
+      ],
+      "bbox": [
+        0.343,
+        0.8764,
+        0.3148,
+        0.0556
+      ],
+      "style": {
+        "fill_name": "黑",
+        "fill": "#030c07",
+        "stroke_name": "白",
+        "stroke": "#d7efe3",
+        "stroke_ratio": 0.043,
+        "weight": 0.098
+      },
+      "style_zh": "黑字、白描边、字高 5.4%（约 59px）",
+      "anim_in": {
+        "kind": "reveal",
+        "kind_zh": "逐字出现"
+      },
+      "anim_out": null,
+      "mid_motion": null,
+      "follows": null,
+      "part_of_picture": false,
+      "anchor": null,
+      "persistent": null
+    },
+    {
+      "id": "text_120",
+      "kind": "subtitle",
+      "kind_zh": "字幕",
+      "t0": 40.0,
+      "t1": 41.1,
+      "text": "看世界",
+      "lines": [
+        "看世界"
+      ],
+      "bbox": [
+        0.4078,
+        0.2806,
+        0.1055,
+        0.1138
+      ],
+      "style": {
+        "fill_name": "白",
+        "fill": "#f0f4fb",
+        "stroke_name": "棕",
+        "stroke": "#9e5a3c",
+        "stroke_ratio": 0.021,
+        "box": true,
+        "box_name": "橙",
+        "box_color": "#d46d53",
+        "gradient": true,
+        "multicolor": true,
+        "highlight_name": "黄",
+        "weight": 0.106
+      },
+      "style_zh": "白字、棕描边、橙底框、渐变、关键词黄色高亮、字高 6.1%（约 66px）",
+      "anim_in": null,
+      "anim_out": {
+        "kind": "cut_out",
+        "kind_zh": "直接消失"
+      },
+      "mid_motion": null,
+      "follows": null,
+      "part_of_picture": false,
+      "anchor": null,
+      "persistent": null
+    },
+    {
+      "id": "text_122",
+      "kind": "label",
+      "kind_zh": "文字标注",
+      "t0": 40.0,
+      "t1": 41.4,
+      "text": "培养独立思考能力",
+      "lines": [
+        "培养独立思考能力"
+      ],
+      "bbox": [
+        0.293,
+        0.7139,
+        0.4125,
+        0.0986
+      ],
+      "style": {
+        "fill_name": "黑",
+        "fill": "#060606",
+        "stroke_name": "白",
+        "stroke": "#fafafa",
+        "stroke_ratio": 0.035,
+        "weight": 0.108
+      },
+      "style_zh": "黑字、白描边、字高 9.9%（约 106px）",
+      "anim_in": {
+        "kind": "fade",
+        "kind_zh": "淡入"
+      },
+      "anim_out": {
+        "kind": "cut_out",
+        "kind_zh": "直接消失"
+      },
+      "mid_motion": null,
+      "follows": null,
+      "part_of_picture": false,
+      "anchor": null,
+      "persistent": null
+    },
+    {
+      "id": "text_123",
+      "kind": "label",
+      "kind_zh": "文字标注",
+      "t0": 40.0,
+      "t1": 41.4,
+      "text": "Develop independent thinking skills",
+      "lines": [
+        "Develop independent thinking skills"
+      ],
+      "bbox": [
+        0.3,
+        0.875,
+        0.4008,
+        0.0569
+      ],
+      "style": {
+        "fill_name": "黄",
+        "fill": "#e7d781",
+        "stroke_name": "白",
+        "stroke": "#f5f2e0",
+        "stroke_ratio": 0.041,
+        "multicolor": true,
+        "highlight_name": "灰",
+        "weight": 0.155
+      },
+      "style_zh": "黄字、白描边、关键词灰色高亮、字高 5.1%（约 56px）",
+      "anim_in": {
+        "kind": "slide",
+        "kind_zh": "滑入"
+      },
+      "anim_out": {
+        "kind": "cut_out",
+        "kind_zh": "直接消失"
+      },
+      "mid_motion": null,
+      "follows": null,
+      "part_of_picture": false,
+      "anchor": null,
+      "persistent": null
+    },
+    {
+      "id": "text_124",
+      "kind": "subtitle",
+      "kind_zh": "字幕",
+      "t0": 41.5,
+      "t1": 44.2,
+      "text": "DisNE",
+      "lines": [
+        "DisNE"
+      ],
+      "bbox": [
+        0.4773,
+        0.1903,
+        0.0477,
+        0.0417
+      ],
+      "style": {
+        "fill_name": "青",
+        "fill": "#a7e4f2",
+        "weight": 0.064
+      },
+      "style_zh": "青字、字高 4.2%（约 45px）",
+      "anim_in": {
+        "kind": "cut",
+        "kind_zh": "直接出现"
+      },
+      "anim_out": {
+        "kind": "cut_out",
+        "kind_zh": "直接消失"
+      },
+      "mid_motion": null,
+      "follows": null,
+      "part_of_picture": false,
+      "anchor": null,
+      "persistent": null
+    },
+    {
+      "id": "text_128",
+      "kind": "subtitle",
+      "kind_zh": "字幕",
+      "t0": 41.4,
+      "t1": 42.6,
+      "text": "5 Mickey Wonderful House",
+      "lines": [
+        "5 Mickey Wonderful House"
+      ],
+      "bbox": [
+        0.3516,
+        0.8778,
+        0.2977,
+        0.0528
+      ],
+      "style": {
+        "fill": "#100c0a",
+        "fill_name": "黑",
+        "stroke": "#f8f6ec",
+        "stroke_name": "白",
+        "stroke_ratio": 0.045,
+        "weight": 0.082
+      },
+      "style_zh": "黑字、白描边、字高 5.1%（约 56px）",
+      "anim_in": null,
+      "anim_out": {
+        "kind": "slide_out",
+        "kind_zh": "滑出"
+      },
+      "mid_motion": true,
+      "follows": null,
+      "part_of_picture": false,
+      "anchor": null,
+      "persistent": null
+    },
+    {
+      "id": "text_130",
+      "kind": "label",
+      "kind_zh": "文字标注",
+      "t0": 42.7,
+      "t1": 44.2,
+      "text": "锻炼数学逻辑思维",
+      "lines": [
+        "锻炼数学逻辑思维"
+      ],
+      "bbox": [
+        0.2953,
+        0.7153,
+        0.4117,
+        0.0944
+      ],
+      "style": {
+        "fill_name": "黑",
+        "fill": "#000202",
+        "stroke_name": "白",
+        "stroke": "#f8fbfa",
+        "stroke_ratio": 0.033,
+        "weight": 0.112
+      },
+      "style_zh": "黑字、白描边、字高 9.4%（约 102px）",
+      "anim_in": null,
+      "anim_out": {
+        "kind": "cut_out",
+        "kind_zh": "直接消失"
+      },
+      "mid_motion": null,
+      "follows": null,
+      "part_of_picture": false,
+      "anchor": null,
+      "persistent": null
+    },
+    {
+      "id": "text_131",
+      "kind": "subtitle",
+      "kind_zh": "字幕",
+      "t0": 42.7,
+      "t1": 44.2,
+      "text": "Exercise mathematical logical thinking",
+      "lines": [
+        "Exercise mathematical logical thinking"
+      ],
+      "bbox": [
+        0.2852,
+        0.875,
+        0.4312,
+        0.0569
+      ],
+      "style": {
+        "fill_name": "黑",
+        "fill": "#030c07",
+        "stroke_name": "白",
+        "stroke": "#d7efe3",
+        "stroke_ratio": 0.043,
+        "weight": 0.08
+      },
+      "style_zh": "黑字、白描边、字高 5.7%（约 61px）",
+      "anim_in": null,
+      "anim_out": {
+        "kind": "cut_out",
+        "kind_zh": "直接消失"
+      },
+      "mid_motion": null,
+      "follows": null,
+      "part_of_picture": false,
+      "anchor": null,
+      "persistent": null
+    },
+    {
+      "id": "text_133",
+      "kind": "label",
+      "kind_zh": "文字标注",
+      "t0": 44.5,
+      "t1": 47.3,
+      "text": "新巴巴爸爸",
+      "lines": [
+        "新巴巴爸爸"
+      ],
+      "bbox": [
+        0.4219,
+        0.2403,
+        0.1602,
+        0.0639
+      ],
+      "style": {
+        "fill_name": "蓝",
+        "fill": "#c5e1ef",
+        "stroke_name": "灰",
+        "stroke": "#4d5248",
+        "stroke_ratio": 0.024,
+        "gradient": true,
+        "multicolor": true,
+        "highlight_name": "蓝",
+        "weight": 0.156
+      },
+      "style_zh": "蓝字、灰描边、渐变、关键词蓝色高亮、字高 6.0%（约 64px）",
+      "anim_in": {
+        "kind": "cut",
+        "kind_zh": "直接出现"
+      },
+      "anim_out": {
+        "kind": "cut_out",
+        "kind_zh": "直接消失"
+      },
+      "mid_motion": null,
+      "follows": null,
+      "part_of_picture": false,
+      "anchor": null,
+      "persistent": {
+        "cuts": 2
+      }
+    },
+    {
+      "id": "text_134",
+      "kind": "label",
+      "kind_zh": "文字标注",
+      "t0": 44.5,
+      "t1": 45.3,
+      "text": "6巴巴爸爸",
+      "lines": [
+        "6巴巴爸爸"
+      ],
+      "bbox": [
+        0.3781,
+        0.7125,
+        0.2422,
+        0.0958
+      ],
+      "style": {
+        "fill_name": "黑",
+        "fill": "#040404",
+        "stroke_name": "白",
+        "stroke": "#f8faf7",
+        "stroke_ratio": 0.041,
+        "weight": 0.111
+      },
+      "style_zh": "黑字、白描边、字高 9.6%（约 103px）",
+      "anim_in": {
+        "kind": "fade",
+        "kind_zh": "淡入"
+      },
+      "anim_out": {
+        "kind": "cut_out",
+        "kind_zh": "直接消失"
+      },
+      "mid_motion": null,
+      "follows": null,
+      "part_of_picture": false,
+      "anchor": null,
+      "persistent": null
+    },
+    {
+      "id": "text_136",
+      "kind": "label",
+      "kind_zh": "文字标注",
+      "t0": 45.4,
+      "t1": 46.2,
+      "text": "想象力丰富",
+      "lines": [
+        "想象力丰富"
+      ],
+      "bbox": [
+        0.3703,
+        0.7125,
+        0.2586,
+        0.0958
+      ],
+      "style": {
+        "fill_name": "黑",
+        "fill": "#020202",
+        "stroke_name": "白",
+        "stroke": "#f8faf7",
+        "stroke_ratio": 0.034,
+        "weight": 0.111
+      },
+      "style_zh": "黑字、白描边、字高 9.6%（约 103px）",
+      "anim_in": {
+        "kind": "fade",
+        "kind_zh": "淡入"
+      },
+      "anim_out": null,
+      "mid_motion": null,
+      "follows": null,
+      "part_of_picture": false,
+      "anchor": null,
+      "persistent": null
+    },
+    {
+      "id": "text_137",
+      "kind": "subtitle",
+      "kind_zh": "字幕",
+      "t0": 45.5,
+      "t1": 45.6,
+      "text": "imaginative",
+      "lines": [
+        "imaginative"
+      ],
+      "bbox": [
+        0.432,
+        0.8778,
+        0.1375,
+        0.0556
+      ],
+      "style": {
+        "fill_name": "黑",
+        "fill": "#030c07",
+        "stroke_name": "白",
+        "stroke": "#d7efe3",
+        "stroke_ratio": 0.043,
+        "weight": 0.095
+      },
+      "style_zh": "黑字、白描边、字高 5.6%（约 60px）",
+      "anim_in": {
+        "kind": "cut",
+        "kind_zh": "直接出现"
+      },
+      "anim_out": {
+        "kind": "cut_out",
+        "kind_zh": "直接消失"
+      },
+      "mid_motion": null,
+      "follows": null,
+      "part_of_picture": false,
+      "anchor": null,
+      "persistent": null
+    },
+    {
+      "id": "text_139",
+      "kind": "subtitle",
+      "kind_zh": "字幕",
+      "t0": 46.0,
+      "t1": 47.3,
+      "text": "Three views are soft",
+      "lines": [
+        "Three views are soft"
+      ],
+      "bbox": [
+        0.3875,
+        0.8806,
+        0.2266,
+        0.0499
+      ],
+      "style": {
+        "fill_name": "黑",
+        "fill": "#030c07",
+        "stroke_name": "白",
+        "stroke": "#d7efe3",
+        "stroke_ratio": 0.043,
+        "multicolor": true,
+        "highlight_name": "黑",
+        "weight": 0.078
+      },
+      "style_zh": "黑字、白描边、关键词黑色高亮、字高 4.9%（约 52px）",
+      "anim_in": null,
+      "anim_out": {
+        "kind": "pop_out",
+        "kind_zh": "缩小消失"
+      },
+      "mid_motion": null,
+      "follows": true,
+      "part_of_picture": false,
+      "anchor": null,
+      "persistent": null
+    },
+    {
+      "id": "text_140",
+      "kind": "label",
+      "kind_zh": "文字标注",
+      "t0": 46.2,
+      "t1": 47.3,
+      "text": "三观柔和",
+      "lines": [
+        "三观柔和"
+      ],
+      "bbox": [
+        0.393,
+        0.7097,
+        0.2125,
+        0.1056
+      ],
+      "style": {
+        "fill_name": "黑",
+        "fill": "#030303",
+        "stroke_name": "白",
+        "stroke": "#f7faf9",
+        "stroke_ratio": 0.035,
+        "weight": 0.102
+      },
+      "style_zh": "黑字、白描边、字高 10.4%（约 113px）",
+      "anim_in": null,
+      "anim_out": {
+        "kind": "cut_out",
+        "kind_zh": "直接消失"
+      },
+      "mid_motion": null,
+      "follows": null,
+      "part_of_picture": false,
+      "anchor": null,
+      "persistent": null
+    },
+    {
+      "id": "text_141",
+      "kind": "label",
+      "kind_zh": "文字标注",
+      "t0": 47.5,
+      "t1": 48.6,
+      "text": "沙拉与乖乖鸭",
+      "lines": [
+        "沙拉与乖乖鸭"
+      ],
+      "bbox": [
+        0.5125,
+        0.1444,
+        0.0679,
+        0.4722
+      ],
+      "style": {
+        "fill_name": "灰",
+        "fill": "#6f6e67",
+        "stroke_name": "白",
+        "stroke": "#c9c3b1",
+        "stroke_ratio": 0.003,
+        "box": true,
+        "box_name": "白",
+        "box_color": "#e0f5ff",
+        "weight": 0.016
+      },
+      "style_zh": "灰字、白描边、白底框、字高 43.2%（约 466px）",
+      "anim_in": {
+        "kind": "cut",
+        "kind_zh": "直接出现"
+      },
+      "anim_out": {
+        "kind": "fade_out",
+        "kind_zh": "淡出"
+      },
+      "mid_motion": null,
+      "follows": true,
+      "part_of_picture": false,
+      "anchor": null,
+      "persistent": null
+    },
+    {
+      "id": "text_142",
+      "kind": "label",
+      "kind_zh": "文字标注",
+      "t0": 47.4,
+      "t1": 48.8,
+      "text": "7沙拉和乖乖鸭",
+      "lines": [
+        "7沙拉和乖乖鸭"
+      ],
+      "bbox": [
+        0.3094,
+        0.7083,
+        0.3765,
+        0.1042
+      ],
+      "style": {
+        "fill_name": "黑",
+        "fill": "#000204",
+        "stroke_name": "白",
+        "stroke": "#fafcfc",
+        "stroke_ratio": 0.033,
+        "weight": 0.106
+      },
+      "style_zh": "黑字、白描边、字高 10.0%（约 108px）",
+      "anim_in": null,
+      "anim_out": {
+        "kind": "cut_out",
+        "kind_zh": "直接消失"
+      },
+      "mid_motion": null,
+      "follows": null,
+      "part_of_picture": false,
+      "anchor": null,
+      "persistent": null
+    },
+    {
+      "id": "text_143",
+      "kind": "subtitle",
+      "kind_zh": "字幕",
+      "t0": 47.5,
+      "t1": 48.8,
+      "text": "7 Salad and Good Duck",
+      "lines": [
+        "7 Salad and Good Duck"
+      ],
+      "bbox": [
+        0.3703,
+        0.8792,
+        0.2602,
+        0.0514
+      ],
+      "style": {
+        "fill_name": "黑",
+        "fill": "#030c07",
+        "stroke_name": "白",
+        "stroke": "#d7efe3",
+        "stroke_ratio": 0.043,
+        "weight": 0.103
+      },
+      "style_zh": "黑字、白描边、字高 5.1%（约 56px）",
+      "anim_in": {
+        "kind": "pop",
+        "kind_zh": "缩放弹出"
+      },
+      "anim_out": {
+        "kind": "cut_out",
+        "kind_zh": "直接消失"
+      },
+      "mid_motion": null,
+      "follows": null,
+      "part_of_picture": false,
+      "anchor": null,
+      "persistent": null
+    },
+    {
+      "id": "text_148",
+      "kind": "subtitle",
+      "kind_zh": "字幕",
+      "t0": 48.9,
+      "t1": 49.5,
+      "text": "Soft picture",
+      "lines": [
+        "Soft picture"
+      ],
+      "bbox": [
+        0.4312,
+        0.875,
+        0.1375,
+        0.0583
+      ],
+      "style": {
+        "fill": "#f4f5f3",
+        "fill_name": "白",
+        "stroke": "#17110d",
+        "stroke_name": "黑",
+        "stroke_ratio": 0.017,
+        "weight": 0.044
+      },
+      "style_zh": "白字、黑描边、字高 5.8%（约 63px）",
+      "anim_in": {
+        "kind": "cut",
+        "kind_zh": "直接出现"
+      },
+      "anim_out": null,
+      "mid_motion": null,
+      "follows": null,
+      "part_of_picture": false,
+      "anchor": null,
+      "persistent": null
+    },
+    {
+      "id": "text_149",
+      "kind": "label",
+      "kind_zh": "文字标注",
+      "t0": 49.5,
+      "t1": 50.8,
+      "text": "适合英语启蒙",
+      "lines": [
+        "适合英语启蒙"
+      ],
+      "bbox": [
+        0.3398,
+        0.7097,
+        0.3196,
+        0.1056
+      ],
+      "style": {
+        "fill_name": "黑",
+        "fill": "#020202",
+        "stroke_name": "白",
+        "stroke": "#f8f8f8",
+        "stroke_ratio": 0.031,
+        "weight": 0.106
+      },
+      "style_zh": "黑字、白描边、字高 10.0%（约 108px）",
+      "anim_in": null,
+      "anim_out": {
+        "kind": "cut_out",
+        "kind_zh": "直接消失"
+      },
+      "mid_motion": null,
+      "follows": true,
+      "part_of_picture": false,
+      "anchor": null,
+      "persistent": null
+    },
+    {
+      "id": "text_150",
+      "kind": "subtitle",
+      "kind_zh": "字幕",
+      "t0": 49.5,
+      "t1": 50.8,
+      "text": "Suitable for English enlightenment",
+      "lines": [
+        "Suitable for English enlightenment"
+      ],
+      "bbox": [
+        0.3047,
+        0.8764,
+        0.3914,
+        0.0556
+      ],
+      "style": {
+        "fill_name": "黑",
+        "fill": "#030c07",
+        "stroke_name": "白",
+        "stroke": "#d7efe3",
+        "stroke_ratio": 0.043,
+        "weight": 0.095
+      },
+      "style_zh": "黑字、白描边、字高 5.3%（约 57px）",
+      "anim_in": null,
+      "anim_out": {
+        "kind": "cut_out",
+        "kind_zh": "直接消失"
+      },
+      "mid_motion": null,
+      "follows": true,
+      "part_of_picture": false,
+      "anchor": null,
+      "persistent": null
+    },
+    {
+      "id": "text_152",
+      "kind": "label",
+      "kind_zh": "文字标注",
+      "t0": 51.0,
+      "t1": 51.6,
+      "text": "8小鼠波波",
+      "lines": [
+        "8小鼠波波"
+      ],
+      "bbox": [
+        0.3617,
+        0.7083,
+        0.2766,
+        0.1069
+      ],
+      "style": {
+        "fill_name": "黑",
+        "fill": "#040404",
+        "stroke_name": "白",
+        "stroke": "#f6f9f8",
+        "stroke_ratio": 0.031,
+        "weight": 0.103
+      },
+      "style_zh": "黑字、白描边、字高 10.3%（约 112px）",
+      "anim_in": {
+        "kind": "cut",
+        "kind_zh": "直接出现"
+      },
+      "anim_out": {
+        "kind": "cut_out",
+        "kind_zh": "直接消失"
+      },
+      "mid_motion": null,
+      "follows": null,
+      "part_of_picture": false,
+      "anchor": null,
+      "persistent": null
+    },
+    {
+      "id": "text_154",
+      "kind": "subtitle",
+      "kind_zh": "字幕",
+      "t0": 51.0,
+      "t1": 51.6,
+      "text": "8MouseBobo",
+      "lines": [
+        "8MouseBobo"
+      ],
+      "bbox": [
+        0.4219,
+        0.8833,
+        0.157,
+        0.0458
+      ],
+      "style": {
+        "fill_name": "黑",
+        "fill": "#030c07",
+        "stroke_name": "白",
+        "stroke": "#d7efe3",
+        "stroke_ratio": 0.043,
+        "weight": 0.083
+      },
+      "style_zh": "黑字、白描边、字高 4.6%（约 49px）",
+      "anim_in": {
+        "kind": "cut",
+        "kind_zh": "直接出现"
+      },
+      "anim_out": {
+        "kind": "cut_out",
+        "kind_zh": "直接消失"
+      },
+      "mid_motion": null,
+      "follows": null,
+      "part_of_picture": false,
+      "anchor": null,
+      "persistent": null
+    },
+    {
+      "id": "text_156",
+      "kind": "label",
+      "kind_zh": "文字标注",
+      "t0": 51.5,
+      "t1": 52.6,
+      "text": "培养生活自理好习惯",
+      "lines": [
+        "培养生活自理好习惯"
+      ],
+      "bbox": [
+        0.2594,
+        0.7042,
+        0.475,
+        0.1125
+      ],
+      "style": {
+        "fill_name": "黑",
+        "fill": "#174027",
+        "stroke_name": "白",
+        "stroke": "#020a02",
+        "stroke_ratio": 0.04,
+        "weight": 0.103
+      },
+      "style_zh": "黑字、白描边、字高 9.3%（约 101px）",
+      "anim_in": {
+        "kind": "cut",
+        "kind_zh": "直接出现"
+      },
+      "anim_out": {
+        "kind": "slide_out",
+        "kind_zh": "滑出"
+      },
+      "mid_motion": null,
+      "follows": true,
+      "part_of_picture": false,
+      "anchor": null,
+      "persistent": null
+    },
+    {
+      "id": "text_160",
+      "kind": "subtitle",
+      "kind_zh": "字幕",
+      "t0": 52.0,
+      "t1": 53.8,
+      "text": "Develop good habits of self-care",
+      "lines": [
+        "Develop good habits of self-care"
+      ],
+      "bbox": [
+        0.3195,
+        0.8764,
+        0.361,
+        0.0569
+      ],
+      "style": {
+        "fill_name": "黑",
+        "fill": "#030c07",
+        "stroke_name": "白",
+        "stroke": "#d7efe3",
+        "stroke_ratio": 0.043,
+        "multicolor": true,
+        "highlight_name": "黑",
+        "weight": 0.071
+      },
+      "style_zh": "黑字、白描边、关键词黑色高亮、字高 5.3%（约 58px）",
+      "anim_in": {
+        "kind": "reveal",
+        "kind_zh": "逐字出现"
+      },
+      "anim_out": {
+        "kind": "cut_out",
+        "kind_zh": "直接消失"
+      },
+      "mid_motion": true,
+      "follows": true,
+      "part_of_picture": false,
+      "anchor": null,
+      "persistent": null
+    },
+    {
+      "id": "text_161",
+      "kind": "label",
+      "kind_zh": "文字标注",
+      "t0": 53.0,
+      "t1": 53.6,
+      "text": "培养生活自理好习惯",
+      "lines": [
+        "培养生活自理好习惯"
+      ],
+      "bbox": [
+        0.2656,
+        0.7139,
+        0.4696,
+        0.0972
+      ],
+      "style": {
+        "fill_name": "黑",
+        "fill": "#060707",
+        "stroke_name": "白",
+        "stroke": "#f7faf9",
+        "stroke_ratio": 0.037,
+        "weight": 0.111
+      },
+      "style_zh": "黑字、白描边、字高 9.6%（约 103px）",
+      "anim_in": {
+        "kind": "pop",
+        "kind_zh": "缩放弹出"
+      },
+      "anim_out": {
+        "kind": "cut_out",
+        "kind_zh": "直接消失"
+      },
+      "mid_motion": null,
+      "follows": null,
+      "part_of_picture": false,
+      "anchor": null,
+      "persistent": null
+    },
+    {
+      "id": "text_162",
+      "kind": "label",
+      "kind_zh": "文字标注",
+      "t0": 54.0,
+      "t1": 54.6,
+      "text": "以上提到红蓝榜动画",
+      "lines": [
+        "以上提到红蓝榜动画"
+      ],
+      "bbox": [
+        0.2648,
+        0.7111,
+        0.4688,
+        0.1014
+      ],
+      "style": {
+        "fill_name": "黑",
+        "fill": "#020202",
+        "stroke_name": "白",
+        "stroke": "#fbfaf8",
+        "stroke_ratio": 0.032,
+        "weight": 0.105
+      },
+      "style_zh": "黑字、白描边、字高 10.1%（约 110px）",
+      "anim_in": {
+        "kind": "cut",
+        "kind_zh": "直接出现"
+      },
+      "anim_out": {
+        "kind": "cut_out",
+        "kind_zh": "直接消失"
+      },
+      "mid_motion": null,
+      "follows": null,
+      "part_of_picture": false,
+      "anchor": null,
+      "persistent": null
+    },
+    {
+      "id": "text_163",
+      "kind": "subtitle",
+      "kind_zh": "字幕",
+      "t0": 54.0,
+      "t1": 54.6,
+      "text": "The above mentioned red and blue list animation",
+      "lines": [
+        "The above mentioned red and blue list animation"
+      ],
+      "bbox": [
+        0.2266,
+        0.8806,
+        0.5477,
+        0.05
+      ],
+      "style": {
+        "fill_name": "黑",
+        "fill": "#030c07",
+        "stroke_name": "白",
+        "stroke": "#d7efe3",
+        "stroke_ratio": 0.043,
+        "weight": 0.112
+      },
+      "style_zh": "黑字、白描边、字高 4.7%（约 51px）",
+      "anim_in": {
+        "kind": "cut",
+        "kind_zh": "直接出现"
+      },
+      "anim_out": {
+        "kind": "cut_out",
+        "kind_zh": "直接消失"
+      },
+      "mid_motion": null,
+      "follows": null,
+      "part_of_picture": false,
+      "anchor": null,
+      "persistent": null
+    },
+    {
+      "id": "text_164",
+      "kind": "label",
+      "kind_zh": "文字标注",
+      "t0": 55.0,
+      "t1": 56.4,
+      "text": "我都打包在清单中",
+      "lines": [
+        "我都打包在清单中"
+      ],
+      "bbox": [
+        0.2891,
+        0.7028,
+        0.4187,
+        0.1167
+      ],
+      "style": {
+        "fill_name": "黑",
+        "fill": "#020202",
+        "stroke_name": "白",
+        "stroke": "#f7f6f4",
+        "stroke_ratio": 0.034,
+        "weight": 0.109
+      },
+      "style_zh": "黑字、白描边、字高 9.7%（约 105px）",
+      "anim_in": null,
+      "anim_out": {
+        "kind": "cut_out",
+        "kind_zh": "直接消失"
+      },
+      "mid_motion": null,
+      "follows": true,
+      "part_of_picture": false,
+      "anchor": null,
+      "persistent": null
+    },
+    {
+      "id": "text_165",
+      "kind": "subtitle",
+      "kind_zh": "字幕",
+      "t0": 55.0,
+      "t1": 56.4,
+      "text": "I packed it all in the list.",
+      "lines": [
+        "I packed it all in the list."
+      ],
+      "bbox": [
+        0.3656,
+        0.875,
+        0.2634,
+        0.0611
+      ],
+      "style": {
+        "fill_name": "黑",
+        "fill": "#030c07",
+        "stroke_name": "白",
+        "stroke": "#d7efe3",
+        "stroke_ratio": 0.043,
+        "weight": 0.109
+      },
+      "style_zh": "黑字、白描边、字高 4.9%（约 52px）",
+      "anim_in": null,
+      "anim_out": {
+        "kind": "cut_out",
+        "kind_zh": "直接消失"
+      },
+      "mid_motion": null,
+      "follows": true,
+      "part_of_picture": false,
+      "anchor": null,
+      "persistent": null
+    },
+    {
+      "id": "text_166",
+      "kind": "label",
+      "kind_zh": "文字标注",
+      "t0": 56.4,
+      "t1": 57.5,
+      "text": "需要的家长敲清单",
+      "lines": [
+        "需要的家长敲清单"
+      ],
+      "bbox": [
+        0.2867,
+        0.7111,
+        0.4219,
+        0.1014
+      ],
+      "style": {
+        "fill_name": "黑",
+        "fill": "#060707",
+        "stroke_name": "白",
+        "stroke": "#f5f6f4",
+        "stroke_ratio": 0.032,
+        "weight": 0.105
+      },
+      "style_zh": "黑字、白描边、字高 10.1%（约 110px）",
+      "anim_in": null,
+      "anim_out": {
+        "kind": "cut_out",
+        "kind_zh": "直接消失"
+      },
+      "mid_motion": null,
+      "follows": null,
+      "part_of_picture": false,
+      "anchor": null,
+      "persistent": null
+    },
+    {
+      "id": "text_167",
+      "kind": "subtitle",
+      "kind_zh": "字幕",
+      "t0": 56.4,
+      "t1": 57.5,
+      "text": "Parentswho need it knockthe list",
+      "lines": [
+        "Parentswho need it knockthe list"
+      ],
+      "bbox": [
+        0.3109,
+        0.8806,
+        0.3805,
+        0.0486
+      ],
+      "style": {
+        "fill_name": "黑",
+        "fill": "#030c07",
+        "stroke_name": "白",
+        "stroke": "#d7efe3",
+        "stroke_ratio": 0.043,
+        "weight": 0.109
+      },
+      "style_zh": "黑字、白描边、字高 4.9%（约 52px）",
+      "anim_in": null,
+      "anim_out": {
+        "kind": "cut_out",
+        "kind_zh": "直接消失"
+      },
+      "mid_motion": null,
+      "follows": null,
+      "part_of_picture": false,
+      "anchor": null,
+      "persistent": null
+    },
+    {
+      "id": "text_168",
+      "kind": "label",
+      "kind_zh": "文字标注",
+      "t0": 57.5,
+      "t1": 58.9,
+      "text": "公益分享给你",
+      "lines": [
+        "公益分享给你"
+      ],
+      "bbox": [
+        0.3375,
+        0.7,
+        0.3211,
+        0.1264
+      ],
+      "style": {
+        "fill_name": "黑",
+        "fill": "#0d0a0a",
+        "stroke_name": "白",
+        "stroke": "#f2eeed",
+        "stroke_ratio": 0.034,
+        "weight": 0.102
+      },
+      "style_zh": "黑字、白描边、字高 10.4%（约 113px）",
+      "anim_in": null,
+      "anim_out": null,
+      "mid_motion": null,
+      "follows": true,
+      "part_of_picture": false,
+      "anchor": null,
+      "persistent": null
+    },
+    {
+      "id": "text_169",
+      "kind": "subtitle",
+      "kind_zh": "字幕",
+      "t0": 57.5,
+      "t1": 58.9,
+      "text": "Charity to share with you",
+      "lines": [
+        "Charity to share with you"
+      ],
+      "bbox": [
+        0.357,
+        0.8722,
+        0.2852,
+        0.0625
+      ],
+      "style": {
+        "fill_name": "黑",
+        "fill": "#030c07",
+        "stroke_name": "白",
+        "stroke": "#d7efe3",
+        "stroke_ratio": 0.043,
+        "multicolor": true,
+        "highlight_name": "黑",
+        "weight": 0.098
+      },
+      "style_zh": "黑字、白描边、关键词黑色高亮、字高 5.6%（约 60px）",
+      "anim_in": null,
+      "anim_out": null,
+      "mid_motion": null,
+      "follows": true,
+      "part_of_picture": false,
+      "anchor": null,
+      "persistent": null
+    }
+  ],
+  "stickers": [
+    {
+      "kind": "static_sticker",
+      "kind_zh": "静态贴纸/图片",
+      "t0": 5.1,
+      "t1": 6.5,
+      "bbox": [
+        0.1,
+        0.091,
+        0.15,
+        0.818
+      ],
+      "animated": false,
+      "loop_period_s": null,
+      "looping": false,
+      "activity": 2.3,
+      "appears_mid_shot": true,
+      "disappears_mid_shot": false,
+      "crosses_cut": false,
+      "confidence": "confirmed",
+      "evidence": "周围画面在动、这一块不动且边界清楚",
+      "id": "sticker_01",
+      "image": "packaging/sticker_01.jpg",
+      "confirmed": true,
+      "what": "后期贴上的剧集海报或图形，不是底片里的物体",
+      "anchor": {
+        "line": "text_019",
+        "text": "It's easy to disrupt concentration.",
+        "rel": "after",
+        "dt": 0.8,
+        "word": null
+      }
+    },
+    {
+      "kind": "animated_sticker",
+      "kind_zh": "动态贴纸/GIF",
+      "t0": 16.7,
+      "t1": 19.4,
+      "bbox": [
+        0.35,
+        0.091,
+        0.1,
+        0.455
+      ],
+      "animated": true,
+      "loop_period_s": null,
+      "looping": false,
+      "activity": 4.2,
+      "appears_mid_shot": false,
+      "disappears_mid_shot": false,
+      "crosses_cut": true,
+      "confidence": "confirmed",
+      "id": "sticker_02",
+      "image": "packaging/sticker_02.jpg",
+      "confirmed": true,
+      "what": "后期贴上的剧集海报或图形，不是底片里的物体",
+      "anchor": {
+        "line": "text_059",
+        "text": "picky",
+        "rel": "after",
+        "dt": 0.1,
+        "word": null
+      },
+      "persistent": {
+        "cuts": 1
+      }
+    },
+    {
+      "kind": "static_sticker",
+      "kind_zh": "静态贴纸/图片",
+      "t0": 21.6,
+      "t1": 23.5,
+      "bbox": [
+        0.65,
+        0.636,
+        0.25,
+        0.273
+      ],
+      "animated": false,
+      "loop_period_s": null,
+      "looping": false,
+      "activity": 1.5,
+      "appears_mid_shot": true,
+      "disappears_mid_shot": false,
+      "crosses_cut": false,
+      "confidence": "confirmed",
+      "evidence": "周围画面在动、这一块不动且边界清楚",
+      "id": "sticker_03",
+      "image": "packaging/sticker_03.jpg",
+      "confirmed": true,
+      "what": "后期贴上的剧集海报或图形，不是底片里的物体",
+      "anchor": {
+        "line": "text_070",
+        "text": "exaggerated expression",
+        "rel": "after",
+        "dt": 0.1,
+        "word": null
+      }
+    },
+    {
+      "kind": "static_sticker",
+      "kind_zh": "静态贴纸/图片",
+      "t0": 24.6,
+      "t1": 26.0,
+      "bbox": [
+        0.1,
+        0.091,
+        0.1,
+        0.455
+      ],
+      "animated": false,
+      "loop_period_s": null,
+      "looping": false,
+      "activity": 0.8,
+      "appears_mid_shot": true,
+      "disappears_mid_shot": false,
+      "crosses_cut": false,
+      "confidence": "confirmed",
+      "evidence": "周围画面在动、这一块不动且边界清楚",
+      "id": "sticker_04",
+      "image": "packaging/sticker_04.jpg",
+      "confirmed": true,
+      "what": "后期贴上的剧集海报或图形，不是底片里的物体",
+      "anchor": {
+        "line": "text_077",
+        "text": "6 Engineering team paradise",
+        "rel": "after",
+        "dt": 0.9,
+        "word": null
+      }
+    },
+    {
+      "kind": "static_sticker",
+      "kind_zh": "静态贴纸/图片",
+      "t0": 32.1,
+      "t1": 33.5,
+      "bbox": [
+        0.35,
+        0.091,
+        0.3,
+        0.636
+      ],
+      "animated": false,
+      "loop_period_s": null,
+      "looping": false,
+      "activity": 0.4,
+      "appears_mid_shot": true,
+      "disappears_mid_shot": false,
+      "crosses_cut": false,
+      "confidence": "confirmed",
+      "evidence": "周围画面在动、这一块不动且边界清楚",
+      "id": "sticker_05",
+      "image": "packaging/sticker_05.jpg",
+      "confirmed": true,
+      "what": "后期贴上的剧集海报或图形，不是底片里的物体",
+      "anchor": {
+        "line": "text_096",
+        "text": "Teach children to manage their emotions",
+        "rel": "after",
+        "dt": 0.8,
+        "word": null
+      }
+    },
+    {
+      "kind": "animated_sticker",
+      "kind_zh": "动态贴纸/GIF",
+      "t0": 43.6,
+      "t1": 46.1,
+      "bbox": [
+        0.55,
+        0.091,
+        0.15,
+        0.182
+      ],
+      "animated": true,
+      "loop_period_s": null,
+      "looping": false,
+      "activity": 8.2,
+      "appears_mid_shot": false,
+      "disappears_mid_shot": false,
+      "crosses_cut": true,
+      "confidence": "confirmed",
+      "id": "sticker_06",
+      "image": "packaging/sticker_06.jpg",
+      "confirmed": true,
+      "what": "后期贴上的剧集海报或图形，不是底片里的物体",
+      "anchor": {
+        "line": "text_131",
+        "text": "Exercise mathematical logical thinking",
+        "rel": "during",
+        "dt": 0.9,
+        "word": null
+      },
+      "persistent": {
+        "cuts": 1
+      }
+    }
+  ],
+  "sfx": [
+    {
+      "t": 1.22,
+      "type": "ding",
+      "description": null,
+      "source": "effects_stem",
+      "confidence": "medium",
+      "on": null
+    },
+    {
+      "t": 4.33,
+      "type": "whoosh",
+      "description": null,
+      "source": "effects_stem",
+      "confidence": "medium",
+      "on": {
+        "type": "subtitle_in",
+        "what": "字幕「小猪佩奇」出现",
+        "dt": 0.17,
+        "ref": "text_021"
+      }
+    },
+    {
+      "t": 6.78,
+      "type": "pop",
+      "description": null,
+      "source": "effects_stem",
+      "confidence": "medium",
+      "on": {
+        "type": "subtitle_in",
+        "what": "字幕「easy to learn ba」出现",
+        "dt": 0.12,
+        "ref": "text_028"
+      }
+    },
+    {
+      "t": 8.28,
+      "type": "ding",
+      "description": null,
+      "source": "effects_stem",
+      "confidence": "medium",
+      "on": null
+    },
+    {
+      "t": 10.13,
+      "type": "pop",
+      "description": null,
+      "source": "effects_stem",
+      "confidence": "medium",
+      "on": null
+    },
+    {
+      "t": 11.06,
+      "type": "pop",
+      "description": null,
+      "source": "effects_stem",
+      "confidence": "medium",
+      "on": null
+    },
+    {
+      "t": 13.19,
+      "type": "ding",
+      "description": null,
+      "source": "effects_stem",
+      "confidence": "medium",
+      "on": {
+        "type": "cut",
+        "what": "切镜",
+        "dt": 0.11,
+        "ref": null
+      }
+    },
+    {
+      "t": 14.63,
+      "type": "click",
+      "description": null,
+      "source": "effects_stem",
+      "confidence": "medium",
+      "on": null
+    },
+    {
+      "t": 15.11,
+      "type": "click",
+      "description": null,
+      "source": "effects_stem",
+      "confidence": "medium",
+      "on": {
+        "type": "label_in",
+        "what": "文字标注「爱发脾气」出现",
+        "dt": -0.11,
+        "ref": "text_056"
+      }
+    },
+    {
+      "t": 15.67,
+      "type": "pop",
+      "description": null,
+      "source": "effects_stem",
+      "confidence": "medium",
+      "on": {
+        "type": "cut",
+        "what": "切镜",
+        "dt": -0.07,
+        "ref": null
+      }
+    },
+    {
+      "t": 16.87,
+      "type": "pop",
+      "description": null,
+      "source": "effects_stem",
+      "confidence": "medium",
+      "on": {
+        "type": "label_in",
+        "what": "文字标注「看完孩子脾气变差」出现",
+        "dt": 0.03,
+        "ref": "text_060"
+      }
+    },
+    {
+      "t": 18.18,
+      "type": "ding",
+      "description": null,
+      "source": "effects_stem",
+      "confidence": "medium",
+      "on": null
+    },
+    {
+      "t": 19.26,
+      "type": "click",
+      "description": null,
+      "source": "effects_stem",
+      "confidence": "medium",
+      "on": null
+    },
+    {
+      "t": 20.52,
+      "type": "pop",
+      "description": null,
+      "source": "effects_stem",
+      "confidence": "medium",
+      "on": {
+        "type": "subtitle_in",
+        "what": "字幕「exaggerated expr」出现",
+        "dt": -0.02,
+        "ref": "text_070"
+      }
+    },
+    {
+      "t": 23.88,
+      "type": "pop",
+      "description": null,
+      "source": "effects_stem",
+      "confidence": "medium",
+      "on": {
+        "type": "label_in",
+        "what": "文字标注「画面闪烁刺眼」出现",
+        "dt": 0.12,
+        "ref": "text_080"
+      }
+    },
+    {
+      "t": 25.16,
+      "type": "click",
+      "description": null,
+      "source": "effects_stem",
+      "confidence": "medium",
+      "on": {
+        "type": "label_in",
+        "what": "文字标注「伤眼睛还影响专注力」出现",
+        "dt": 0.14,
+        "ref": "text_082"
+      }
+    },
+    {
+      "t": 25.78,
+      "type": "ding",
+      "description": null,
+      "source": "effects_stem",
+      "confidence": "medium",
+      "on": null
+    },
+    {
+      "t": 31.06,
+      "type": "pop",
+      "description": null,
+      "source": "effects_stem",
+      "confidence": "medium",
+      "on": null
+    },
+    {
+      "t": 32.43,
+      "type": "pop",
+      "description": null,
+      "source": "effects_stem",
+      "confidence": "medium",
+      "on": {
+        "type": "label_in",
+        "what": "文字标注「科普生活常识和简单科学知识」出现",
+        "dt": 0.07,
+        "ref": "text_100"
+      }
+    },
+    {
+      "t": 34.58,
+      "type": "ding",
+      "description": null,
+      "source": "effects_stem",
+      "confidence": "medium",
+      "on": {
+        "type": "cut",
+        "what": "切镜",
+        "dt": -0.08,
+        "ref": null
+      }
+    },
+    {
+      "t": 41.09,
+      "type": "ding",
+      "description": null,
+      "source": "effects_stem",
+      "confidence": "medium",
+      "on": null
+    },
+    {
+      "t": 42.74,
+      "type": "click",
+      "description": null,
+      "source": "effects_stem",
+      "confidence": "medium",
+      "on": {
+        "type": "label_in",
+        "what": "文字标注「锻炼数学逻辑思维」出现",
+        "dt": -0.04,
+        "ref": "text_130"
+      }
+    },
+    {
+      "t": 43.77,
+      "type": "ding",
+      "description": null,
+      "source": "effects_stem",
+      "confidence": "medium",
+      "on": {
+        "type": "sticker_in",
+        "what": "动态贴纸/GIF出现",
+        "dt": -0.17,
+        "ref": "sticker_06"
+      }
+    },
+    {
+      "t": 46.98,
+      "type": "pop",
+      "description": null,
+      "source": "effects_stem",
+      "confidence": "medium",
+      "on": null
+    },
+    {
+      "t": 47.41,
+      "type": "ding",
+      "description": null,
+      "source": "effects_stem",
+      "confidence": "medium",
+      "on": {
+        "type": "label_in",
+        "what": "文字标注「7沙拉和乖乖鸭」出现",
+        "dt": -0.01,
+        "ref": "text_142"
+      }
+    },
+    {
+      "t": 50.71,
+      "type": "ding",
+      "description": null,
+      "source": "effects_stem",
+      "confidence": "medium",
+      "on": {
+        "type": "cut",
+        "what": "切镜",
+        "dt": 0.09,
+        "ref": null
+      }
+    },
+    {
+      "t": 53.56,
+      "type": "ding",
+      "description": null,
+      "source": "effects_stem",
+      "confidence": "medium",
+      "on": {
+        "type": "cut",
+        "what": "切镜",
+        "dt": 0.173,
+        "ref": null
+      }
+    },
+    {
+      "t": 56.28,
+      "type": "pop",
+      "description": null,
+      "source": "effects_stem",
+      "confidence": "medium",
+      "on": {
+        "type": "label_in",
+        "what": "文字标注「需要的家长敲清单」出现",
+        "dt": 0.12,
+        "ref": "text_166"
+      }
+    }
+  ]
+}

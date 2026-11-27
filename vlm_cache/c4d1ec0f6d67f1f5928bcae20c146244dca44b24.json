@@ -1,0 +1,96 @@
+{
+  "label_probs": {
+    "live_action": 0.08,
+    "ai_video": 0.12,
+    "avatar": 0.0,
+    "cg_3d": 0.05,
+    "code_render": 0.15,
+    "screen_capture": 0.18,
+    "still_motion": 0.22,
+    "static_hold": 0.15,
+    "anim_2d": 0.03,
+    "stop_motion": 0.02,
+    "film_footage": 0.0
+  },
+  "image_source": "graphic",
+  "evidence": [
+    "画面主体是带圆角白边的竖版节目海报卡片，边缘锐利、印刷/矢量排版清晰，非实拍景深自然过渡",
+    "JoJo卡为无描边3D角色群像+中文标题条，几何稳定、材质塑料感统一，属现成CG宣发图",
+    "Diana卡主体为真实儿童照片（金发双马尾、举手、皮肤毛孔与发丝可见）嵌在粉紫渐变+卡通底栏的平面设计里",
+    "时间轴多帧显示卡片在约00:13.3–00:14.9间硬切/切换（JoJo→小公主戴安娜），卡片内部无独立骨骼或逐帧动画",
+    "背景虚化粉红毛绒玩偶/布偶仅作景深衬底，parallax≈0、camera_traj=static，主体几乎无位移",
+    "底部大号描边中文字幕+英文字幕为后期叠加，非场景内实物文字",
+    "整体像手机竖屏里展示的节目封面/推荐卡，或剪映类模板把静图卡片叠在轻微动态背景上"
+  ],
+  "generator_guess": "unknown（海报素材来自超级宝贝JoJo/Love Diana官方宣发；成片更像剪映/CapCut模板或短视频封面轮播）",
+  "description": "竖屏镜头，居中大面积圆角节目海报卡。先持超级宝贝JOJO第二季3D角色群像封面（中英标题），后切至Love Diana小公主戴安娜封面（真实女孩照片+彩虹/独角兽卡通底）。背景为室内墙面+严重虚化的粉红毛绒玩偶侧影。机位固定，卡片本身基本静止或极轻微缩放，靠硬切换卡；底部叠加中文主标题与英文翻译字幕。",
+  "shot_size": "中景",
+  "camera_move": "固定",
+  "style": "平面设计海报叠轻微实拍/虚化背景：①印刷/数字平面介质+局部嵌入实拍人像与3D CG角色静帧，无手绘描边；②海报区平滑渐变与矢量色块，人像区可见皮肤毛孔发丝，背景毛绒有织物颗粒但强烈高斯虚化；③均匀室内散射光，卡片高饱和、对比干净；④手机竖屏构图，浅景深前景/背景虚化，无电影级Bokeh光斑",
+  "overlay_text": [
+    "坏习惯一学就会",
+    "Bad habits are easy to learn",
+    "4小公主戴安娜",
+    "4 Little Princess Diana"
+  ],
+  "aspects": {
+    "framing": {
+      "shot_size": "中景",
+      "camera_angle": "平视",
+      "composition": "主体海报绝对居中，上下留字幕与虚化背景，竖屏"
+    },
+    "camera": {
+      "camera_support": "三脚架/支架固定",
+      "lens": "无法判断",
+      "speed": "正常"
+    },
+    "lighting": {
+      "location": "室内；白天或常亮灯；简单墙面场景",
+      "key_light": "不适用（主体为平面图卡，环境光均匀）",
+      "light_quality": "柔光",
+      "fill_light": "不适用",
+      "rim_light": "无",
+      "catchlight": "不适用（海报内人像自带眼神光，非本镜布光）",
+      "practicals": "无可见灯具",
+      "color_temp": "中性偏暖",
+      "lighting_setup": "不适用"
+    },
+    "grade": {
+      "color_grade": "高饱和儿童向鲜艳调，海报原色保留，背景略降对比"
+    }
+  },
+  "material_origin": "mixed",
+  "embedded_assets": [
+    {
+      "kind": "ai_image",
+      "description": "超级宝贝JOJO竖版3D角色宣发海报（含父母与三孩CG形象、中文标题条）居中全幅",
+      "is_real_material": false
+    },
+    {
+      "kind": "photo",
+      "description": "Love Diana封面中央真实女孩半身照片（金发双马尾、举手微笑）",
+      "is_real_material": true
+    },
+    {
+      "kind": "logo",
+      "description": "海报内Love Diana/超级宝贝JOJO品牌标题与卡通底栏角色",
+      "is_real_material": false
+    },
+    {
+      "kind": "photo",
+      "description": "背景虚化粉红毛绒玩偶实拍纹理（非主体）",
+      "is_real_material": true
+    }
+  ],
+  "ai_edits": [],
+  "performance": null,
+  "replication": {
+    "image_prompt": "竖屏中景，居中一张大圆角白色描边的儿童节目海报卡片，卡片为Love Diana风格：上方真实金发双马尾小女孩半身照片双手张开微笑，下方粉紫彩虹渐变底与小独角兽卡通条，中文标题小公主戴安娜；背景室内浅色墙，左侧严重虚化的粉红毛绒玩偶侧影；均匀柔光，高饱和儿童向色彩，底部预留字幕条空间，无黑色线稿描边",
+    "video_prompt": "竖屏固定机位，居中节目海报卡片从超级宝贝JOJO 3D群像封面硬切或短淡入切换为Love Diana真实女孩封面，卡片主体姿态锚定几乎不动，仅有极轻微呼吸感缩放或边缘光，背景虚化粉红毛绒保持静止，底部中英文字幕保持，无人物肢体大动作，无运镜推拉",
+    "video_prompt_en": "Vertical locked-off shot, centered kids-show poster card hard-cuts or brief crossfades from Super JoJo 3D cast cover to Love Diana real-girl cover; card stays pose-anchored with only tiny scale breathe, blurred pink plush background static, bilingual bottom captions hold, no large body motion, no camera move",
+    "motion_prompt": "卡片在固定构图下硬切或短暂交叉溶解换成下一张海报，整体极轻微缩放呼吸，背景毛绒不动，字幕不变",
+    "motion_prompt_en": "Poster card hard-cuts or brief cross-dissolves to the next cover under locked framing, tiny scale breathe only, plush background still, captions unchanged"
+  },
+  "_model": "grok-4.5",
+  "_seconds": 42.4
+}

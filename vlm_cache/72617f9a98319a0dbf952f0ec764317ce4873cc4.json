@@ -1,0 +1,113 @@
+{
+  "label_probs": {
+    "live_action": 0.0,
+    "ai_video": 0.08,
+    "avatar": 0.0,
+    "cg_3d": 0.82,
+    "code_render": 0.05,
+    "screen_capture": 0.0,
+    "still_motion": 0.02,
+    "static_hold": 0.0,
+    "anim_2d": 0.03,
+    "stop_motion": 0.0,
+    "film_footage": 0.0
+  },
+  "image_source": "graphic",
+  "evidence": [
+    "画面主体为无描边光滑塑料质感的卡通角色（黄鸟、蓝鸟、红衣小雨果），几何干净、材质规则、无手指/肢体形变",
+    "背景晾衣绳、衣物、室内布景为稳定 3D 模型，光影一致、无纹理沸腾或帧间漂移",
+    "中央竖版节目卡「WHAT'S THE BIG IDEA?」与红衣角色为清晰 3D 渲染卡片，边缘锐利、反射高光稳定",
+    "角色仅有轻微头部/身体锚定微动，运动精确无形变，符合传统 3D 动画而非 AI 视频常见破绽",
+    "hints: camera=static, local_motion_ratio低, pose_change低, motion_regime=anchored_pose，与 3D 角色微动一致"
+  ],
+  "generator_guess": "Blender/C4D 或同类儿童教育 IP 3D 管线（雨果/雨果带你看世界类节目包装）",
+  "description": "横屏中近景，固定机位：左侧黄鸟卡通角色背/侧对镜头，右侧蓝粉帽大嘴鸟面向中央；两人中间竖立一张带圆角的红色节目卡，卡上有中文「雨果带你看世界」、英文 WHAT'S THE BIG IDEA? 立体字与红衣小雨果站在大问号旁。背景为室内晾衣场景（绳上挂白/蓝衣物、暖色灯光）。角色几乎静止，仅有极轻微头部/身体呼吸感微动；节目卡稳定居中。后期叠加中文字幕与英文字幕。",
+  "shot_size": "中景",
+  "camera_move": "固定",
+  "style": "无描边 3D CG 卡通渲染；光滑塑料/软胶角色材质与布料衣物；柔和室内暖光漫射+轻微轮廓光；浅景深前景角色略虚、卡片清晰，高光柔和无强 Bloom",
+  "overlay_text": [
+    "4雨果带你看世界",
+    "4 Hugo shows you the world",
+    "培养独立思考能力",
+    "Develop independent thinking skills"
+  ],
+  "aspects": {
+    "framing": {
+      "shot_size": "中景",
+      "camera_angle": "平视",
+      "composition": "左右角色对称夹中央竖版卡片（框中框），横屏"
+    },
+    "camera": {
+      "camera_support": "三脚架/支架固定",
+      "lens": "无法判断",
+      "speed": "正常"
+    },
+    "lighting": {
+      "location": "室内；暖色儿童房/工作室场景",
+      "key_light": "正面略上方柔光",
+      "light_quality": "柔光，阴影边缘软",
+      "fill_light": "有环境补光，暗部仍可见",
+      "rim_light": "角色边缘有轻微暖色轮廓光",
+      "catchlight": "不适用（卡通大眼高光为材质点状高光）",
+      "practicals": "背景暖色灯、晾衣环境光",
+      "color_temp": "暖",
+      "lighting_setup": "正面柔光主光 + 暖色环境填充与轻微轮廓光"
+    },
+    "grade": {
+      "color_grade": "高饱和儿童向暖色，红黄蓝主色鲜明，暗部干净"
+    }
+  },
+  "material_origin": "rendered",
+  "embedded_assets": [
+    {
+      "kind": "logo",
+      "description": "中央竖版节目封面卡：雨果带你看世界 / WHAT'S THE BIG IDEA? 与红衣小雨果+大问号（3D 渲染资产，非实拍贴图）",
+      "is_real_material": false
+    }
+  ],
+  "ai_edits": [],
+  "performance": {
+    "who": "黄鸟与蓝鸟（两侧卡通角色）",
+    "emotion": "好奇",
+    "intensity": "low",
+    "face": "大眼朝向中央卡片，几乎无表情变化",
+    "body": "身体朝向中央，仅极轻微头部/躯干锚定微动",
+    "arc": [],
+    "voice": "",
+    "key": false,
+    "move": "",
+    "movers": 0,
+    "full_body": null,
+    "backdrop": "",
+    "en": "both characters face the center card with large eyes; only tiny anchored head/body micro-motion"
+  },
+  "replication": {
+    "image_prompt": "横屏中景平视，传统无描边 3D CG 儿童卡通：左侧黄色圆润小鸟背侧对镜头，右侧蓝色粉帽大嘴鸟面向中央，中间竖立圆角红底节目卡，卡上金色/白色中文「雨果带你看世界」、立体英文 WHAT'S THE BIG IDEA? 与红衣小雨果站在巨大问号旁；背景室内晾衣绳挂白蓝衣物，暖色柔光漫射，角色光滑塑料材质，轻微轮廓光，浅景深，高饱和暖色儿童向",
+    "video_prompt": "固定机位，两侧卡通鸟角色身体与朝向保持锚定，仅有极轻微呼吸感头部微动，中央 3D 节目卡稳定不动，背景衣物与灯光静止，无大幅肢体动作，持续展示节目卡与两侧角色注视",
+    "video_prompt_en": "Locked-off camera, two side cartoon birds stay pose-anchored facing the center card with only tiny breathing head micro-motion, central 3D show card remains perfectly still, background laundry and warm lights static, no large limb moves",
+    "motion_prompt": "角色仅保持锚定姿态下的极轻微头部呼吸微动，节目卡与背景完全静止，固定机位",
+    "motion_prompt_en": "characters only tiny anchored breathing head micro-motion, show card and background fully still, locked camera"
+  },
+  "segments": [
+    {
+      "description": "固定中景：左右黄鸟与蓝鸟夹中央「雨果带你看世界 / WHAT'S THE BIG IDEA?」节目卡，角色轻微锚定微动；叠字「4雨果带你看世界」「4 Hugo shows you the world」",
+      "replication": {
+        "video_prompt": "固定机位中景，黄鸟与蓝鸟分列左右注视中央红色节目卡，身体朝向锚定，仅极轻头部微动，卡片与背景晾衣场景静止，字幕显示 4雨果带你看世界 / 4 Hugo shows you the world",
+        "video_prompt_en": "Locked mid-shot, yellow and blue birds flank the central red show card, pose-anchored with tiny head micro-motion only, card and laundry background still, subtitles 4 Hugo shows you the world",
+        "motion_prompt": "两侧角色极轻头部微动，其余静止，固定镜头",
+        "motion_prompt_en": "tiny head micro-motion on both side characters only, everything else still, locked camera"
+      }
+    },
+    {
+      "description": "同一机位跳剪续段：同样构图与角色微动，叠字改为「培养独立思考能力」「Develop independent thinking skills」，节目卡仍居中稳定",
+      "replication": {
+        "video_prompt": "同一固定机位与构图，黄鸟蓝鸟继续锚定注视中央节目卡并带极轻微动，背景不动，字幕切换为培养独立思考能力 / Develop independent thinking skills",
+        "video_prompt_en": "Same locked framing, birds remain pose-anchored gazing at the center card with tiny micro-motion, background still, subtitles switch to Develop independent thinking skills",
+        "motion_prompt": "角色持续极轻锚定微动，卡片背景静止，仅字幕内容不同",
+        "motion_prompt_en": "continued tiny anchored micro-motion, card and background still, only subtitle text differs"
+      }
+    }
+  ],
+  "_model": "grok-4.5",
+  "_seconds": 24.0
+}

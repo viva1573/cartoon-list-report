@@ -1,0 +1,96 @@
+{
+  "label_probs": {
+    "live_action": 0.0,
+    "ai_video": 0.05,
+    "avatar": 0.0,
+    "cg_3d": 0.78,
+    "code_render": 0.02,
+    "screen_capture": 0.0,
+    "still_motion": 0.08,
+    "static_hold": 0.02,
+    "anim_2d": 0.05,
+    "stop_motion": 0.0,
+    "film_footage": 0.0
+  },
+  "image_source": "graphic",
+  "evidence": [
+    "背景为无描边光滑塑料感3D卡通角色：左侧粉紫绵羊/羊驼造型、右侧黑身黄帽角色，几何干净、材质规则、无手指形变或纹理沸腾",
+    "中心叠加带圆角白边的竖版海报卡片，卡片内为超级宝贝JOJO第二季角色群像（婴儿、女孩、男孩、父母），典型儿童向3D CG渲染",
+    "时间轴多帧显示卡片与背景角色相对位置几乎固定，仅有极轻微姿态/呼吸级变化，符合anchored_pose与低local_motion",
+    "中英文字幕「坏习惯一学就会 / Bad habits are easy to learn」为后期叠加，非场景内实物文字",
+    "无传感器噪声、手持抖动、对焦呼吸；光影一致、运动精确无形变，排除实拍与典型AI视频破绽"
+  ],
+  "generator_guess": "传统儿童向3D CG管线（Maya/Blender等）+ 剪映/AE后期叠卡片与字幕",
+  "description": "横屏儿童教育动画镜头：室内花壁纸房间，左侧粉紫3D卡通羊驼/绵羊角色侧脸看向中心，右侧黑身黄帽角色背影；画面正中叠加大尺寸圆角白边竖版海报，海报为超级宝贝JOJO第二季群像（中心绿衣婴儿JOJO、粉衣女孩、蓝衣男孩及父母）；镜头基本固定，主体姿态锚定，仅有极轻微角色微动；底部叠加中英文字幕。",
+  "shot_size": "中景",
+  "camera_move": "固定",
+  "style": "无描边3D CG卡通渲染、光滑塑料/软胶材质、柔和漫射室内光、低反差明亮儿童向配色、轻微景深虚化背景",
+  "overlay_text": [
+    "坏习惯一学就会",
+    "Bad habits are easy to learn"
+  ],
+  "aspects": {
+    "framing": {
+      "shot_size": "中景",
+      "camera_angle": "平视",
+      "composition": "中心叠卡片框中框，左右角色对称夹持，横屏"
+    },
+    "camera": {
+      "camera_support": "三脚架/支架固定",
+      "lens": "无法判断",
+      "speed": "正常"
+    },
+    "lighting": {
+      "location": "室内；白天；儿童房/花壁纸房间",
+      "key_light": "不适用（CG场景光）",
+      "light_quality": "柔光",
+      "fill_light": "不适用",
+      "rim_light": "不适用",
+      "catchlight": "不适用",
+      "practicals": "不适用",
+      "color_temp": "中性偏暖",
+      "lighting_setup": "不适用"
+    },
+    "grade": {
+      "color_grade": "高饱和明亮儿童向，依据：粉紫/黄帽高饱和、背景浅色壁纸"
+    }
+  },
+  "material_origin": "rendered",
+  "embedded_assets": [
+    {
+      "kind": "logo",
+      "description": "中心海报卡片上的超级宝贝JOJO第二季标题与角色群像（节目官方视觉）",
+      "is_real_material": false
+    },
+    {
+      "kind": "ai_image",
+      "description": "中心圆角白边竖版JOJO海报整图（作为叠加图形资产）",
+      "is_real_material": false
+    }
+  ],
+  "ai_edits": [],
+  "performance": {
+    "who": "左侧粉紫羊驼角色",
+    "emotion": "无奈",
+    "intensity": "low",
+    "face": "眉微垂、嘴角略下压、侧脸看向中心卡片",
+    "body": "身体基本静止，头部朝向中心",
+    "arc": [],
+    "voice": "",
+    "key": false,
+    "move": "",
+    "movers": 0,
+    "full_body": null,
+    "backdrop": "",
+    "en": "slightly drooped brows, corners of mouth pressed down, head turned toward center card; body mostly still"
+  },
+  "replication": {
+    "image_prompt": "横屏中景，平视固定机位，儿童房花壁纸背景。左侧粉紫光滑无描边3D卡通羊驼侧脸朝右，表情略无奈；右侧黑身黄帽3D卡通角色背影。画面正中叠加圆角白边竖版海报：超级宝贝JOJO第二季群像，中心绿衣婴儿、粉衣女孩、蓝衣男孩及父母，明亮渐变背景。柔和漫射室内光，塑料感光滑材质，低反差高饱和儿童向，背景轻微虚化。",
+    "video_prompt": "镜头固定，主体核心姿态锚定：左右3D卡通角色几乎不动，仅有极轻微呼吸级微动与眼神/嘴角细微变化；中心JOJO海报卡片静止叠在画面中央；无大幅肢体动作、无运镜推拉；保持光滑无描边3D CG质感与柔和室内光。",
+    "video_prompt_en": "Locked-off camera, anchored poses: left pink-purple 3D cartoon alpaca and right black character with yellow hat barely move, only subtle breathing-level micro-motion; centered JOJO season-2 poster card stays static; no large limb actions or camera moves; keep clean unoutlined 3D CG plastic look and soft indoor lighting.",
+    "motion_prompt": "固定机位，左右角色姿态锚定，仅极轻微头部与面部微动，中心海报卡片完全静止，无运镜。",
+    "motion_prompt_en": "Static camera, characters hold anchored poses with only tiny head/face micro-motion, center poster card fully still, no camera move."
+  },
+  "_model": "grok-4.5",
+  "_seconds": 18.6
+}

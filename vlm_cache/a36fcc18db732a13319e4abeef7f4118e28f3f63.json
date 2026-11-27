@@ -1,0 +1,87 @@
+{
+  "label_probs": {
+    "live_action": 0.0,
+    "ai_video": 0.0,
+    "avatar": 0.0,
+    "cg_3d": 0.0,
+    "code_render": 0.05,
+    "screen_capture": 0.0,
+    "still_motion": 0.08,
+    "static_hold": 0.82,
+    "anim_2d": 0.05,
+    "stop_motion": 0.0,
+    "film_footage": 0.0
+  },
+  "image_source": "graphic",
+  "evidence": [
+    "整段镜头中心是一张固定的 Love Diana 封面卡片，内部人物与卡通角色完全无独立运动",
+    "多帧时间码（00:14.933–00:15.100）对比显示卡片位置、大小、内容像素级不变，仅有极轻微整体缩放/抖动可能来自后期合成",
+    "绿色粉笔黑板+白色虚线粉笔框为典型 MG/模板背景，卡片带圆角白边与投影，属平面贴图",
+    "底部中英文字幕为后期叠加，非场景内实物文字",
+    "hints: camera=static, local_motion_ratio=0, pose_change=0, kenburns_score≈0, dup_ratio=0"
+  ],
+  "generator_guess": "剪映/AE 模板或类似 MG 卡片定格",
+  "description": "横屏镜头：绿色粉笔黑板背景中央有白色虚线手绘矩形框，框内居中放置一张竖版圆角 Love Diana（小公主戴安娜）封面图——金发双马尾女孩双手张开微笑，下方有彩虹与卡通独角兽/角色；卡片全程静止定格，无推拉摇移；底部叠加白色描边中文标题「4小公主戴安娜」与英文「4 Little Princess Diana」。",
+  "shot_size": "中景",
+  "camera_move": "固定",
+  "style": "平面图形合成/MG 卡片质感；印刷品封面图（写实儿童摄影+2D卡通插画混排）；柔和粉彩高饱和；无真实镜头光学虚化，边缘干净的数字投影与粉笔纹理背景",
+  "overlay_text": [
+    "4小公主戴安娜",
+    "4 Little Princess Diana"
+  ],
+  "aspects": {
+    "framing": {
+      "shot_size": "中景",
+      "camera_angle": "平视",
+      "composition": "主体卡片绝对居中，外框对称留白，横屏"
+    },
+    "camera": {
+      "camera_support": "不适用",
+      "lens": "不适用",
+      "speed": "不适用"
+    },
+    "lighting": {
+      "location": "不适用",
+      "key_light": "不适用",
+      "light_quality": "不适用",
+      "fill_light": "不适用",
+      "rim_light": "不适用",
+      "catchlight": "不适用",
+      "practicals": "不适用",
+      "color_temp": "不适用",
+      "lighting_setup": "不适用"
+    },
+    "grade": {
+      "color_grade": "高饱和粉彩儿童向，封面图本身偏亮粉紫，背景纯绿粉笔质感"
+    }
+  },
+  "material_origin": "mixed",
+  "embedded_assets": [
+    {
+      "kind": "product_photo",
+      "description": "中央 Love Diana / 小公主戴安娜竖版封面图（含真实儿童写真+底部2D卡通角色条），作为静帧贴图嵌入",
+      "is_real_material": true
+    },
+    {
+      "kind": "logo",
+      "description": "封面上的 Love Diana 粉红心形品牌 Logo 与中文「小公主戴安娜」",
+      "is_real_material": true
+    },
+    {
+      "kind": "ai_image",
+      "description": "若封面本身为宣传物料设计图，其中卡通条可能为绘制/AI，但整体作为已有商品封面素材使用",
+      "is_real_material": false
+    }
+  ],
+  "ai_edits": [],
+  "performance": null,
+  "replication": {
+    "image_prompt": "横屏构图，绿色粉笔黑板背景，中央白色虚线手绘矩形框，框内居中一张竖版圆角白边卡片：Love Diana 小公主戴安娜封面，金发双马尾小女孩穿粉色上衣双手张开微笑看镜头，粉紫渐变背景，下方彩虹条与卡通独角兽、男孩女孩角色，封面带 Love Diana 粉红 Logo 与中文小公主戴安娜；卡片有轻微投影；底部大号白字描边标题「4小公主戴安娜」与英文副标题；平面MG质感，高饱和粉彩，无景深虚化",
+    "video_prompt": "镜头全程固定，绿色黑板与白色虚线框内的 Love Diana 封面卡片完全静止定格，无任何内部运动或 Ken Burns 推拉，仅保持卡片居中展示，底部中英文字幕静止叠加",
+    "video_prompt_en": "Locked-off shot, Love Diana cover card fully static inside the white dashed chalk frame on green chalkboard, no internal motion or Ken Burns, centered hold with static bilingual title overlays at bottom",
+    "motion_prompt": "画面完全静止定格，无运镜、无主体动作、无环境动态",
+    "motion_prompt_en": "Fully static hold, no camera move, no subject motion, no environmental dynamics"
+  },
+  "_model": "grok-4.5",
+  "_seconds": 14.8
+}

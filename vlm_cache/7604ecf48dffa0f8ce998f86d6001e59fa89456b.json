@@ -1,0 +1,81 @@
+{
+  "label_probs": {
+    "live_action": 0.01,
+    "ai_video": 0.08,
+    "avatar": 0.0,
+    "cg_3d": 0.02,
+    "code_render": 0.12,
+    "screen_capture": 0.05,
+    "still_motion": 0.18,
+    "static_hold": 0.15,
+    "anim_2d": 0.36,
+    "stop_motion": 0.01,
+    "film_footage": 0.02
+  },
+  "image_source": "graphic",
+  "evidence": [
+    "画面主体为《Maisy's Bedtime》儿童绘本封面插画：白鼠穿蓝睡衣坐床上读书、彩色格子被、粗黑描边平涂色块，典型 Lucy Cousins 绘本风",
+    "背景为同风格扁平角色（粉羊、橙长颈鹿）与红黄蓝颜料管，无真实光影/传感器噪声/景深",
+    "时间线可见封面底色由粉红切到大红、中文标题字幕依次叠上，主体姿态几乎不动（local_motion_ratio极低、anchored_pose）",
+    "线条与色块稳定、无AI形变/纹理沸腾，也非3D材质投影；更像2D插画资产+简单入场/定格展示",
+    "底部绿草地与白底为平面色块，无视差"
+  ],
+  "generator_guess": "unknown（经典Maisy绘本插画资产 + 剪映/AE类MG模板或儿童教育片头）",
+  "description": "横屏儿童教育镜头：白底+绿色地面上，中央弹出/定格《Maisy's Bedtime》绘本封面（白鼠在床上读书），左侧粉羊、上方长颈鹿头、右侧斜排红黄蓝颜料管；封面由浅粉过渡到大红，底部叠中文字幕「培养生活自理好习惯」及英文翻译；镜头基本固定，主体几乎无内部骨骼运动，仅封面出现与字幕切换",
+  "shot_size": "中景",
+  "camera_move": "固定",
+  "style": "2D线稿平涂儿童绘本插画风；粗黑描边、高饱和纯色色块、无复杂材质肌理；平光无阴影层次；无光学景深/散景，画面干净平面",
+  "overlay_text": [
+    "8",
+    "8M",
+    "8-小鼠波波",
+    "培养生活自理好习惯",
+    "Develop good habits of self-care",
+    "培养生活"
+  ],
+  "aspects": {
+    "framing": {
+      "shot_size": "中景",
+      "camera_angle": "平视",
+      "composition": "绘本封面居中偏下，左右留白放配角与颜料管；横屏"
+    },
+    "camera": {
+      "camera_support": "不适用",
+      "lens": "不适用",
+      "speed": "正常"
+    },
+    "lighting": {
+      "location": "不适用",
+      "key_light": "不适用",
+      "light_quality": "不适用",
+      "fill_light": "不适用",
+      "rim_light": "不适用",
+      "catchlight": "不适用",
+      "practicals": "不适用",
+      "color_temp": "不适用",
+      "lighting_setup": "不适用"
+    },
+    "grade": {
+      "color_grade": "高饱和平涂儿童向，白底干净、红封面与绿草地对比鲜明"
+    }
+  },
+  "material_origin": "rendered",
+  "embedded_assets": [
+    {
+      "kind": "ai_image",
+      "description": "中央Maisy's Bedtime绘本封面插画（及背景羊、长颈鹿、颜料管同风格图形），作为主视觉资产展示",
+      "is_real_material": false
+    }
+  ],
+  "ai_edits": [],
+  "performance": null,
+  "replication": {
+    "image_prompt": "横屏2D儿童绘本插画风，白底，底部一条绿色草地。画面中央一本圆角绘本封面，封面大红底，黄字标题Maisy's Bedtime，一只白老鼠穿蓝色睡衣坐在床上双手捧一本小绿书，床上铺红黄蓝黑白格子被，粗黑描边平涂色块。左侧一只粉色小羊站在草地上，上方探出一只橙色带紫斑的长颈鹿头，右侧斜向排列红、黄、蓝三支颜料软管。平视居中构图，无阴影无透视，高饱和干净平涂。",
+    "video_prompt": "2D平涂绘本风固定镜头。中央绘本封面从无到有弹出并略放大定住，封面底色由浅粉过渡到大红，老鼠与床铺姿态保持锚定几乎不动。左侧粉羊、上方长颈鹿、右侧颜料管静止。底部依次淡入中文字幕「培养生活自理好习惯」及英文翻译。无运镜、无视差，仅封面入场与字幕切换。",
+    "video_prompt_en": "2D flat children's book illustration, locked camera. A Maisy's Bedtime book cover pops in at center and holds, cover color shifts from soft pink to solid red while the mouse-in-bed pose stays anchored. Pink sheep left, giraffe head top, paint tubes right remain still. Chinese subtitle then English line fade in at bottom. No camera move, no parallax, only cover entrance and text change.",
+    "motion_prompt": "绘本封面弹出并轻微放大后定住，底色由粉转红；底部中英文字幕依次淡入；其余角色与颜料管静止；镜头固定。",
+    "motion_prompt_en": "Book cover pops in and slightly scales up then holds; cover tint shifts pink to red; Chinese then English subtitles fade in at bottom; other characters and paint tubes stay still; camera locked."
+  },
+  "_model": "grok-4.5",
+  "_seconds": 31.2
+}

@@ -1,0 +1,5 @@
+把解压出来的 cartoon_list 整个文件夹，放进：
+D:\视频拆解报告就在这里啦
+
+打开 cartoon_list\report.html 就是拆解报告。
+分镜缩略图在 cartoon_list\shots，分镜长图是 storyboard.jpg。

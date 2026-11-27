@@ -1,0 +1,87 @@
+{
+  "label_probs": {
+    "live_action": 0.01,
+    "ai_video": 0.08,
+    "avatar": 0.0,
+    "cg_3d": 0.02,
+    "code_render": 0.28,
+    "screen_capture": 0.05,
+    "still_motion": 0.12,
+    "static_hold": 0.38,
+    "anim_2d": 0.04,
+    "stop_motion": 0.0,
+    "film_footage": 0.02
+  },
+  "image_source": "graphic",
+  "evidence": [
+    "画面中心是固定的《小猪佩奇》官方封面插画卡片，角色姿态、冰淇淋、草地、太阳在多帧完全不变",
+    "仅底部中文/英文字幕在换（容易学坏→脾气变差 / bad temper），卡片本身无独立运动",
+    "四周有 REC/CH1 取景框与扫描线式暗角，像模板叠加的伪摄像机界面",
+    "背景为简单蓝天+灰色土丘平面图形，无视差、无真实传感器噪声与自然运动模糊",
+    "local_motion_ratio极低、pose_change≈0、camera=static、kenburns_score=0，符合静帧定格+字幕切换"
+  ],
+  "generator_guess": "剪映/CapCut 或类似短视频模板（封面卡片+伪REC框+双语字幕）",
+  "description": "横屏伪摄像机取景框内，居中放置一张圆角白边的小猪佩奇英文版第一季封面插画（佩奇一家拿冰淇淋站在草地，蓝天太阳），卡片静止不动；底部依次叠中文关键词字幕与英文释义；左上REC红字、右上CH1、四角括号框与轻微暗角扫描线；背景为平涂蓝天与灰色土丘，无运镜。",
+  "shot_size": "中景",
+  "camera_move": "固定",
+  "style": "平面矢量/印刷插画质感（官方2D平涂角色、无描边外的厚涂）、模板UI伪录像机叠加（REC框、轻微暗角）、柔和均匀填充光、无真实镜头散景与胶片颗粒",
+  "overlay_text": [
+    "容易学坏",
+    "脾气变差",
+    "bad temper",
+    "客",
+    "easy",
+    "REC",
+    "CH1"
+  ],
+  "aspects": {
+    "framing": {
+      "shot_size": "中景",
+      "camera_angle": "平视",
+      "composition": "主体封面卡片绝对居中，上下留蓝天与灰丘，横屏伪取景框构图"
+    },
+    "camera": {
+      "camera_support": "无法判断",
+      "lens": "无法判断",
+      "speed": "正常"
+    },
+    "lighting": {
+      "location": "不适用",
+      "key_light": "不适用",
+      "light_quality": "不适用",
+      "fill_light": "不适用",
+      "rim_light": "不适用",
+      "catchlight": "不适用",
+      "practicals": "不适用",
+      "color_temp": "中性",
+      "lighting_setup": "不适用（平面插画+模板底图，无实拍布光）"
+    },
+    "grade": {
+      "color_grade": "高饱和卡通印刷色，蓝天干净、卡片色彩鲜艳，轻微暗角压边"
+    }
+  },
+  "material_origin": "mixed",
+  "embedded_assets": [
+    {
+      "kind": "logo",
+      "description": "中心小猪佩奇官方封面插画与Peppa Pig标志、©ABD Ltd/Ent. One UK Ltd 2003 版权字样",
+      "is_real_material": true
+    },
+    {
+      "kind": "ai_image",
+      "description": "蓝天灰丘背景与圆角卡片底板可能为模板生成图形（非实拍）",
+      "is_real_material": false
+    }
+  ],
+  "ai_edits": [],
+  "performance": null,
+  "replication": {
+    "image_prompt": "横屏画面，伪摄像机取景框（四角白括号、左上红色REC、右上CH1、轻微暗角扫描线），正中一张圆角白边卡片：官方小猪佩奇风格2D平涂插画，佩奇一家（爸爸绿衣眼镜、妈妈橙衣、佩奇红衣、乔治蓝衣）手持冰淇淋站在绿草地，蓝天黄太阳，上方Peppa Pig标志与中文「小猪佩奇」「英文版第一季」，底部小字版权；卡片下方可留黑字字幕位；背景平涂淡蓝天空与灰色土丘，均匀填充光，无真实景深。",
+    "video_prompt": "固定机位，整段卡片与背景完全静止，仅底部字幕在约1秒内切换：先显示「容易学坏」再变为「脾气变差」并出现英文「bad temper」；REC与取景框保持闪烁或常亮；无推拉摇移，无角色肢体运动。",
+    "video_prompt_en": "Locked-off shot, Peppa Pig cover card and sky background completely still; only bottom subtitles change from Chinese phrase to「脾气变差」with English「bad temper」; REC viewfinder overlay remains; no camera move, no character motion.",
+    "motion_prompt": "画面静止，仅底部中英文字幕切换出现，取景框与REC保持，无运镜无主体动作。",
+    "motion_prompt_en": "Hold still; only bottom bilingual subtitles swap in; keep REC frame; no camera or subject movement."
+  },
+  "_model": "grok-4.5",
+  "_seconds": 27.5
+}

@@ -1,0 +1,115 @@
+{
+  "label_probs": {
+    "live_action": 0.0,
+    "ai_video": 0.05,
+    "avatar": 0.0,
+    "cg_3d": 0.72,
+    "code_render": 0.08,
+    "screen_capture": 0.0,
+    "still_motion": 0.05,
+    "static_hold": 0.02,
+    "anim_2d": 0.08,
+    "stop_motion": 0.0,
+    "film_footage": 0.0
+  },
+  "image_source": "graphic",
+  "evidence": [
+    "画面中央是竖版圆角卡片，内含三名风格统一的卡通儿童角色（红发男孩举手、蓝发男孩、粉紫发女孩），几何干净、材质光滑、无描边线稿漂移",
+    "角色姿态在多帧间几乎锚定，仅有轻微表情/肢体微动与卡片后雨滴下落、云朵装饰，符合预渲染 3D/角色动画合成而非逐帧手绘或 AI 形变",
+    "品牌 Logo「螺丝钉」为清晰矢量贴图，中英文字幕为后期叠加，背景为平坦蓝天+白云+雨丝的图层合成",
+    "无传感器噪声、无手持抖动、无真实光影物理；hints 显示 camera=static、local_motion_ratio≈0、pose_change 极低"
+  ],
+  "generator_guess": "Blender/C4D 或国产儿童 IP 管线预渲染角色 + AE/剪映模板合成",
+  "description": "竖屏科普片头卡：浅蓝天空背景带白云与下落雨丝；中央一张圆角竖卡，橙粉渐变底上是《螺丝钉》三名 3D 卡通角色（上方红发男孩举手比耶，下方蓝发男孩与粉紫发女孩并排微笑），卡上有黄色品牌标；下方大号黑边白字中文标题与英文副标题；机位固定，主体几乎静止，环境雨丝持续下落。",
+  "shot_size": "中景",
+  "camera_move": "固定",
+  "style": "无描边 3D CG 儿童卡通硬表面/光滑塑料感皮肤与服装；干净平涂色块与轻微高光；柔和正面主光+暖色卡片内光；无真实镜头散景，平面图层合成辉光与雨丝粒子",
+  "overlay_text": [
+    "科普生活常识和简单科学知识",
+    "Popular life common sense and simple scientific knowledge"
+  ],
+  "aspects": {
+    "framing": {
+      "shot_size": "中景",
+      "camera_angle": "平视",
+      "composition": "主体卡片居中，上下留白放标题，竖屏构图"
+    },
+    "camera": {
+      "camera_support": "无法判断",
+      "lens": "无法判断",
+      "speed": "正常"
+    },
+    "lighting": {
+      "location": "不适用",
+      "key_light": "不适用",
+      "light_quality": "不适用",
+      "fill_light": "不适用",
+      "rim_light": "不适用",
+      "catchlight": "不适用",
+      "practicals": "不适用",
+      "color_temp": "不适用",
+      "lighting_setup": "不适用"
+    },
+    "grade": {
+      "color_grade": "高饱和儿童向暖橙卡片+清爽蓝天，对比明快"
+    }
+  },
+  "material_origin": "rendered",
+  "embedded_assets": [
+    {
+      "kind": "logo",
+      "description": "卡片中部黄色「螺丝钉」品牌 Logo 与吉祥物图标",
+      "is_real_material": true
+    },
+    {
+      "kind": "ai_image",
+      "description": "卡片内三名《螺丝钉》风格 3D 卡通角色整图（作为版式内嵌的角色海报）",
+      "is_real_material": false
+    }
+  ],
+  "ai_edits": [],
+  "performance": {
+    "who": "螺丝钉红发男孩/蓝发男孩/粉紫发女孩",
+    "emotion": "开心",
+    "intensity": "low",
+    "face": "三人均微笑看向镜头，红发男孩张嘴笑，女孩嘴角上扬",
+    "body": "红发男孩单手高举比耶，另两人上半身面向镜头，姿态锚定几乎不动",
+    "arc": [],
+    "voice": "",
+    "key": false,
+    "move": "",
+    "movers": 0,
+    "full_body": null,
+    "backdrop": "",
+    "en": "all three smile toward camera; red-haired boy keeps one hand raised in a V-sign, others hold upper-body pose"
+  },
+  "replication": {
+    "image_prompt": "竖屏儿童科普片头，中央圆角竖卡，橙粉放射渐变底，上方红发3D卡通男孩举手比耶，下方蓝发男孩与粉紫双马尾女孩并排微笑，中间黄色螺丝钉Logo，无黑色描边的光滑3D卡通材质，浅蓝天空背景配白云，卡片下方大号黑边中文标题与英文副标题，柔和正面光，高饱和明快",
+    "video_prompt": "固定机位，卡片与三名角色核心姿态锚定几乎不动，仅保留轻微呼吸感与表情定格微笑，背景蓝天白云层上持续均匀下落的细雨丝，标题文字保持静止，整体片头卡展示约数秒",
+    "video_prompt_en": "Locked camera, title card and three CG kids hold anchored poses with only tiny idle breathing, fine rain streaks fall steadily over light-blue sky and clouds, overlay titles stay fixed",
+    "motion_prompt": "角色姿态保持锚定，仅极轻微闲置呼吸；背景雨丝持续匀速下落；无运镜",
+    "motion_prompt_en": "characters stay pose-anchored with minimal idle breath; rain streaks keep falling evenly; no camera move"
+  },
+  "segments": [
+    {
+      "description": "片头卡完整展示：三名角色微笑定格（红发男孩举手），蓝天雨丝下落，中英标题静止；本段为跳剪前半，结束时画面内容与开头几乎相同。",
+      "replication": {
+        "video_prompt": "固定镜头，螺丝钉三角色保持举手与并排微笑的锚定姿态，仅有极轻闲置，背景细雨持续下落，标题不动，短促展示后切点",
+        "video_prompt_en": "Static shot, three Screw Nut kids hold V-sign and side-by-side smiles with tiny idle motion, rain keeps falling, titles fixed, brief hold then cut",
+        "motion_prompt": "姿态锚定，雨丝下落，无运镜无大动作",
+        "motion_prompt_en": "pose hold, rain falling, no camera move or big actions"
+      }
+    },
+    {
+      "description": "同一机位同一素材从约0.77秒后继续：仍是同一张角色卡片与下落雨丝、静止标题，角色无额外肢体变化，至镜头结束。",
+      "replication": {
+        "video_prompt": "接续同一固定片头卡，角色姿态继续锚定，雨丝不停下落，中英文字幕保持，无新动作直到结束",
+        "video_prompt_en": "Continue same locked title card, characters remain anchored, rain continues, bilingual titles stay, no new motion until end",
+        "motion_prompt": "继续雨丝下落与极轻闲置，其余静止",
+        "motion_prompt_en": "continue rain and minimal idle only, everything else still"
+      }
+    }
+  ],
+  "_model": "grok-4.5",
+  "_seconds": 23.8
+}

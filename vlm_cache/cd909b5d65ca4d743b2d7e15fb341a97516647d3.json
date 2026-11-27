@@ -1,0 +1,97 @@
+{
+  "label_probs": {
+    "live_action": 0,
+    "ai_video": 0.08,
+    "avatar": 0,
+    "cg_3d": 0.05,
+    "code_render": 0.02,
+    "screen_capture": 0,
+    "still_motion": 0.03,
+    "static_hold": 0,
+    "anim_2d": 0.82,
+    "stop_motion": 0,
+    "film_footage": 0
+  },
+  "image_source": "graphic",
+  "evidence": [
+    "扁平平涂色块+清晰黑色描边的卡通熊角色与树木，无真实材质/传感器噪声",
+    "时间线可见角色从树后探出→近景表情变化→冒出树洞气泡，肢体与表情按关键帧切换，符合2D角色动画",
+    "草地/树干/树叶为矢量式重复图案，无透视景深与物理阴影渐变",
+    "中文叠字「动」「建议不看」及英文译文字体清晰稳定，无AI文字乱码",
+    "动作有轻微一拍二感，线条边缘稳定不游移，非AI形变沸腾"
+  ],
+  "generator_guess": "AE/Spine/Flash类2D角色动画或剪映卡通模板",
+  "description": "横屏卡通森林场景：橙色圆润小熊戴黄帽，从左侧带树洞的棕色大树后探出身，先呈委屈/犹豫站姿，随后切近景面对镜头，表情转为得意/狡黠并张嘴，头顶冒出指向树洞的思维气泡；背景为蓝天、多棵平涂树木与绿色草地。固定机位，中景转近景切镜，平光卡通渲染。",
+  "shot_size": "中景",
+  "camera_move": "固定",
+  "style": "2D线稿平涂卡通动画，粗黑描边、纯色色块无渐变皮肤/毛皮微观，明快平光无复杂投影，无光学散景与胶片颗粒",
+  "overlay_text": [
+    "动",
+    "动画片黑榜",
+    "建议不",
+    "建议不看",
+    "It is recommended not to look at it."
+  ],
+  "aspects": {
+    "framing": {
+      "shot_size": "中景",
+      "camera_angle": "平视",
+      "composition": "主体偏左后居中，横屏，树干形成左侧框景"
+    },
+    "camera": {
+      "camera_support": "不适用",
+      "lens": "不适用",
+      "speed": "正常"
+    },
+    "lighting": {
+      "location": "不适用",
+      "key_light": "不适用",
+      "light_quality": "不适用",
+      "fill_light": "不适用",
+      "rim_light": "不适用",
+      "catchlight": "不适用",
+      "practicals": "不适用",
+      "color_temp": "不适用",
+      "lighting_setup": "不适用"
+    },
+    "grade": {
+      "color_grade": "高饱和卡通平涂，明快原色"
+    }
+  },
+  "material_origin": "rendered",
+  "embedded_assets": [],
+  "ai_edits": [],
+  "performance": {
+    "who": "橙色小熊（黄帽）",
+    "emotion": "得意",
+    "intensity": "mid",
+    "face": "先眉心微皱嘴角下压，后眯眼嘴角上扬张嘴露齿",
+    "body": "先侧身靠树单手扶树干，后正面朝镜头微前倾，头顶出现思维气泡",
+    "arc": [
+      {
+        "t": 0.0,
+        "state": "靠树侧身，眉皱嘴下压呈犹豫"
+      },
+      {
+        "t": 1.0,
+        "state": "正面近景，眯眼张嘴得意，冒出树洞气泡"
+      }
+    ],
+    "voice": "口型张合说话",
+    "key": true,
+    "move": "",
+    "movers": 0,
+    "full_body": null,
+    "backdrop": "",
+    "en": "first leans by tree with furrowed brow and downturned mouth; at ~1s faces camera, squints and opens mouth smiling, thought bubble of tree hollow appears"
+  },
+  "replication": {
+    "image_prompt": "2D卡通平涂横屏中景，橙色圆润小熊戴黄色小帽，黑色粗描边，从左侧棕色大树树洞旁探出，身体侧向右，单手扶树，眉微皱嘴角下压呈犹豫，背景蓝天绿草地多棵平涂树木，无渐变无写实纹理，明快平光",
+    "video_prompt": "2D平涂卡通动画，橙色黄帽小熊先侧身靠树犹豫，随后切近景正面朝镜头，眯眼张嘴得意说话，头顶冒出指向树洞的思维气泡，背景森林静止，固定机位，线条稳定关键帧表情切换",
+    "video_prompt_en": "2D flat cartoon: orange bear in yellow hat first peeks beside tree looking hesitant, then cut to close-up facing camera, squints and opens mouth smugly while speaking, thought bubble of tree hollow pops above head, static forest background, locked camera, stable line art keyframe expression change",
+    "motion_prompt": "小熊从靠树侧身犹豫转为正面，眯眼张嘴得意，头顶弹出树洞思维气泡，身体微前倾，固定镜头",
+    "motion_prompt_en": "bear turns from side lean by tree to face camera, squints and opens mouth smugly, tree-hollow thought bubble pops up, slight forward lean, locked camera"
+  },
+  "_model": "grok-4.5",
+  "_seconds": 18.0
+}

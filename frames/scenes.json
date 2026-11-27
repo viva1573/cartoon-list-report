@@ -1,0 +1,175 @@
+{
+  "video": "/workspace/rea-video/videos/cartoon_list.mp4",
+  "every": 0.25,
+  "track_format": "t cx cy spread cover",
+  "scenes": [
+    {
+      "id": "scene_01",
+      "shot": 27,
+      "start": 41.37,
+      "end": 42.3,
+      "frames": {
+        "start": "frames/scene_01_start.jpg",
+        "mid": "frames/scene_01_mid.jpg",
+        "end": "frames/scene_01_end.jpg",
+        "layer": "frames/scene_01_layer.png"
+      },
+      "measure": {
+        "ground": "#f7db89",
+        "glow": {
+          "colour": "#897867",
+          "centre": [
+            0.519,
+            0.656
+          ],
+          "radius": 0.2
+        },
+        "cover": 0.1372,
+        "colours": [
+          {
+            "hex": "#ce5838",
+            "share": 0.54
+          },
+          {
+            "hex": "#3492ad",
+            "share": 0.25
+          },
+          {
+            "hex": "#53362d",
+            "share": 0.21
+          }
+        ],
+        "box": [
+          0.188,
+          0.13,
+          0.852,
+          0.859
+        ],
+        "centre": [
+          0.517,
+          0.459
+        ],
+        "pieces": 91,
+        "piece_area": 7.7e-05
+      },
+      "points": "frames/points/scene_01.json",
+      "track": [
+        [
+          41.37,
+          0.512,
+          0.45,
+          0.193,
+          0.1463
+        ],
+        [
+          41.62,
+          0.516,
+          0.455,
+          0.194,
+          0.1409
+        ],
+        [
+          41.87,
+          0.516,
+          0.46,
+          0.194,
+          0.1427
+        ],
+        [
+          42.12,
+          0.515,
+          0.461,
+          0.196,
+          0.1378
+        ]
+      ],
+      "motion": {
+        "zoom": 0.0,
+        "rotate": 0.31,
+        "pan": [
+          0.0023,
+          0.0002
+        ],
+        "drift": 0.0013
+      },
+      "enter": "cut"
+    },
+    {
+      "id": "scene_02",
+      "shot": 36,
+      "start": 48.9,
+      "end": 49.5,
+      "frames": {
+        "start": "frames/scene_02_start.jpg",
+        "mid": "frames/scene_02_mid.jpg",
+        "end": "frames/scene_02_end.jpg",
+        "layer": "frames/scene_02_layer.png"
+      },
+      "measure": {
+        "ground": "#1e150e",
+        "glow": {
+          "colour": "#c1d8dc",
+          "centre": [
+            0.512,
+            0.358
+          ],
+          "radius": 0.202
+        },
+        "cover": 0.147,
+        "colours": [
+          {
+            "hex": "#def4fb",
+            "share": 0.63
+          },
+          {
+            "hex": "#a49e96",
+            "share": 0.19
+          },
+          {
+            "hex": "#635e59",
+            "share": 0.18
+          }
+        ],
+        "box": [
+          0.065,
+          0.044,
+          0.931,
+          0.944
+        ],
+        "centre": [
+          0.495,
+          0.414
+        ],
+        "pieces": 19,
+        "piece_area": 3.1e-05
+      },
+      "points": "frames/points/scene_02.json",
+      "track": [
+        [
+          48.9,
+          0.498,
+          0.424,
+          0.223,
+          0.1502
+        ],
+        [
+          49.15,
+          0.501,
+          0.411,
+          0.203,
+          0.1805
+        ]
+      ],
+      "motion": {
+        "zoom": 0.004,
+        "rotate": -0.634,
+        "pan": [
+          -0.0004,
+          -0.0013
+        ],
+        "drift": 0.0012
+      },
+      "enter": "cut"
+    }
+  ]
+}

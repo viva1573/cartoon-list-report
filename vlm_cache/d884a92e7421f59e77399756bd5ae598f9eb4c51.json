@@ -1,0 +1,112 @@
+{
+  "label_probs": {
+    "live_action": 0,
+    "ai_video": 0.08,
+    "avatar": 0,
+    "cg_3d": 0.82,
+    "code_render": 0.02,
+    "screen_capture": 0,
+    "still_motion": 0.03,
+    "static_hold": 0.02,
+    "anim_2d": 0.03,
+    "stop_motion": 0,
+    "film_footage": 0
+  },
+  "image_source": "graphic",
+  "evidence": [
+    "左右两侧为无描边毛绒质感 3D 卡通鸟角色（蓝粉大嘴鸟、深蓝红嘴企鹅），几何与毛发稳定、无 AI 常见形变/沸腾",
+    "中间白色圆角卡片为清晰 2D 平面插画封面（奶龙/工程车四兄弟），与两侧 3D 角色景深分离，属后期合成贴图",
+    "背景游乐场滑梯/设施为 3D 场景，光影一致、无传感器噪声与手持抖动",
+    "时间线多帧显示角色有轻微姿态/表情变化（pose_change≈0.21）但整体锚定，符合预渲染 3D 动画",
+    "中文标题与英文副标题为后期叠加字幕，非场景内实物文字"
+  ],
+  "generator_guess": "传统 3D 动画管线（Maya/Blender/C4D 等）+ 后期合成（AE/剪映类模板贴封面卡）",
+  "description": "横屏儿童向 3D 卡通镜头：中景固定机位，左侧蓝身粉翅黄嘴大眼鸟、右侧深蓝身红嘴戴帽企鹅相对而立，中间悬浮白色圆角矩形游戏/动画封面卡（先为奶龙爆笑嘉年华2 黄蓝角色，后切为工程车四兄弟工程车角色），背景为虚化的室内/游乐场彩色滑梯与设施；角色有轻微头部/身体晃动与表情变化，封面卡切换，镜头基本静止。",
+  "shot_size": "中景",
+  "camera_move": "固定",
+  "style": "无描边 3D CG 卡通渲染、毛绒/软塑胶角色材质、柔和漫射主光、浅景深背景虚化、高饱和儿童向配色、干净几何无手绘描边",
+  "overlay_text": [
+    "孩 / Childre（不完整）",
+    "孩子容易模仿",
+    "6-工程队乐园",
+    "6 Engineering team paradise"
+  ],
+  "aspects": {
+    "framing": {
+      "shot_size": "中景",
+      "camera_angle": "平视",
+      "composition": "左右角色对称夹中间卡片，横屏，主体居中偏框中框"
+    },
+    "camera": {
+      "camera_support": "三脚架/支架固定",
+      "lens": "无法判断",
+      "speed": "正常"
+    },
+    "lighting": {
+      "location": "室内；游乐场/卡通场景；白天感",
+      "key_light": "正面略上方柔光",
+      "light_quality": "柔光，阴影边缘软",
+      "fill_light": "有补光，暗部不重",
+      "rim_light": "弱轮廓光",
+      "catchlight": "点状/小高光（卡通眼）",
+      "practicals": "无真实灯具，场景自发光色块",
+      "color_temp": "中性偏暖",
+      "lighting_setup": "三点柔光卡通棚拍式：正面主光 + 两侧补光，高饱和环境色"
+    },
+    "grade": {
+      "color_grade": "高饱和儿童向清新，暗部干净、色彩鲜艳"
+    }
+  },
+  "material_origin": "rendered",
+  "embedded_assets": [
+    {
+      "kind": "ai_image",
+      "description": "画面中央白色圆角卡片上的「奶龙爆笑嘉年华2」封面插画（黄蓝卡通角色+游乐设施）",
+      "is_real_material": false
+    },
+    {
+      "kind": "ai_image",
+      "description": "后续帧中央「工程车四兄弟」封面插画（多辆卡通工程车）",
+      "is_real_material": false
+    },
+    {
+      "kind": "logo",
+      "description": "封面卡上的中文标题美术字（奶龙/工程车四兄弟）",
+      "is_real_material": false
+    }
+  ],
+  "ai_edits": [],
+  "performance": {
+    "who": "左侧蓝粉大嘴鸟 + 右侧深蓝企鹅",
+    "emotion": "好奇",
+    "intensity": "low",
+    "face": "大眼睁圆看向中间卡片，嘴部微张/闭合变化",
+    "body": "身体轻微左右晃、头部微转朝向卡片",
+    "arc": [
+      {
+        "t": 0.0,
+        "state": "两鸟相对站立看向中间卡片"
+      },
+      {
+        "t": 0.5,
+        "state": "轻微姿态调整，表情跟随卡片切换"
+      }
+    ],
+    "voice": "",
+    "key": false,
+    "move": "",
+    "movers": 0,
+    "full_body": null,
+    "backdrop": "",
+    "en": "wide round eyes looking at center card; slight body sway and head turn toward the card"
+  },
+  "replication": {
+    "image_prompt": "横屏中景平视，无描边 3D CG 儿童卡通：左侧蓝身粉翅黄大嘴圆眼毛绒鸟，右侧深蓝身红嘴戴草帽企鹅，两人相对站在彩色游乐场滑梯前，中间悬浮白色圆角矩形封面卡（黄软萌角色举手），柔和漫射棚光，浅景深背景虚化，高饱和清新色，毛绒软塑胶材质，无黑色线稿描边",
+    "video_prompt": "横屏固定机位中景，左右两只 3D 卡通鸟（蓝粉大嘴鸟与深蓝企鹅）身体轻微左右晃动、头部微转向中间，中间白色圆角封面卡从奶龙封面切换为工程车四兄弟封面，背景游乐场保持虚化静止，角色核心站姿锚定，仅有微表情与轻晃，无大幅迈步转身，柔光高饱和儿童向 3D 渲染",
+    "video_prompt_en": "Locked-off medium shot, two 3D cartoon birds (blue-pink big-beak bird left, dark-blue penguin right) gently sway and micro-turn heads toward a floating white rounded cover card that switches from a yellow dinosaur character to construction vehicles; playground background stays soft-focus and still; anchored poses, only subtle expression and sway, soft high-saturation kids CG, no large steps or turns",
+    "motion_prompt": "两只卡通鸟轻微左右晃身、头部微转向中间卡片；中间封面卡内容切换；背景不动；镜头固定",
+    "motion_prompt_en": "Two cartoon birds gently sway side to side and micro-turn heads toward the center card; cover card artwork switches; background static; camera locked"
+  },
+  "_model": "grok-4.5",
+  "_seconds": 20.5
+}

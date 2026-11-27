@@ -1,0 +1,198 @@
+[Script Info]
+ScriptType: v4.00+
+PlayResX: 1920
+PlayResY: 1080
+
+[V4+ Styles]
+Format: Name, Fontname, Fontsize, PrimaryColour, SecondaryColour, OutlineColour, BackColour, Bold, Italic, Underline, StrikeOut, ScaleX, ScaleY, Spacing, Angle, BorderStyle, Outline, Shadow, Alignment, MarginL, MarginR, MarginV, Encoding
+Style: label_1,Sans,108,&H00040502,&H0000FFFF,&H00F9FBF3,&H00000000,0,0,0,0,100,100,0,-0,1,3,0,5,0,0,0,1
+Style: label_2,Sans,109,&H00040306,&H0000FFFF,&H00F7F9FA,&H00000000,0,0,0,0,100,100,0,-0,1,3,0,5,0,0,0,1
+Style: subtitle_3,Sans,40,&H0009080B,&H0000FFFF,&H00E8EDF3,&H00000000,0,0,0,0,100,100,0,1,1,1,0,5,0,0,0,1
+Style: label_4,Sans,105,&H00100E0D,&H0000FFFF,&H00F8F7F3,&H00000000,0,0,0,0,100,100,0,-0,1,4,0,5,0,0,0,1
+Style: label_5,Sans,44,&H00AA884E,&H0000FFFF,&H00ECE9E7,&H00000000,0,0,0,0,100,100,0,-2,1,1,0,5,0,0,0,1
+Style: label_6,Sans,43,&H00B38749,&H0000FFFF,&H00FCFEFF,&H00FCFEFF,0,0,0,0,100,100,0,1,3,8,0,5,0,0,0,1
+Style: label_7,Sans,33,&H00B7D9D8,&H0000FFFF,&H00853945,&H00000000,0,0,0,0,100,100,0,2,1,3,0,5,0,0,0,1
+Style: huazi_8,Sans,26,&H00A47840,&H0000FFFF,&H00FDFDFD,&H00FDFDFD,-1,0,0,0,100,100,0,-0,3,8,0,5,0,0,0,1
+Style: label_9,Sans,104,&H00040200,&H0000FFFF,&H00FBFAF6,&H00000000,0,0,0,0,100,100,0,-0,1,4,0,5,0,0,0,1
+Style: subtitle_10,Sans,39,&H00070C03,&H0000FFFF,&H00E3EFD7,&H00000000,0,0,0,0,100,100,0,-0,1,2,0,5,0,0,0,1
+Style: subtitle_11,Sans,43,&H00BA92BA,&H0000FFFF,&H00000000,&H00000000,0,0,0,0,100,100,0,-0,1,0,0,5,0,0,0,1
+Style: label_12,Sans,108,&H0072AE76,&H0000FFFF,&H00F7FAF6,&H00000000,0,0,0,0,100,100,0,-0,1,4,0,5,0,0,0,1
+Style: label_13,Sans,106,&H00040404,&H0000FFFF,&H00FAFCFA,&H00000000,0,0,0,0,100,100,0,0,1,3,0,5,0,0,0,1
+Style: subtitle_14,Sans,44,&H00070C03,&H0000FFFF,&H00E3EFD7,&H00000000,0,0,0,0,100,100,0,-0,1,2,0,5,0,0,0,1
+Style: subtitle_15,Sans,42,&H00070C03,&H0000FFFF,&H00E3EFD7,&H00000000,0,0,0,0,100,100,0,0,1,2,0,5,0,0,0,1
+Style: label_16,Sans,109,&H00060603,&H0000FFFF,&H00FAFCF6,&H00000000,0,0,0,0,100,100,0,0,1,3,0,5,0,0,0,1
+Style: subtitle_17,Sans,50,&H00070C03,&H0000FFFF,&H00E3EFD7,&H00000000,0,0,0,0,100,100,0,-1,1,2,0,5,0,0,0,1
+Style: label_18,Sans,103,&H000C0E0F,&H0000FFFF,&H00F2F9F9,&H00000000,0,0,0,0,100,100,0,-0,1,4,0,5,0,0,0,1
+Style: subtitle_19,Sans,47,&H00070C03,&H0000FFFF,&H00E3EFD7,&H00000000,0,0,0,0,100,100,0,-0,1,2,0,5,0,0,0,1
+Style: subtitle_20,Sans,45,&H00070C03,&H0000FFFF,&H00E3EFD7,&H00000000,0,0,0,0,100,100,0,-1,1,2,0,5,0,0,0,1
+Style: label_21,Sans,107,&H00101010,&H0000FFFF,&H00EEF6F7,&H00000000,0,0,0,0,100,100,0,-0,1,3,0,5,0,0,0,1
+Style: label_22,Sans,109,&H000C0607,&H0000FFFF,&H00FBF9FA,&H00000000,0,0,0,0,100,100,0,-0,1,4,0,5,0,0,0,1
+Style: subtitle_23,Sans,41,&H00070C03,&H0000FFFF,&H00E3EFD7,&H00000000,0,0,0,0,100,100,0,-0,1,2,0,5,0,0,0,1
+Style: label_24,Sans,103,&H00040200,&H0000FFFF,&H00FBF9F8,&H00000000,0,0,0,0,100,100,0,-0,1,4,0,5,0,0,0,1
+Style: subtitle_25,Sans,40,&H00070C03,&H0000FFFF,&H00E3EFD7,&H00000000,0,0,0,0,100,100,0,-0,1,2,0,5,0,0,0,1
+Style: label_26,Sans,109,&H00060306,&H0000FFFF,&H00FAF7FB,&H00000000,0,0,0,0,100,100,0,-0,1,3,0,5,0,0,0,1
+Style: subtitle_27,Sans,48,&H00070C03,&H0000FFFF,&H00E3EFD7,&H00000000,0,0,0,0,100,100,0,-3,1,2,0,5,0,0,0,1
+Style: label_28,Sans,105,&H00060403,&H0000FFFF,&H00FCFBFA,&H00000000,0,0,0,0,100,100,0,-0,1,4,0,5,0,0,0,1
+Style: subtitle_29,Sans,52,&H00070C03,&H0000FFFF,&H00E3EFD7,&H00000000,0,0,0,0,100,100,0,-0,1,2,0,5,0,0,0,1
+Style: label_30,Sans,104,&H00040200,&H0000FFFF,&H00FAFAFA,&H00000000,0,0,0,0,100,100,0,0,1,3,0,5,0,0,0,1
+Style: subtitle_31,Sans,46,&H00070C03,&H0000FFFF,&H00E3EFD7,&H00000000,0,0,0,0,100,100,0,-0,1,2,0,5,0,0,0,1
+Style: label_32,Sans,91,&H00F8F5DE,&H0000FFFF,&H00FDBF39,&H00FDBF39,0,0,0,0,100,100,0,-1,3,8,0,5,0,0,0,1
+Style: label_33,Sans,45,&H0072A074,&H0000FFFF,&H00EBF8ED,&H00000000,0,0,0,0,100,100,0,-2,1,2,0,5,0,0,0,1
+Style: label_34,Sans,101,&H00060603,&H0000FFFF,&H00F2FAF5,&H00000000,0,0,0,0,100,100,0,-0,1,4,0,5,0,0,0,1
+Style: label_35,Sans,108,&H00060603,&H0000FFFF,&H00ECF7F6,&H00000000,0,0,0,0,100,100,0,-0,1,4,0,5,0,0,0,1
+Style: subtitle_36,Sans,37,&H00070C03,&H0000FFFF,&H00E3EFD7,&H00000000,0,0,0,0,100,100,0,-1,1,2,0,5,0,0,0,1
+Style: subtitle_37,Sans,42,&H00070C03,&H0000FFFF,&H00E3EFD7,&H00000000,0,0,0,0,100,100,0,0,1,2,0,5,0,0,0,1
+Style: label_38,Sans,108,&H00040404,&H0000FFFF,&H00F4F7F3,&H00000000,0,0,0,0,100,100,0,-0,1,4,0,5,0,0,0,1
+Style: label_39,Sans,105,&H00060606,&H0000FFFF,&H00FAFBF8,&H00000000,0,0,0,0,100,100,0,-0,1,3,0,5,0,0,0,1
+Style: label_40,Sans,106,&H00070706,&H0000FFFF,&H00F8F9F6,&H00000000,0,0,0,0,100,100,0,-1,1,4,0,5,0,0,0,1
+Style: subtitle_41,Sans,44,&H00070C03,&H0000FFFF,&H00E3EFD7,&H00000000,0,0,0,0,100,100,0,-0,1,2,0,5,0,0,0,1
+Style: label_42,Sans,103,&H00030303,&H0000FFFF,&H00F8F9F6,&H00000000,0,0,0,0,100,100,0,-0,1,3,0,5,0,0,0,1
+Style: label_43,Sans,101,&H00020202,&H0000FFFF,&H00F9FAF7,&H00000000,0,0,0,0,100,100,0,-0,1,4,0,5,0,0,0,1
+Style: subtitle_44,Sans,43,&H00070C03,&H0000FFFF,&H00E3EFD7,&H00000000,0,0,0,0,100,100,0,0,1,2,0,5,0,0,0,1
+Style: label_45,Sans,106,&H00030303,&H0000FFFF,&H00EEF6F7,&H00000000,0,0,0,0,100,100,0,0,1,4,0,5,0,0,0,1
+Style: subtitle_46,Sans,42,&H00070C03,&H0000FFFF,&H00E3EFD7,&H00000000,0,0,0,0,100,100,0,-0,1,2,0,5,0,0,0,1
+Style: label_47,Sans,125,&H00060403,&H0000FFFF,&H00F0F2EC,&H00000000,0,0,0,0,100,100,0,2,1,3,0,5,0,0,0,1
+Style: subtitle_48,Sans,49,&H00070C03,&H0000FFFF,&H00E3EFD7,&H00000000,0,0,0,0,100,100,0,-4,1,2,0,5,0,0,0,1
+Style: label_49,Sans,101,&H00030303,&H0000FFFF,&H00F2F2EB,&H00000000,0,0,0,0,100,100,0,0,1,3,0,5,0,0,0,1
+Style: subtitle_50,Sans,43,&H00070C03,&H0000FFFF,&H00E3EFD7,&H00000000,0,0,0,0,100,100,0,-0,1,2,0,5,0,0,0,1
+Style: label_51,Sans,96,&H00040200,&H0000FFFF,&H00F6F8F0,&H00000000,0,0,0,0,100,100,0,-0,1,4,0,5,0,0,0,1
+Style: subtitle_52,Sans,42,&H00070C03,&H0000FFFF,&H00E3EFD7,&H00000000,0,0,0,0,100,100,0,-0,1,2,0,5,0,0,0,1
+Style: subtitle_53,Sans,52,&H0009080B,&H0000FFFF,&H00E8EDF3,&H00000000,0,0,0,0,100,100,0,-2,1,2,0,5,0,0,0,1
+Style: label_54,Sans,116,&H008A3600,&H0000FFFF,&H00FCF6EF,&H00000000,0,0,0,0,100,100,0,0,1,4,0,5,0,0,0,1
+Style: label_55,Sans,74,&H0081340C,&H0000FFFF,&H00FFDFA9,&H00FFDFA9,0,0,0,0,100,100,0,-1,3,8,0,5,0,0,0,1
+Style: label_56,Sans,106,&H00040200,&H0000FFFF,&H00FAF9F5,&H00000000,0,0,0,0,100,100,0,0,1,4,0,5,0,0,0,1
+Style: subtitle_57,Sans,41,&H00070C03,&H0000FFFF,&H00E3EFD7,&H00000000,0,0,0,0,100,100,0,-0,1,2,0,5,0,0,0,1
+Style: label_58,Sans,94,&H00883602,&H0000FFFF,&H00FAF7F2,&H00000000,0,0,0,0,100,100,0,0,1,3,0,5,0,0,0,1
+Style: label_59,Sans,106,&H00050302,&H0000FFFF,&H00FBF8F3,&H00000000,0,0,0,0,100,100,0,1,1,3,0,5,0,0,0,1
+Style: subtitle_60,Sans,42,&H00070C03,&H0000FFFF,&H00E3EFD7,&H00000000,0,0,0,0,100,100,0,-0,1,2,0,5,0,0,0,1
+Style: label_61,Sans,101,&H00040200,&H0000FFFF,&H00FAFAFA,&H00000000,0,0,0,0,100,100,0,-0,1,4,0,5,0,0,0,1
+Style: label_62,Sans,54,&H0033F6FB,&H0000FFFF,&H001D487F,&H00000000,0,0,0,0,100,100,0,-0,1,1,0,5,0,0,0,1
+Style: subtitle_63,Sans,44,&H00070C03,&H0000FFFF,&H00E3EFD7,&H00000000,0,0,0,0,100,100,0,-0,1,2,0,5,0,0,0,1
+Style: label_64,Sans,101,&H00060606,&H0000FFFF,&H00FAFAFA,&H00000000,0,0,0,0,100,100,0,-0,1,4,0,5,0,0,0,1
+Style: label_65,Sans,42,&H0081D7E7,&H0000FFFF,&H00E0F2F5,&H00000000,0,0,0,0,100,100,0,0,1,2,0,5,0,0,0,1
+Style: subtitle_66,Sans,63,&H00FBF4F0,&H0000FFFF,&H00536DD4,&H00536DD4,0,0,0,0,100,100,0,-0,3,8,0,5,0,0,0,1
+Style: subtitle_67,Sans,45,&H000A0C10,&H0000FFFF,&H00ECF6F8,&H00000000,0,0,0,0,100,100,0,-0,1,2,0,5,0,0,0,1
+Style: subtitle_68,Sans,35,&H00F2E4A7,&H0000FFFF,&H00000000,&H00000000,0,0,0,0,100,100,0,-5,1,0,0,5,0,0,0,1
+Style: label_69,Sans,97,&H00020200,&H0000FFFF,&H00FAFBF8,&H00000000,0,0,0,0,100,100,0,-0,1,3,0,5,0,0,0,1
+Style: subtitle_70,Sans,42,&H00070C03,&H0000FFFF,&H00E3EFD7,&H00000000,0,0,0,0,100,100,0,-0,1,2,0,5,0,0,0,1
+Style: label_71,Sans,61,&H00EFE1C5,&H0000FFFF,&H0048524D,&H00000000,0,0,0,0,100,100,0,-0,1,2,0,5,0,0,0,1
+Style: label_72,Sans,98,&H00040404,&H0000FFFF,&H00F7FAF8,&H00000000,0,0,0,0,100,100,0,-0,1,4,0,5,0,0,0,1
+Style: label_73,Sans,98,&H00020202,&H0000FFFF,&H00F7FAF8,&H00000000,0,0,0,0,100,100,0,-0,1,4,0,5,0,0,0,1
+Style: subtitle_74,Sans,42,&H00070C03,&H0000FFFF,&H00E3EFD7,&H00000000,0,0,0,0,100,100,0,-0,1,2,0,5,0,0,0,1
+Style: label_75,Sans,107,&H00030303,&H0000FFFF,&H00F9FAF7,&H00000000,0,0,0,0,100,100,0,1,1,4,0,5,0,0,0,1
+Style: label_76,Sans,103,&H00040200,&H0000FFFF,&H00FCFCFA,&H00000000,0,0,0,0,100,100,0,-0,1,4,0,5,0,0,0,1
+Style: label_77,Sans,124,&H00676E6F,&H0000FFFF,&H00FFF5E0,&H00FFF5E0,0,0,0,0,100,100,0,-0,3,8,0,5,0,0,0,1
+Style: subtitle_78,Sans,45,&H00070C03,&H0000FFFF,&H00E3EFD7,&H00000000,0,0,0,0,100,100,0,-0,1,2,0,5,0,0,0,1
+Style: subtitle_79,Sans,42,&H00F3F5F4,&H0000FFFF,&H000D1117,&H00000000,0,0,0,0,100,100,0,-1,1,1,0,5,0,0,0,1
+Style: label_80,Sans,103,&H00020202,&H0000FFFF,&H00F8F8F8,&H00000000,0,0,0,0,100,100,0,-0,1,3,0,5,0,0,0,1
+Style: subtitle_81,Sans,42,&H00070C03,&H0000FFFF,&H00E3EFD7,&H00000000,0,0,0,0,100,100,0,-0,1,2,0,5,0,0,0,1
+Style: label_82,Sans,106,&H00040404,&H0000FFFF,&H00F8F9F6,&H00000000,0,0,0,0,100,100,0,-0,1,3,0,5,0,0,0,1
+Style: subtitle_83,Sans,47,&H00070C03,&H0000FFFF,&H00E3EFD7,&H00000000,0,0,0,0,100,100,0,-0,1,2,0,5,0,0,0,1
+Style: label_84,Sans,96,&H00274017,&H0000FFFF,&H00020A02,&H00000000,0,0,0,0,100,100,0,-0,1,4,0,5,0,0,0,1
+Style: subtitle_85,Sans,41,&H00070C03,&H0000FFFF,&H00E3EFD7,&H00000000,0,0,0,0,100,100,0,-0,1,2,0,5,0,0,0,1
+Style: label_86,Sans,98,&H00070706,&H0000FFFF,&H00F9FAF7,&H00000000,0,0,0,0,100,100,0,-0,1,4,0,5,0,0,0,1
+Style: label_87,Sans,104,&H00020202,&H0000FFFF,&H00F8FAFB,&H00000000,0,0,0,0,100,100,0,-0,1,4,0,5,0,0,0,1
+Style: subtitle_88,Sans,43,&H00070C03,&H0000FFFF,&H00E3EFD7,&H00000000,0,0,0,0,100,100,0,-0,1,2,0,5,0,0,0,1
+Style: label_89,Sans,100,&H00020202,&H0000FFFF,&H00F4F6F7,&H00000000,0,0,0,0,100,100,0,0,1,4,0,5,0,0,0,1
+Style: subtitle_90,Sans,34,&H00070C03,&H0000FFFF,&H00E3EFD7,&H00000000,0,0,0,0,100,100,0,0,1,2,0,5,0,0,0,1
+Style: label_91,Sans,104,&H00070706,&H0000FFFF,&H00F4F6F5,&H00000000,0,0,0,0,100,100,0,0,1,4,0,5,0,0,0,1
+Style: subtitle_92,Sans,44,&H00070C03,&H0000FFFF,&H00E3EFD7,&H00000000,0,0,0,0,100,100,0,-0,1,2,0,5,0,0,0,1
+Style: label_93,Sans,107,&H000A0A0D,&H0000FFFF,&H00EDEEF2,&H00000000,0,0,0,0,100,100,0,-0,1,4,0,5,0,0,0,1
+Style: subtitle_94,Sans,42,&H00070C03,&H0000FFFF,&H00E3EFD7,&H00000000,0,0,0,0,100,100,0,-1,1,2,0,5,0,0,0,1
+
+[Events]
+Format: Layer, Start, End, Style, Name, MarginL, MarginR, MarginV, Effect, Text
+Dialogue: 1,0:00:00.00,0:00:00.60,label_1,,0,0,0,,{\pos(955,820)}动画片黑榜
+Dialogue: 1,0:00:00.90,0:00:01.50,label_2,,0,0,0,,{\pos(958,827)}建议不看
+Dialogue: 0,0:00:00.90,0:00:01.50,subtitle_3,,0,0,0,,{\pos(956,978)}It is recommended not to look at it.
+Dialogue: 1,0:00:01.50,0:00:02.10,label_4,,0,0,0,,{\pos(1005,818)}汪汪队
+Dialogue: 1,0:00:02.00,0:00:04.50,label_5,,0,0,0,,{\pos(954,430)}赶汪队立大功
+Dialogue: 1,0:00:02.00,0:00:03.10,label_6,,0,0,0,,{\pos(952,616)}PATROL
+Dialogue: 1,0:00:02.00,0:00:04.60,label_7,,0,0,0,,{\pos(942,680)}第二季
+Dialogue: 1,0:00:03.50,0:00:04.10,huazi_8,,0,0,0,,{\pos(989,616)}ROI
+Dialogue: 1,0:00:03.50,0:00:04.50,label_9,,0,0,0,,{\pos(956,824)\fad(200,200)}容易破坏专注力
+Dialogue: 0,0:00:03.50,0:00:04.30,subtitle_10,,0,0,0,,{\pos(961,978)}It's easy to disrupt concentration.
+Dialogue: 0,0:00:04.50,0:00:08.50,subtitle_11,,0,0,0,,{\pos(912,290)\fscx60\fscy60\t(0,180,\fscx110\fscy110)\t(180,260,\fscx100\fscy100)}小猪佩奇
+Dialogue: 1,0:00:04.50,0:00:06.00,label_12,,0,0,0,,{\pos(958,813)}2小猪佩奇
+Dialogue: 1,0:00:06.00,0:00:06.90,label_13,,0,0,0,,{\pos(956,822)}消极情节多
+Dialogue: 0,0:00:06.00,0:00:06.90,subtitle_14,,0,0,0,,{\pos(961,977)}More negative episodes
+Dialogue: 0,0:00:06.90,0:00:07.20,subtitle_15,,0,0,0,,{\pos(960,977)\fad(200,200)}easy to learn bad
+Dialogue: 1,0:00:07.50,0:00:08.50,label_16,,0,0,0,,{\pos(957,820)}脾气变差
+Dialogue: 0,0:00:07.50,0:00:08.50,subtitle_17,,0,0,0,,{\pos(960,978)}bad temper
+Dialogue: 1,0:00:08.50,0:00:10.30,label_18,,0,0,0,,{\pos(958,818)}3超级宝贝JOJO
+Dialogue: 0,0:00:08.50,0:00:10.30,subtitle_19,,0,0,0,,{\pos(958,976)\fad(200,200)}3 Super Baby JOJO
+Dialogue: 0,0:00:10.50,0:00:11.60,subtitle_20,,0,0,0,,{\pos(958,976)}Weird expression
+Dialogue: 1,0:00:10.80,0:00:11.60,label_21,,0,0,0,,{\pos(958,825)}爱做怪表情
+Dialogue: 1,0:00:12.00,0:00:13.50,label_22,,0,0,0,,{\pos(956,821)}坏习惯一学就会
+Dialogue: 0,0:00:12.00,0:00:13.30,subtitle_23,,0,0,0,,{\pos(960,976)}Bad habits are easy to learn
+Dialogue: 1,0:00:13.50,0:00:14.80,label_24,,0,0,0,,{\pos(958,821)\fad(200,200)}4小公主戴安娜
+Dialogue: 0,0:00:13.50,0:00:15.00,subtitle_25,,0,0,0,,{\pos(959,977)}4 Little Princess Diana
+Dialogue: 1,0:00:15.00,0:00:15.60,label_26,,0,0,0,,{\pos(956,824)}爱发脾气
+Dialogue: 0,0:00:15.00,0:00:15.60,subtitle_27,,0,0,0,,{\pos(961,978)}lose yourtemper
+Dialogue: 1,0:00:16.00,0:00:16.80,label_28,,0,0,0,,{\pos(956,823)}挑三拣四
+Dialogue: 0,0:00:16.00,0:00:16.60,subtitle_29,,0,0,0,,{\pos(960,978)}picky
+Dialogue: 1,0:00:16.90,0:00:18.50,label_30,,0,0,0,,{\pos(958,823)}看完孩子脾气变差
+Dialogue: 0,0:00:17.00,0:00:18.50,subtitle_31,,0,0,0,,{\pos(963,976)}Afterwatching the child'stemperbecomes worse
+Dialogue: 1,0:00:18.50,0:00:20.10,label_32,,0,0,0,,{\pos(957,319)}爆喜年华2
+Dialogue: 1,0:00:18.50,0:00:19.40,label_33,,0,0,0,,{\pos(958,976)}5 milk dragon
+Dialogue: 1,0:00:18.60,0:00:20.70,label_34,,0,0,0,,{\pos(963,823)}全是网络烂梗
+Dialogue: 1,0:00:18.70,0:00:19.50,label_35,,0,0,0,,{\pos(987,822)}奶龙
+Dialogue: 0,0:00:19.50,0:00:20.10,subtitle_36,,0,0,0,,{\pos(960,976)}It's all internet crap
+Dialogue: 0,0:00:20.50,0:00:21.50,subtitle_37,,0,0,0,,{\pos(960,979)}exaggerated expression
+Dialogue: 1,0:00:20.70,0:00:21.50,label_38,,0,0,0,,{\pos(961,822)}表情夸张
+Dialogue: 1,0:00:21.50,0:00:22.50,label_39,,0,0,0,,{\pos(961,822)}孩子容易模仿
+Dialogue: 1,0:00:22.50,0:00:24.00,label_40,,0,0,0,,{\pos(1016,821)}工程队乐园
+Dialogue: 0,0:00:22.50,0:00:23.70,subtitle_41,,0,0,0,,{\pos(961,979)}6 Engineering team paradise
+Dialogue: 1,0:00:24.00,0:00:25.30,label_42,,0,0,0,,{\pos(960,821)}画面闪烁刺眼
+Dialogue: 1,0:00:25.30,0:00:27.00,label_43,,0,0,0,,{\pos(961,823)}伤眼睛还影响专注力
+Dialogue: 0,0:00:25.40,0:00:26.60,subtitle_44,,0,0,0,,{\pos(962,975)}Eye damage also affects concentration
+Dialogue: 1,0:00:27.00,0:00:28.50,label_45,,0,0,0,,{\pos(960,820)}动画片白榜一定要看
+Dialogue: 0,0:00:27.00,0:00:28.50,subtitle_46,,0,0,0,,{\pos(961,978)}You must watch the cartoon white list
+Dialogue: 1,0:00:28.50,0:00:29.10,label_47,,0,0,0,,{\pos(966,821)}布鲁伊
+Dialogue: 0,0:00:28.50,0:00:29.40,subtitle_48,,0,0,0,,{\pos(958,979)}A Bruy
+Dialogue: 1,0:00:30.00,0:00:31.50,label_49,,0,0,0,,{\pos(960,824)}教会孩子情绪管理
+Dialogue: 0,0:00:30.00,0:00:31.30,subtitle_50,,0,0,0,,{\pos(962,976)}Teach children to manage their emotions
+Dialogue: 1,0:00:32.50,0:00:34.90,label_51,,0,0,0,,{\pos(957,820)}科普生活常识和简单科学知识
+Dialogue: 0,0:00:32.50,0:00:34.60,subtitle_52,,0,0,0,,{\pos(956,979)}Popular life common sense and simple scientific
+Dialogue: 0,0:00:33.50,0:00:34.60,subtitle_53,,0,0,0,,{\pos(961,999)}knowledge
+Dialogue: 1,0:00:35.00,0:00:36.60,label_54,,0,0,0,,{\pos(1433,320)}蓝色\N小考拉
+Dialogue: 1,0:00:35.00,0:00:38.30,label_55,,0,0,0,,{\pos(1441,480)}Penelope
+Dialogue: 1,0:00:35.00,0:00:37.00,label_56,,0,0,0,,{\pos(958,821)}3蓝色小考拉低幼友好
+Dialogue: 0,0:00:35.00,0:00:37.00,subtitle_57,,0,0,0,,{\pos(957,977)}3 blue koalas are young and friendly
+Dialogue: 1,0:00:37.00,0:00:38.10,label_58,,0,0,0,,{\pos(1283,318)}蓝色\N小考拉
+Dialogue: 1,0:00:37.00,0:00:38.30,label_59,,0,0,0,,{\pos(958,821)}适合英语启蒙
+Dialogue: 0,0:00:37.00,0:00:38.30,subtitle_60,,0,0,0,,{\pos(961,978)}Suitable for English enlightenment
+Dialogue: 1,0:00:38.40,0:00:39.80,label_61,,0,0,0,,{\pos(960,823)\fscx60\fscy60\t(0,180,\fscx110\fscy110)\t(180,260,\fscx100\fscy100)}4雨果带你看世界
+Dialogue: 1,0:00:38.50,0:00:40.60,label_62,,0,0,0,,{\pos(845,362)}雨果带你\N看世界
+Dialogue: 0,0:00:38.50,0:00:39.80,subtitle_63,,0,0,0,,{\pos(961,977)}4 Hugo shows you the world
+Dialogue: 1,0:00:40.00,0:00:41.40,label_64,,0,0,0,,{\pos(959,824)\fad(200,200)}培养独立思考能力
+Dialogue: 1,0:00:40.00,0:00:41.40,label_65,,0,0,0,,{\pos(961,976)}Develop independent thinking skills
+Dialogue: 0,0:00:40.60,0:00:41.10,subtitle_66,,0,0,0,,{\pos(884,364)}看世界
+Dialogue: 0,0:00:41.40,0:00:42.60,subtitle_67,,0,0,0,,{\pos(961,977)}5 Mickey Wonderful House
+Dialogue: 0,0:00:41.50,0:00:44.20,subtitle_68,,0,0,0,,{\pos(962,228)}DisNE
+Dialogue: 1,0:00:42.70,0:00:44.20,label_69,,0,0,0,,{\pos(962,824)}锻炼数学逻辑思维
+Dialogue: 0,0:00:42.70,0:00:44.20,subtitle_70,,0,0,0,,{\pos(962,976)}Exercise mathematical logical thinking
+Dialogue: 1,0:00:44.50,0:00:47.30,label_71,,0,0,0,,{\pos(964,294)}新巴巴爸爸
+Dialogue: 1,0:00:44.50,0:00:45.30,label_72,,0,0,0,,{\pos(958,821)\fad(200,200)}6巴巴爸爸
+Dialogue: 1,0:00:45.40,0:00:46.20,label_73,,0,0,0,,{\pos(959,821)\fad(200,200)}想象力丰富
+Dialogue: 0,0:00:46.00,0:00:47.30,subtitle_74,,0,0,0,,{\pos(962,978)}Three views are soft
+Dialogue: 1,0:00:46.20,0:00:47.30,label_75,,0,0,0,,{\pos(959,824)}三观柔和
+Dialogue: 1,0:00:47.40,0:00:48.80,label_76,,0,0,0,,{\pos(955,821)}7沙拉和乖乖鸭
+Dialogue: 1,0:00:47.50,0:00:48.60,label_77,,0,0,0,,{\pos(1049,411)\fad(200,200)}沙\N拉\N与\N乖\N乖\N鸭
+Dialogue: 0,0:00:47.50,0:00:48.80,subtitle_78,,0,0,0,,{\pos(961,977)\fscx60\fscy60\t(0,180,\fscx110\fscy110)\t(180,260,\fscx100\fscy100)}7 Salad and Good Duck
+Dialogue: 0,0:00:48.90,0:00:49.50,subtitle_79,,0,0,0,,{\pos(960,976)}Soft picture
+Dialogue: 1,0:00:49.50,0:00:50.80,label_80,,0,0,0,,{\pos(959,824)}适合英语启蒙
+Dialogue: 0,0:00:49.50,0:00:50.80,subtitle_81,,0,0,0,,{\pos(961,977)}Suitable for English enlightenment
+Dialogue: 1,0:00:51.00,0:00:51.50,label_82,,0,0,0,,{\pos(960,823)}8小鼠波波
+Dialogue: 0,0:00:51.00,0:00:51.60,subtitle_83,,0,0,0,,{\pos(961,979)}8MouseBobo
+Dialogue: 1,0:00:51.50,0:00:52.60,label_84,,0,0,0,,{\pos(954,821)}培养生活自理好习惯
+Dialogue: 0,0:00:52.00,0:00:53.80,subtitle_85,,0,0,0,,{\pos(960,977)}Develop good habits of self-care
+Dialogue: 1,0:00:53.00,0:00:53.60,label_86,,0,0,0,,{\pos(961,824)\fscx60\fscy60\t(0,180,\fscx110\fscy110)\t(180,260,\fscx100\fscy100)}培养生活自理好习惯
+Dialogue: 1,0:00:54.00,0:00:54.60,label_87,,0,0,0,,{\pos(958,823)}以上提到红蓝榜动画
+Dialogue: 0,0:00:54.00,0:00:54.60,subtitle_88,,0,0,0,,{\pos(961,978)}The above mentioned red and blue list animation
+Dialogue: 1,0:00:55.00,0:00:56.40,label_89,,0,0,0,,{\pos(957,822)}我都打包在清单中
+Dialogue: 0,0:00:55.00,0:00:56.40,subtitle_90,,0,0,0,,{\pos(955,978)}I packed it all in the list.
+Dialogue: 1,0:00:56.40,0:00:57.50,label_91,,0,0,0,,{\pos(955,823)}需要的家长敲清单
+Dialogue: 0,0:00:56.40,0:00:57.50,subtitle_92,,0,0,0,,{\pos(962,977)}Parentswho need it knockthe list
+Dialogue: 1,0:00:57.50,0:00:58.90,label_93,,0,0,0,,{\pos(956,824)}公益分享给你
+Dialogue: 0,0:00:57.50,0:00:58.90,subtitle_94,,0,0,0,,{\pos(959,976)}Charity to share with you

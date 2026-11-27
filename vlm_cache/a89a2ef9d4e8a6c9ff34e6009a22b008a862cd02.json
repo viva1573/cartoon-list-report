@@ -1,0 +1,99 @@
+{
+  "label_probs": {
+    "live_action": 0,
+    "ai_video": 0.05,
+    "avatar": 0,
+    "cg_3d": 0.05,
+    "code_render": 0.05,
+    "screen_capture": 0,
+    "still_motion": 0,
+    "static_hold": 0,
+    "anim_2d": 0.85,
+    "stop_motion": 0,
+    "film_footage": 0
+  },
+  "image_source": "graphic",
+  "evidence": [
+    "黄色卡通麋鹿角色，粗黑描边、平涂色块、无真实皮肤毛孔或传感器噪声",
+    "木质讲台与青绿色网格背景均为矢量/扁平插画风格",
+    "角色眨眼、歪头、从讲台后探出等骨骼/关键帧式动作，线条稳定无AI形变沸腾",
+    "讲台侧面金色同心圆/原子结构图形为干净矢量图形",
+    "中英双语描边字幕叠层，典型二维动画短视频包装",
+    "多帧时间码显示连续角色表演而非静帧推拉"
+  ],
+  "generator_guess": "AE/Spine/Flash类2D角色动画或剪映卡通模板",
+  "description": "横屏卡通镜头：黄色圆脸麋鹿角色（棕角、刘海、橙鼻）站在棕色木质讲台后，讲台侧面有金色同心圆环图形；青绿色斜网格背景。角色近景半身，表情惊讶/紧张，眨眼、歪头、身体微晃并从讲台一侧探出；三支彩色麦克风在讲台上方。后期叠中英文字幕。运镜轻微下摇/跟角色。",
+  "shot_size": "近景",
+  "camera_move": "摇",
+  "style": "2D线稿平涂卡通动画；粗黑描边、纯色色块无复杂材质纹理；明亮高饱和平光、几乎无投影；干净矢量边缘无光学散景或胶片颗粒",
+  "overlay_text": [
+    "需要",
+    "Parents",
+    "需要的家长敲清单",
+    "公益分享给",
+    "公益分享给你",
+    "Charity to share with you"
+  ],
+  "aspects": {
+    "framing": {
+      "shot_size": "近景",
+      "camera_angle": "平视",
+      "composition": "主体居中偏右，讲台在左下，横屏，白边框装饰"
+    },
+    "camera": {
+      "camera_support": "不适用",
+      "lens": "不适用",
+      "speed": "正常"
+    },
+    "lighting": {
+      "location": "不适用",
+      "key_light": "不适用",
+      "light_quality": "不适用",
+      "fill_light": "不适用",
+      "rim_light": "不适用",
+      "catchlight": "不适用",
+      "practicals": "不适用",
+      "color_temp": "不适用",
+      "lighting_setup": "不适用"
+    },
+    "grade": {
+      "color_grade": "高饱和明亮卡通色，青绿色背景+明黄角色，无电影调色"
+    }
+  },
+  "material_origin": "rendered",
+  "embedded_assets": [],
+  "ai_edits": [],
+  "performance": {
+    "who": "黄色麋鹿卡通角色",
+    "emotion": "惊讶",
+    "intensity": "mid",
+    "face": "双眼睁大，眉毛上扬，嘴巴微张呈O型，偶有眨眼",
+    "body": "头部歪向一侧，身体从讲台后探出并轻微晃动",
+    "arc": [
+      {
+        "t": 0.0,
+        "state": "站在讲台后眼神紧张"
+      },
+      {
+        "t": 1.5,
+        "state": "探出身子，头歪向右，嘴张大"
+      }
+    ],
+    "voice": "",
+    "key": true,
+    "move": "",
+    "movers": 0,
+    "full_body": null,
+    "backdrop": "",
+    "en": "eyes wide open, brows raised, mouth slightly open; tilts head and leans out from behind the podium"
+  },
+  "replication": {
+    "image_prompt": "2D扁平卡通近景，粗黑描边平涂：黄色圆脸麋鹿角色，棕色鹿角和刘海，橙色鼻子，大眼睛微张嘴惊讶表情，站在棕色木质讲台后，讲台侧面有金色同心圆环原子图案，青绿色斜向虚线网格背景，三支绿紫蓝圆头麦克风，横屏居中偏右构图，明亮高饱和无阴影平光",
+    "video_prompt": "2D卡通动画，黄色麋鹿角色在讲台后先紧张眨眼，随后身体向右探出、头部歪向一侧、嘴巴张大呈惊讶状，讲台与金色圆环图形保持稳定，青绿色网格背景轻微随镜头下摇，字幕依次出现，动作一拍二节奏清晰，线条始终稳定无抖动形变",
+    "video_prompt_en": "2D cartoon animation, yellow moose character behind podium blinks nervously then leans out to the right, tilts head, mouth opens in surprise, podium and gold concentric rings stay solid, teal grid background shifts slightly with a gentle tilt-down, subtitles appear in sequence, clear on-twos timing, stable clean outlines",
+    "motion_prompt": "角色眨眼后身体从讲台后向右探出，头部歪斜，嘴巴张大，镜头轻微下摇跟随，结束时保持探身惊讶姿势",
+    "motion_prompt_en": "character blinks then leans out right from behind podium, head tilts, mouth opens wide, camera gentle tilt-down follow, ends in leaned-out surprised pose"
+  },
+  "_model": "grok-4.5",
+  "_seconds": 18.1
+}

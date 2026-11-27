@@ -1,0 +1,99 @@
+{
+  "label_probs": {
+    "live_action": 0.0,
+    "ai_video": 0.08,
+    "avatar": 0.0,
+    "cg_3d": 0.25,
+    "code_render": 0.05,
+    "screen_capture": 0.0,
+    "still_motion": 0.02,
+    "static_hold": 0.0,
+    "anim_2d": 0.0,
+    "stop_motion": 0.0,
+    "film_footage": 0.6
+  },
+  "image_source": "graphic",
+  "evidence": [
+    "两只粉色圆润3D卡通角色（左红帽闭眼笑、右紫卷毛睁眼）站在室内金属舱体背景前，几何干净、材质光滑一致、无AI形变/纹理沸腾",
+    "中心叠加一张带圆角白边的《汪汪队立大功》第二季海报卡片，角色与Logo印刷清晰可辨",
+    "时间轴多帧显示卡片位置固定、角色有轻微姿态/表情变化，镜头几乎静止",
+    "底部中文字幕“容易破坏专注力”+英文字幕，属后期叠加",
+    "整体为儿童向3D动画成片截取+平面卡片合成，非实时渲染或AI生成主画面"
+  ],
+  "generator_guess": "unknown (existing 3D kids show clip + 剪映/AE overlay)",
+  "description": "横屏中近景：两只粉色3D卡通猪/羊形角色并排站立于浅色室内舱体（金属圆窗、管道）前；左侧角色戴红贝雷帽闭眼微笑，右侧紫卷毛睁大眼看向镜头；画面正中叠加《汪汪队立大功 PAW PATROL 第二季》海报卡片；底部有中英文字幕；镜头固定，角色仅有轻微头部/表情微动，卡片静止",
+  "shot_size": "中景",
+  "camera_move": "固定",
+  "style": "无描边3D CG儿童动画、光滑塑料/软胶感皮肤与毛发、柔和漫射棚拍光、轻微景深与舱体背景虚化、干净高饱和糖果色",
+  "overlay_text": [
+    "容易破坏专注力",
+    "It's easy to disrupt concentration.",
+    "汪汪队立大功",
+    "PAW PATROL",
+    "第二季"
+  ],
+  "aspects": {
+    "framing": {
+      "shot_size": "中景",
+      "camera_angle": "平视",
+      "composition": "双主体对称偏中，中心叠加卡片形成框中框，横屏"
+    },
+    "camera": {
+      "camera_support": "三脚架/支架固定",
+      "lens": "无法判断",
+      "speed": "正常"
+    },
+    "lighting": {
+      "location": "室内；虚拟舱体场景",
+      "key_light": "正面略上方柔光",
+      "light_quality": "柔光，阴影边缘柔和",
+      "fill_light": "有补光，暗部较亮",
+      "rim_light": "轻微边缘分离光",
+      "catchlight": "点状/小高光",
+      "practicals": "背景舱体灯带/圆窗透光",
+      "color_temp": "中性偏暖",
+      "lighting_setup": "正面柔光主光 + 环境填充 + 背景 pragmatic 灯"
+    },
+    "grade": {
+      "color_grade": "高饱和儿童动画调，亮部干净、色彩鲜艳"
+    }
+  },
+  "material_origin": "mixed",
+  "embedded_assets": [
+    {
+      "kind": "logo",
+      "description": "中心《汪汪队立大功 PAW PATROL》第二季海报/封面卡片（含莱德与狗狗角色群像）",
+      "is_real_material": true
+    },
+    {
+      "kind": "real_footage",
+      "description": "底层两只粉色3D卡通角色站立的动画成片片段",
+      "is_real_material": true
+    }
+  ],
+  "ai_edits": [],
+  "performance": {
+    "who": "左侧红帽粉色角色 + 右侧紫毛粉色角色",
+    "emotion": "平静",
+    "intensity": "low",
+    "face": "左：双眼闭合、嘴角上扬；右：双眼睁开看镜头、嘴角微扬",
+    "body": "双角色直立站立，头部与身体仅有极轻微晃动",
+    "arc": [],
+    "voice": "",
+    "key": false,
+    "move": "",
+    "movers": 0,
+    "full_body": null,
+    "backdrop": "",
+    "en": "left character eyes closed smiling; right character eyes open looking forward; both standing upright with minimal sway"
+  },
+  "replication": {
+    "image_prompt": "横屏中景，平视，两只圆润粉色3D卡通角色并排站在浅色金属舱体内：左侧戴红色贝雷帽配白花闭眼微笑，右侧紫色卷毛蓝色大眼看镜头微笑；正中悬浮一张圆角白边的汪汪队立大功第二季海报卡片；柔和漫射棚光，光滑无描边塑料感皮肤与毛发，背景轻微虚化，高饱和糖果色儿童动画质感",
+    "video_prompt": "固定镜头，两只粉色3D卡通角色保持站立姿态，仅有极轻微的头部晃动与表情微动（左闭眼笑、右睁眼看镜头），中心汪汪队海报卡片完全静止，舱体背景无变化，底部字幕保持，整体安静微动",
+    "video_prompt_en": "locked-off camera, two pink 3D cartoon characters standing side by side with only subtle head sway and micro facial movement (left eyes closed smile, right eyes open looking forward), central PAW Patrol poster card completely static, cabin background unchanged, calm minimal motion",
+    "motion_prompt": "角色保持站立，仅头部与身体极轻微自然晃动，表情几乎不变，中心卡片与背景完全静止，镜头固定",
+    "motion_prompt_en": "characters remain standing with only tiny natural head and body sway, expressions nearly unchanged, central card and background fully static, camera locked"
+  },
+  "_model": "grok-4.5",
+  "_seconds": 34.6
+}

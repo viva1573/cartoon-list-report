@@ -1,0 +1,96 @@
+{
+  "label_probs": {
+    "live_action": 0.0,
+    "ai_video": 0.05,
+    "avatar": 0.0,
+    "cg_3d": 0.08,
+    "code_render": 0.05,
+    "screen_capture": 0.02,
+    "still_motion": 0.12,
+    "static_hold": 0.03,
+    "anim_2d": 0.65,
+    "stop_motion": 0.0,
+    "film_footage": 0.0
+  },
+  "image_source": "graphic",
+  "evidence": [
+    "中心为带圆角白边的《布鲁伊 Bluey》官方风格 2D 卡通静帧：蓝狗角色举手迈步、客厅玩具屋绿沙发彩虹球等平涂色块与清晰描边，无逐帧形变/沸腾",
+    "时间轴 00:29.4–00:31.5 卡片整体几乎不动，仅底部中文大字从「治愈暖心」切换为「教会孩子情绪管理」并出现英文副标题，属后期字幕叠层",
+    "外框为暗色舞台+顶部体积光+底部绿色模糊前景（似手/布），卡片像投影在幕布上；角色内部无独立骨骼动画，local_motion 极低",
+    "logo「布鲁伊 Bluey」为场景内嵌图形文字，非后期乱码；整体符合儿童动画官方 key art 被做成片头/标题卡"
+  ],
+  "generator_guess": "官方 Bluey 2D 素材 + 剪映/AE 模板叠字与舞台光效",
+  "description": "横屏标题镜头：暗背景舞台中央一张圆角白边卡片，卡片内是 Bluey 客厅全景插画——蓝色小狗 Bluey 居中偏左举手迈右脚、脚下彩虹沙滩球，左后玩具屋与彩虹垫、右后绿沙发茶几盆栽；卡片右上角蓝白「布鲁伊 Bluey」logo，卡片内右下有半透明小字「学会生活化地道口语」。镜头期间卡片基本静止，底部先后叠加大号白描边中文「教会孩子情绪管理」及英文 “Teach children to manage their emotions”。顶部有光束，底部有绿色虚化前景。",
+  "shot_size": "中景",
+  "camera_move": "固定",
+  "style": "2D 线稿平涂儿童动画官方插画风；平滑色块无毛孔织物微观；柔和室内漫射光+舞台体积光高光；卡片边缘轻微辉光，外框暗调戏剧光",
+  "overlay_text": [
+    "教会孩子情绪管理",
+    "Teach children to manage their emotions",
+    "治愈暖心（前序帧）"
+  ],
+  "aspects": {
+    "framing": {
+      "shot_size": "中景",
+      "camera_angle": "平视",
+      "composition": "卡片居中框中框，横屏，主体 Bluey 在卡片内略偏左"
+    },
+    "camera": {
+      "camera_support": "无法判断",
+      "lens": "无法判断",
+      "speed": "正常"
+    },
+    "lighting": {
+      "location": "不适用",
+      "key_light": "不适用",
+      "light_quality": "不适用",
+      "fill_light": "不适用",
+      "rim_light": "不适用",
+      "catchlight": "不适用",
+      "practicals": "不适用",
+      "color_temp": "不适用",
+      "lighting_setup": "不适用"
+    },
+    "grade": {
+      "color_grade": "高饱和卡通明快 + 外框暗调对比"
+    }
+  },
+  "material_origin": "rendered",
+  "embedded_assets": [
+    {
+      "kind": "logo",
+      "description": "卡片右上角「布鲁伊 Bluey」官方中英 logo",
+      "is_real_material": true
+    },
+    {
+      "kind": "ai_image",
+      "description": "中心 Bluey 客厅角色与场景的 2D 官方/授权 key art 静帧（作标题卡底图）",
+      "is_real_material": false
+    }
+  ],
+  "ai_edits": [],
+  "performance": {
+    "who": "Bluey",
+    "emotion": "开心",
+    "intensity": "mid",
+    "face": "双眼圆睁看向镜头略偏右，嘴角上扬张嘴笑",
+    "body": "左前爪高举挥手，右腿前迈呈跑跳定格，身体略前倾",
+    "arc": [],
+    "voice": "",
+    "key": false,
+    "move": "",
+    "movers": 0,
+    "full_body": null,
+    "backdrop": "",
+    "en": "eyes wide looking slightly right of camera, mouth open in a smile; left paw raised in a wave, right leg stepped forward in a mid-run pose"
+  },
+  "replication": {
+    "image_prompt": "横屏标题卡，暗色舞台中央一张圆角白色描边卡片，卡片内是澳大利亚儿童动画 Bluey 官方 2D 平涂风格客厅全景：蓝色带深蓝色斑点的小狗 Bluey 居中偏左，黄色口鼻，双眼明亮看镜头，左爪高举挥手，右腿前迈跑跳姿势，脚下红黄蓝彩虹沙滩球；左后浅黄玩具屋与彩虹地垫，右后绿色沙发、木茶几与两盆绿植，窗外蓝天；卡片右上角蓝底白字圆角 logo「布鲁伊 Bluey」；柔和室内漫射光，无黑色粗描边外的额外线稿，色块干净；卡片外顶部白色体积光束，底部绿色虚化前景，整体像投影幕布上的海报。",
+    "video_prompt": "固定机位，卡片与 Bluey 跑跳挥手姿势全程锚定几乎不动，仅底部先后淡入或切换大号白边中文标题「教会孩子情绪管理」及英文副标题 Teach children to manage their emotions；顶部光束轻微闪烁，无角色骨骼动画、无推拉摇移。",
+    "video_prompt_en": "Locked-off shot of a centered Bluey title card; the 2D Bluey pose stays fully anchored with no limb animation; only the lower overlay text switches to the Chinese title then English subtitle; soft volumetric beams above remain gentle; no camera move.",
+    "motion_prompt": "卡片与角色姿势保持静止锚定，底部标题文字切换/淡入，顶部体积光轻微闪动，无运镜。",
+    "motion_prompt_en": "Card and character pose remain completely still; bottom title text changes or fades in; subtle flicker on top volumetric lights; camera locked."
+  },
+  "_model": "grok-4.5",
+  "_seconds": 20.8
+}

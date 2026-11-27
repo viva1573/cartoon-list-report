@@ -1,0 +1,82 @@
+{
+  "label_probs": {
+    "live_action": 0.02,
+    "ai_video": 0.42,
+    "avatar": 0.0,
+    "cg_3d": 0.08,
+    "code_render": 0.05,
+    "screen_capture": 0.0,
+    "still_motion": 0.28,
+    "static_hold": 0.15,
+    "anim_2d": 0.0,
+    "stop_motion": 0.0,
+    "film_footage": 0.0
+  },
+  "image_source": "ai_image",
+  "evidence": [
+    "画面中心为竖版卡通工程车海报卡片，角色为无描边Q版3D工程车（挖机/搅拌车/履带车等），几何稳定、材质塑料感统一，属静帧插画/渲染图而非逐帧动画",
+    "背景为严重高斯模糊的儿童房/卫浴场景（洗手台、镜子、挂衣、玩具），景深假、无真实对焦呼吸与传感器噪声结构，更像贴图或生成底图",
+    "三帧时间码00:26.400–00:27.000海报主体几乎无独立运动，仅有极轻微整体位移/闪烁，local_motion_ratio≈0.01、kenburns≈0、camera=static，符合静图微动或AI微漂",
+    "白虚线框+底部中英大字幕为后期叠加排版，非场景内实物文字",
+    "整体光线过于均匀、无真实手持抖动/运动模糊，temporal_noise偏高但主体形变不明显，介于AI视频微动与静帧Ken Burns之间"
+  ],
+  "generator_guess": "unknown（海报或为现成儿童IP封面/AI图，整镜可能剪映类模板或图生视频微动）",
+  "description": "竖屏中景构图：严重虚化的儿童室内背景中央叠放一张圆角白边竖版卡通海报，海报上为四辆Q版工程车角色（黄挖机、紫履带吊、红搅拌车、青小挖机）在绿山草地前，顶部中文标题「工程车四兄弟」；海报下方叠加白色描边大字「伤眼睛还影响专注力」及英文小字；镜头几乎固定，海报与背景仅有极微弱整体漂浮/闪烁，无角色独立表演或运镜推拉。",
+  "shot_size": "中景",
+  "camera_move": "固定",
+  "style": "无描边Q版3D卡通硬表面塑料材质+实景/生成室内底图强虚化；柔光平涂、低反差、轻微Bloom；竖屏信息流封面卡质感，前景卡片清晰、背景大面积散景模糊",
+  "overlay_text": [
+    "伤眼睛还影响专注力",
+    "Eye damage also affects concentration"
+  ],
+  "aspects": {
+    "framing": {
+      "shot_size": "中景",
+      "camera_angle": "平视",
+      "composition": "主体海报绝对居中，上下留白放字幕，竖屏"
+    },
+    "camera": {
+      "camera_support": "无法判断",
+      "lens": "无法判断",
+      "speed": "正常"
+    },
+    "lighting": {
+      "location": "室内；白天；儿童房/卫浴感场景（虚化）",
+      "key_light": "不适用（合成画面，主光感来自正面柔光）",
+      "light_quality": "柔光",
+      "fill_light": "不适用",
+      "rim_light": "不适用",
+      "catchlight": "不适用",
+      "practicals": "背景隐约可见镜面/窗光反射，不清晰",
+      "color_temp": "中性偏暖",
+      "lighting_setup": "不适用"
+    },
+    "grade": {
+      "color_grade": "高饱和儿童向鲜艳色+背景降饱和虚化，信息流短视频常见对比强调"
+    }
+  },
+  "material_origin": "mixed",
+  "embedded_assets": [
+    {
+      "kind": "ai_image",
+      "description": "画面正中竖版「工程车四兄弟」卡通海报（四辆Q版工程车+标题），作为主体卡片",
+      "is_real_material": false
+    },
+    {
+      "kind": "photo",
+      "description": "虚化儿童室内背景（洗手台、挂衣、玩具等），作为底层环境，真伪难辨更像参考图或生成底",
+      "is_real_material": false
+    }
+  ],
+  "ai_edits": [],
+  "performance": null,
+  "replication": {
+    "image_prompt": "竖屏中景，平视，中央一张圆角白边竖版卡通海报居中，海报内无描边Q版3D工程车四兄弟（黄挖机、红搅拌车、青小挖机、紫履带车）站在绿山草地前，顶部中文标题工程车四兄弟，塑料亮面材质、色彩高饱和；背景为严重虚化的儿童房卫浴场景（洗手台镜子、挂着的衣服、玩具），大光圈散景，柔光平涂低反差，底部预留字幕区，整体信息流封面卡质感",
+    "video_prompt": "竖屏固定镜头，中央卡通工程车海报卡片几乎静止，仅有极轻微整体呼吸感漂浮与边缘微闪，背景儿童房保持强虚化无清晰运动，主体姿态锚定，无角色肢体动作，无推拉摇移，结尾保持同一构图",
+    "video_prompt_en": "Vertical locked-off shot, centered cartoon construction-vehicle poster card nearly still with only tiny global breathing drift and edge shimmer, heavily blurred kids-room background stays soft with no clear motion, subject pose anchored, no character body animation, no pan/tilt/zoom, hold same framing to end",
+    "motion_prompt": "海报卡片极轻微整体漂浮呼吸，边缘微闪，背景虚化层保持静止，镜头固定无运镜",
+    "motion_prompt_en": "Poster card tiny global breathing drift and edge shimmer only, blurred background layer stays still, camera locked"
+  },
+  "_model": "grok-4.5",
+  "_seconds": 40.6
+}

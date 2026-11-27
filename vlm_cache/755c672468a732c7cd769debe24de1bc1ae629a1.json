@@ -1,0 +1,96 @@
+{
+  "label_probs": {
+    "live_action": 0,
+    "ai_video": 0.08,
+    "avatar": 0,
+    "cg_3d": 0.82,
+    "code_render": 0.02,
+    "screen_capture": 0,
+    "still_motion": 0.03,
+    "static_hold": 0.02,
+    "anim_2d": 0.03,
+    "stop_motion": 0,
+    "film_footage": 0
+  },
+  "image_source": "graphic",
+  "evidence": [
+    "画面主体为无描边光滑圆润的3D卡通角色（紫毛毡质感羊角角色与青色长耳兔），几何稳定、材质规则、无手指/肢体形变与纹理沸腾",
+    "厨房室内布景：墙面、橱柜、挂钩香肠、桌面胡萝卜与玻璃杯等道具光影一致、投影干净，符合传统3D渲染",
+    "中央叠加带白边圆角的Barbapapa封面卡（2D插画全家福+中英文字），卡面本身为平面图形，角色与卡相对静止、几乎无独立运动",
+    "时间轴多帧显示角色姿态锚定、仅有极轻微头部/身体晃动，无AI常见的漂浮形变或线条游移",
+    "底部后期字幕「三观柔和 / Three views are soft」为叠加文字"
+  ],
+  "generator_guess": "Blender/C4D 或同类儿童向3D动画管线 + 后期合成封面卡（剪映/AE）",
+  "description": "横屏中景固定镜头：室内厨房桌前，左侧紫色毛毡质感羊角卡通角色与右侧青色长耳兔相对而坐，中间桌面有白盘水果与玻璃杯；画面正中叠加Barbapapa「新巴巴爸爸」彩色全家福封面卡；角色几乎静止仅微幅对视晃动，封面卡保持居中；柔和室内顶光，整体儿童向无描边3D CG质感。",
+  "shot_size": "中景",
+  "camera_move": "固定",
+  "style": "无描边3D CG卡通渲染；毛毡/软塑胶微观肌理、光滑圆润表面；柔光漫射低反差；轻微景深、无强烈Bokeh/Bloom",
+  "overlay_text": [
+    "三观柔和",
+    "Three views are soft"
+  ],
+  "aspects": {
+    "framing": {
+      "shot_size": "中景",
+      "camera_angle": "平视",
+      "composition": "左右角色对称分列、封面卡居中框中框，横屏"
+    },
+    "camera": {
+      "camera_support": "三脚架/支架固定",
+      "lens": "无法判断",
+      "speed": "正常"
+    },
+    "lighting": {
+      "location": "室内；白天；厨房",
+      "key_light": "上方/略前顶光（室内顶灯或窗户漫射）",
+      "light_quality": "柔光，阴影边缘软",
+      "fill_light": "有环境补光，暗部仍清晰",
+      "rim_light": "弱，角色边缘轻微分离",
+      "catchlight": "不适用",
+      "practicals": "无明显可见灯具，背景挂钩与橱柜反射环境光",
+      "color_temp": "中性偏暖",
+      "lighting_setup": "顶部柔光主光 + 环境漫反射补光，儿童向平光"
+    },
+    "grade": {
+      "color_grade": "高饱和儿童卡通清新，亮部干净、暗部抬起"
+    }
+  },
+  "material_origin": "rendered",
+  "embedded_assets": [
+    {
+      "kind": "ai_image",
+      "description": "画面中央Barbapapa彩色全家福封面卡（含BARBAPAPA与新巴巴爸爸标题及角色群像插画）",
+      "is_real_material": false
+    },
+    {
+      "kind": "logo",
+      "description": "封面卡上的Barbapapa品牌标题字标",
+      "is_real_material": false
+    }
+  ],
+  "ai_edits": [],
+  "performance": {
+    "who": "左侧紫羊角色与右侧青兔角色",
+    "emotion": "好奇",
+    "intensity": "low",
+    "face": "双眼圆睁看向中间封面卡，嘴部闭合微张",
+    "body": "身体朝向桌子与封面卡，头部轻微点动/对视，姿态锚定",
+    "arc": [],
+    "voice": "",
+    "key": false,
+    "move": "",
+    "movers": 0,
+    "full_body": null,
+    "backdrop": "",
+    "en": "both characters face the center card with round open eyes and slight head tilts; bodies remain seated and anchored"
+  },
+  "replication": {
+    "image_prompt": "横屏中景平视，儿童向无描边3D CG：左侧紫色毛毡质感圆润羊角卡通角色坐在桌边，右侧青色光滑长耳兔相对而坐，中间木桌有白盘水果与玻璃杯；正中悬浮白边圆角Barbapapa全家福封面卡（BARBAPAPA彩色标题+新巴巴爸爸+草地群像）；厨房背景橱柜、挂钩香肠、暖色墙面；柔和顶光漫射、低反差、材质干净无黑色线稿描边，角色看向封面卡。",
+    "video_prompt": "固定机位，两只3D卡通角色保持坐姿锚定，仅有轻微头部点动与身体呼吸感微晃，持续看向画面中央的Barbapapa封面卡；封面卡静止居中；厨房环境光影稳定无闪烁；结尾保持对视静止。不要大幅起身或伸手。",
+    "video_prompt_en": "Locked-off medium shot, two stylized 3D cartoon characters remain seated and pose-anchored, only slight head nods and subtle body sway as they look at the centered Barbapapa book cover card; card stays still; stable kitchen lighting, no flicker; end on the same quiet stare. No standing up or reaching.",
+    "motion_prompt": "角色保持坐姿，仅轻微点头与身体微晃看向中间封面卡，封面卡不动，环境光影稳定，镜头固定。",
+    "motion_prompt_en": "Characters stay seated with only slight head nods and body micro-sway toward the center card; card static; lighting stable; camera locked."
+  },
+  "_model": "grok-4.5",
+  "_seconds": 22.6
+}

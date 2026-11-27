@@ -1,0 +1,2463 @@
+{
+  "by": "grok",
+  "shots": [
+    {
+      "id": "shot_001",
+      "time": "0.00-1.53",
+      "label_probs": {
+        "anim_2d": 0.88,
+        "ai_video": 0.07,
+        "cg_3d": 0.05
+      },
+      "image_source": "graphic",
+      "evidence": [
+        "橘红色圆熊粗黑描边、平涂，纸纹蓝底，手绘白框",
+        "手臂有轻微二维动作，没有实拍噪声"
+      ],
+      "description": "开场：二维橘熊从画面下方向上探出，纸纹蓝底，手绘白框。",
+      "narrative": {
+        "role": "hook",
+        "point": "用角色探头加大字结论，先把家长留住"
+      },
+      "embedded_assets": [],
+      "ai_edits": [],
+      "same_clip_as": null,
+      "replication": {
+        "image_prompt": "开场：二维橘熊从画面下方向上探出，纸纹蓝底，手绘白框。",
+        "video_prompt": "开场：二维橘熊从画面下方向上探出，纸纹蓝底，手绘白框。 固定机位，手绘白框不动，中间海报卡片弹入后停住，底部大字幕后出现。",
+        "video_prompt_en": "Locked camera. A hand-drawn white frame stays put. A rounded poster card pops into the center and holds. A big caption appears at the bottom.",
+        "motion_prompt": "机位固定。海报卡片由小到大弹入并停住，底部字幕后出现。角色只有很小的身体动作。",
+        "motion_prompt_en": "Locked camera. Poster card scales in and holds. Caption appears at the bottom. Character motion stays small."
+      },
+      "performance": {
+        "who": "二维橘熊",
+        "emotion": "得意",
+        "intensity": "低",
+        "face": "眯眼微笑",
+        "body": "双臂微抬",
+        "arc": [],
+        "voice": "女声旁白：动画片黑榜，建议不看",
+        "key": true,
+        "move": "",
+        "movers": 0,
+        "full_body": null,
+        "backdrop": "纸纹蓝底",
+        "en": ""
+      }
+    },
+    {
+      "id": "shot_002",
+      "time": "1.53-4.57",
+      "label_probs": {
+        "cg_3d": 0.84,
+        "ai_video": 0.08,
+        "anim_2d": 0.05,
+        "film_footage": 0.03
+      },
+      "image_source": "graphic",
+      "evidence": [
+        "底是3D粉猪和粉羊，毛绒材质、五官稳定",
+        "汪汪队只是中间弹入的海报静帧，背景角色仍在动，不是影视原片"
+      ],
+      "description": "3D毛绒角色底上弹出汪汪队海报，再切到「容易破坏专注力」。",
+      "narrative": {
+        "role": "info",
+        "point": "点名第一部黑榜，并给一个专注力理由"
+      },
+      "embedded_assets": [
+        {
+          "kind": "logo",
+          "description": "汪汪队立大功海报静帧，圆角白边卡片",
+          "is_real_material": true
+        }
+      ],
+      "ai_edits": [],
+      "same_clip_as": null,
+      "replication": {
+        "image_prompt": "3D毛绒角色底上弹出汪汪队海报，再切到「容易破坏专注力」。",
+        "video_prompt": "3D毛绒角色底上弹出汪汪队海报，再切到「容易破坏专注力」。 固定机位，手绘白框不动，中间海报卡片弹入后停住，底部大字幕后出现。",
+        "video_prompt_en": "Locked camera. A hand-drawn white frame stays put. A rounded poster card pops into the center and holds. A big caption appears at the bottom.",
+        "motion_prompt": "机位固定。海报卡片由小到大弹入并停住，底部字幕后出现。角色只有很小的身体动作。",
+        "motion_prompt_en": "Locked camera. Poster card scales in and holds. Caption appears at the bottom. Character motion stays small."
+      },
+      "performance": {
+        "who": "",
+        "emotion": "",
+        "intensity": "",
+        "face": "",
+        "body": "",
+        "arc": [],
+        "voice": "",
+        "key": false,
+        "move": "",
+        "movers": 0,
+        "full_body": null,
+        "backdrop": "",
+        "en": ""
+      }
+    },
+    {
+      "id": "shot_003",
+      "time": "4.57-6.90",
+      "label_probs": {
+        "cg_3d": 0.86,
+        "ai_video": 0.08,
+        "anim_2d": 0.06
+      },
+      "image_source": "graphic",
+      "evidence": [
+        "干净的3D毛绒角色：几何稳定、材质统一、没有手指融化或纹理沸腾，是现成三维动画底，不是实拍。",
+        "小猪佩奇海报是静帧卡片，底是黄色3D角色后脑"
+      ],
+      "description": "黄色3D角色背对镜头，中间贴小猪佩奇海报。",
+      "narrative": {
+        "role": "info",
+        "point": "点名第二部黑榜"
+      },
+      "embedded_assets": [
+        {
+          "kind": "logo",
+          "description": "小猪佩奇英文版海报静帧",
+          "is_real_material": true
+        }
+      ],
+      "ai_edits": [],
+      "same_clip_as": null,
+      "replication": {
+        "image_prompt": "黄色3D角色背对镜头，中间贴小猪佩奇海报。",
+        "video_prompt": "黄色3D角色背对镜头，中间贴小猪佩奇海报。 固定机位，手绘白框不动，中间海报卡片弹入后停住，底部大字幕后出现。",
+        "video_prompt_en": "Locked camera. A hand-drawn white frame stays put. A rounded poster card pops into the center and holds. A big caption appears at the bottom.",
+        "motion_prompt": "机位固定。海报卡片由小到大弹入并停住，底部字幕后出现。角色只有很小的身体动作。",
+        "motion_prompt_en": "Locked camera. Poster card scales in and holds. Caption appears at the bottom. Character motion stays small."
+      },
+      "performance": {
+        "who": "",
+        "emotion": "",
+        "intensity": "",
+        "face": "",
+        "body": "",
+        "arc": [],
+        "voice": "",
+        "key": false,
+        "move": "",
+        "movers": 0,
+        "full_body": null,
+        "backdrop": "",
+        "en": ""
+      }
+    },
+    {
+      "id": "shot_004",
+      "time": "6.90-8.53",
+      "label_probs": {
+        "cg_3d": 0.42,
+        "ai_video": 0.22,
+        "code_render": 0.26,
+        "anim_2d": 0.1
+      },
+      "image_source": "graphic",
+      "evidence": [
+        "取景框和红色REC是后期图形，不是真实相机界面",
+        "底被虚化，看不清材质，但不能当实拍"
+      ],
+      "description": "虚化底上套了一个录像取景框，佩奇海报仍在中间，字幕给「容易学坏」。",
+      "narrative": {
+        "role": "info",
+        "point": "给黑榜理由：消极情节、学坏脾气"
+      },
+      "embedded_assets": [
+        {
+          "kind": "logo",
+          "description": "小猪佩奇海报仍贴在画面中央",
+          "is_real_material": true
+        }
+      ],
+      "ai_edits": [],
+      "same_clip_as": null,
+      "replication": {
+        "image_prompt": "虚化底上套了一个录像取景框，佩奇海报仍在中间，字幕给「容易学坏」。",
+        "video_prompt": "虚化底上套了一个录像取景框，佩奇海报仍在中间，字幕给「容易学坏」。 固定机位，手绘白框不动，中间海报卡片弹入后停住，底部大字幕后出现。",
+        "video_prompt_en": "Locked camera. A hand-drawn white frame stays put. A rounded poster card pops into the center and holds. A big caption appears at the bottom.",
+        "motion_prompt": "机位固定。海报卡片由小到大弹入并停住，底部字幕后出现。角色只有很小的身体动作。",
+        "motion_prompt_en": "Locked camera. Poster card scales in and holds. Caption appears at the bottom. Character motion stays small."
+      },
+      "performance": {
+        "who": "",
+        "emotion": "",
+        "intensity": "",
+        "face": "",
+        "body": "",
+        "arc": [],
+        "voice": "",
+        "key": false,
+        "move": "",
+        "movers": 0,
+        "full_body": null,
+        "backdrop": "",
+        "en": ""
+      }
+    },
+    {
+      "id": "shot_005",
+      "time": "8.53-11.87",
+      "label_probs": {
+        "cg_3d": 0.82,
+        "ai_video": 0.12,
+        "anim_2d": 0.06
+      },
+      "image_source": "graphic",
+      "evidence": [
+        "干净的3D毛绒角色：几何稳定、材质统一、没有手指融化或纹理沸腾，是现成三维动画底，不是实拍。",
+        "超级宝贝JOJO是海报静帧"
+      ],
+      "description": "3D丛林场景，中间弹出超级宝贝JOJO海报。",
+      "narrative": {
+        "role": "info",
+        "point": "点名第三部黑榜"
+      },
+      "embedded_assets": [
+        {
+          "kind": "logo",
+          "description": "超级宝贝JOJO第二季海报",
+          "is_real_material": true
+        }
+      ],
+      "ai_edits": [],
+      "same_clip_as": null,
+      "replication": {
+        "image_prompt": "3D丛林场景，中间弹出超级宝贝JOJO海报。",
+        "video_prompt": "3D丛林场景，中间弹出超级宝贝JOJO海报。 固定机位，手绘白框不动，中间海报卡片弹入后停住，底部大字幕后出现。",
+        "video_prompt_en": "Locked camera. A hand-drawn white frame stays put. A rounded poster card pops into the center and holds. A big caption appears at the bottom.",
+        "motion_prompt": "机位固定。海报卡片由小到大弹入并停住，底部字幕后出现。角色只有很小的身体动作。",
+        "motion_prompt_en": "Locked camera. Poster card scales in and holds. Caption appears at the bottom. Character motion stays small."
+      },
+      "performance": {
+        "who": "",
+        "emotion": "",
+        "intensity": "",
+        "face": "",
+        "body": "",
+        "arc": [],
+        "voice": "",
+        "key": false,
+        "move": "",
+        "movers": 0,
+        "full_body": null,
+        "backdrop": "",
+        "en": ""
+      }
+    },
+    {
+      "id": "shot_006",
+      "time": "11.87-12.17",
+      "label_probs": {
+        "cg_3d": 0.78,
+        "ai_video": 0.14,
+        "anim_2d": 0.08
+      },
+      "image_source": "graphic",
+      "evidence": [
+        "极短切镜，仍是同一张JOJO海报和3D底"
+      ],
+      "description": "JOJO海报卡在3D角色之间的短过渡。",
+      "narrative": {
+        "role": "mood",
+        "point": "海报停留，给口播留气口"
+      },
+      "embedded_assets": [],
+      "ai_edits": [],
+      "same_clip_as": null,
+      "replication": {
+        "image_prompt": "JOJO海报卡在3D角色之间的短过渡。",
+        "video_prompt": "JOJO海报卡在3D角色之间的短过渡。 固定机位，手绘白框不动，中间海报卡片弹入后停住，底部大字幕后出现。",
+        "video_prompt_en": "Locked camera. A hand-drawn white frame stays put. A rounded poster card pops into the center and holds. A big caption appears at the bottom.",
+        "motion_prompt": "机位固定。海报卡片由小到大弹入并停住，底部字幕后出现。角色只有很小的身体动作。",
+        "motion_prompt_en": "Locked camera. Poster card scales in and holds. Caption appears at the bottom. Character motion stays small."
+      },
+      "performance": {
+        "who": "",
+        "emotion": "",
+        "intensity": "",
+        "face": "",
+        "body": "",
+        "arc": [],
+        "voice": "",
+        "key": false,
+        "move": "",
+        "movers": 0,
+        "full_body": null,
+        "backdrop": "",
+        "en": ""
+      }
+    },
+    {
+      "id": "shot_007",
+      "time": "12.17-13.30",
+      "label_probs": {
+        "cg_3d": 0.84,
+        "ai_video": 0.1,
+        "anim_2d": 0.06
+      },
+      "image_source": "graphic",
+      "evidence": [
+        "干净的3D毛绒角色：几何稳定、材质统一、没有手指融化或纹理沸腾，是现成三维动画底，不是实拍。",
+        "左侧粉紫角色、右侧黑鸟都是稳定3D模型"
+      ],
+      "description": "室内3D角色从两侧入画，JOJO海报居中，字幕写坏习惯。",
+      "narrative": {
+        "role": "info",
+        "point": "给理由：动作没礼貌、坏习惯一学就会"
+      },
+      "embedded_assets": [
+        {
+          "kind": "logo",
+          "description": "超级宝贝JOJO海报",
+          "is_real_material": true
+        }
+      ],
+      "ai_edits": [],
+      "same_clip_as": null,
+      "replication": {
+        "image_prompt": "室内3D角色从两侧入画，JOJO海报居中，字幕写坏习惯。",
+        "video_prompt": "室内3D角色从两侧入画，JOJO海报居中，字幕写坏习惯。 固定机位，手绘白框不动，中间海报卡片弹入后停住，底部大字幕后出现。",
+        "video_prompt_en": "Locked camera. A hand-drawn white frame stays put. A rounded poster card pops into the center and holds. A big caption appears at the bottom.",
+        "motion_prompt": "机位固定。海报卡片由小到大弹入并停住，底部字幕后出现。角色只有很小的身体动作。",
+        "motion_prompt_en": "Locked camera. Poster card scales in and holds. Caption appears at the bottom. Character motion stays small."
+      },
+      "performance": {
+        "who": "",
+        "emotion": "",
+        "intensity": "",
+        "face": "",
+        "body": "",
+        "arc": [],
+        "voice": "",
+        "key": false,
+        "move": "",
+        "movers": 0,
+        "full_body": null,
+        "backdrop": "",
+        "en": ""
+      }
+    },
+    {
+      "id": "shot_008",
+      "time": "13.30-14.93",
+      "label_probs": {
+        "cg_3d": 0.8,
+        "ai_video": 0.12,
+        "anim_2d": 0.08
+      },
+      "image_source": "photo",
+      "evidence": [
+        "干净的3D毛绒角色：几何稳定、材质统一、没有手指融化或纹理沸腾，是现成三维动画底，不是实拍。",
+        "戴安娜是海报上的真人照片，视频底仍是3D角色，不是实拍段"
+      ],
+      "description": "3D粉猪侧脸，中间竖条戴安娜海报滑成方卡。",
+      "narrative": {
+        "role": "info",
+        "point": "点名第四部黑榜"
+      },
+      "embedded_assets": [
+        {
+          "kind": "photo",
+          "description": "小公主戴安娜海报，含真人女孩照片",
+          "is_real_material": true
+        }
+      ],
+      "ai_edits": [],
+      "same_clip_as": null,
+      "replication": {
+        "image_prompt": "3D粉猪侧脸，中间竖条戴安娜海报滑成方卡。",
+        "video_prompt": "3D粉猪侧脸，中间竖条戴安娜海报滑成方卡。 固定机位，手绘白框不动，中间海报卡片弹入后停住，底部大字幕后出现。",
+        "video_prompt_en": "Locked camera. A hand-drawn white frame stays put. A rounded poster card pops into the center and holds. A big caption appears at the bottom.",
+        "motion_prompt": "机位固定。海报卡片由小到大弹入并停住，底部字幕后出现。角色只有很小的身体动作。",
+        "motion_prompt_en": "Locked camera. Poster card scales in and holds. Caption appears at the bottom. Character motion stays small."
+      },
+      "performance": {
+        "who": "",
+        "emotion": "",
+        "intensity": "",
+        "face": "",
+        "body": "",
+        "arc": [],
+        "voice": "",
+        "key": false,
+        "move": "",
+        "movers": 0,
+        "full_body": null,
+        "backdrop": "",
+        "en": ""
+      }
+    },
+    {
+      "id": "shot_009",
+      "time": "14.93-15.13",
+      "label_probs": {
+        "cg_3d": 0.78,
+        "ai_video": 0.14,
+        "anim_2d": 0.08
+      },
+      "image_source": "photo",
+      "evidence": [
+        "同戴安娜海报，底是3D场景一闪"
+      ],
+      "description": "戴安娜海报短切。",
+      "narrative": {
+        "role": "mood",
+        "point": "海报卡片切换瞬间"
+      },
+      "embedded_assets": [],
+      "ai_edits": [],
+      "same_clip_as": null,
+      "replication": {
+        "image_prompt": "戴安娜海报短切。",
+        "video_prompt": "戴安娜海报短切。 固定机位，手绘白框不动，中间海报卡片弹入后停住，底部大字幕后出现。",
+        "video_prompt_en": "Locked camera. A hand-drawn white frame stays put. A rounded poster card pops into the center and holds. A big caption appears at the bottom.",
+        "motion_prompt": "机位固定。海报卡片由小到大弹入并停住，底部字幕后出现。角色只有很小的身体动作。",
+        "motion_prompt_en": "Locked camera. Poster card scales in and holds. Caption appears at the bottom. Character motion stays small."
+      },
+      "performance": {
+        "who": "",
+        "emotion": "",
+        "intensity": "",
+        "face": "",
+        "body": "",
+        "arc": [],
+        "voice": "",
+        "key": false,
+        "move": "",
+        "movers": 0,
+        "full_body": null,
+        "backdrop": "",
+        "en": ""
+      }
+    },
+    {
+      "id": "shot_010",
+      "time": "15.13-15.60",
+      "label_probs": {
+        "cg_3d": 0.8,
+        "ai_video": 0.12,
+        "anim_2d": 0.08
+      },
+      "image_source": "photo",
+      "evidence": [
+        "干净的3D毛绒角色：几何稳定、材质统一、没有手指融化或纹理沸腾，是现成三维动画底，不是实拍。",
+        "真人只出现在海报里"
+      ],
+      "description": "3D角色虚化，戴安娜方卡居中，字幕「爱发脾气」。",
+      "narrative": {
+        "role": "info",
+        "point": "给理由：爱发脾气、挑三拣四"
+      },
+      "embedded_assets": [
+        {
+          "kind": "photo",
+          "description": "戴安娜真人照片海报",
+          "is_real_material": true
+        }
+      ],
+      "ai_edits": [],
+      "same_clip_as": null,
+      "replication": {
+        "image_prompt": "3D角色虚化，戴安娜方卡居中，字幕「爱发脾气」。",
+        "video_prompt": "3D角色虚化，戴安娜方卡居中，字幕「爱发脾气」。 固定机位，手绘白框不动，中间海报卡片弹入后停住，底部大字幕后出现。",
+        "video_prompt_en": "Locked camera. A hand-drawn white frame stays put. A rounded poster card pops into the center and holds. A big caption appears at the bottom.",
+        "motion_prompt": "机位固定。海报卡片由小到大弹入并停住，底部字幕后出现。角色只有很小的身体动作。",
+        "motion_prompt_en": "Locked camera. Poster card scales in and holds. Caption appears at the bottom. Character motion stays small."
+      },
+      "performance": {
+        "who": "",
+        "emotion": "",
+        "intensity": "",
+        "face": "",
+        "body": "",
+        "arc": [],
+        "voice": "",
+        "key": false,
+        "move": "",
+        "movers": 0,
+        "full_body": null,
+        "backdrop": "",
+        "en": ""
+      }
+    },
+    {
+      "id": "shot_011",
+      "time": "15.60-16.63",
+      "label_probs": {
+        "cg_3d": 0.8,
+        "ai_video": 0.12,
+        "anim_2d": 0.08
+      },
+      "image_source": "photo",
+      "evidence": [
+        "干净的3D毛绒角色：几何稳定、材质统一、没有手指融化或纹理沸腾，是现成三维动画底，不是实拍。"
+      ],
+      "description": "蓝鸟和黄角色夹着戴安娜海报。",
+      "narrative": {
+        "role": "info",
+        "point": "继续讲看完孩子脾气变差"
+      },
+      "embedded_assets": [
+        {
+          "kind": "photo",
+          "description": "戴安娜海报",
+          "is_real_material": true
+        }
+      ],
+      "ai_edits": [],
+      "same_clip_as": null,
+      "replication": {
+        "image_prompt": "蓝鸟和黄角色夹着戴安娜海报。",
+        "video_prompt": "蓝鸟和黄角色夹着戴安娜海报。 固定机位，手绘白框不动，中间海报卡片弹入后停住，底部大字幕后出现。",
+        "video_prompt_en": "Locked camera. A hand-drawn white frame stays put. A rounded poster card pops into the center and holds. A big caption appears at the bottom.",
+        "motion_prompt": "机位固定。海报卡片由小到大弹入并停住，底部字幕后出现。角色只有很小的身体动作。",
+        "motion_prompt_en": "Locked camera. Poster card scales in and holds. Caption appears at the bottom. Character motion stays small."
+      },
+      "performance": {
+        "who": "",
+        "emotion": "",
+        "intensity": "",
+        "face": "",
+        "body": "",
+        "arc": [],
+        "voice": "",
+        "key": false,
+        "move": "",
+        "movers": 0,
+        "full_body": null,
+        "backdrop": "",
+        "en": ""
+      }
+    },
+    {
+      "id": "shot_012",
+      "time": "16.63-18.50",
+      "label_probs": {
+        "cg_3d": 0.76,
+        "ai_video": 0.12,
+        "anim_2d": 0.08,
+        "code_render": 0.04
+      },
+      "image_source": "graphic",
+      "evidence": [
+        "绿底轨道圆点像绘在场景地板上，上方仍露出3D蓝角色的头",
+        "中间圆角海报是后期贴上的静帧卡片，不要当成正在播放的影视原片。"
+      ],
+      "description": "绿色场地底，奶龙海报入画，大字点名第五部。",
+      "narrative": {
+        "role": "info",
+        "point": "点名第五部黑榜：奶龙"
+      },
+      "embedded_assets": [
+        {
+          "kind": "logo",
+          "description": "奶龙爆笑嘉年华海报",
+          "is_real_material": true
+        }
+      ],
+      "ai_edits": [],
+      "same_clip_as": null,
+      "replication": {
+        "image_prompt": "绿色场地底，奶龙海报入画，大字点名第五部。",
+        "video_prompt": "绿色场地底，奶龙海报入画，大字点名第五部。 固定机位，手绘白框不动，中间海报卡片弹入后停住，底部大字幕后出现。",
+        "video_prompt_en": "Locked camera. A hand-drawn white frame stays put. A rounded poster card pops into the center and holds. A big caption appears at the bottom.",
+        "motion_prompt": "机位固定。海报卡片由小到大弹入并停住，底部字幕后出现。角色只有很小的身体动作。",
+        "motion_prompt_en": "Locked camera. Poster card scales in and holds. Caption appears at the bottom. Character motion stays small."
+      },
+      "performance": {
+        "who": "",
+        "emotion": "",
+        "intensity": "",
+        "face": "",
+        "body": "",
+        "arc": [],
+        "voice": "",
+        "key": false,
+        "move": "",
+        "movers": 0,
+        "full_body": null,
+        "backdrop": "",
+        "en": ""
+      }
+    },
+    {
+      "id": "shot_013",
+      "time": "18.50-19.53",
+      "label_probs": {
+        "cg_3d": 0.7,
+        "anim_2d": 0.14,
+        "ai_video": 0.12,
+        "code_render": 0.04
+      },
+      "image_source": "graphic",
+      "evidence": [
+        "米色底有浅印花，侧边角色仍是立体毛绒，不是实拍"
+      ],
+      "description": "米色印花墙前，奶龙海报配「全是网络烂梗」。",
+      "narrative": {
+        "role": "info",
+        "point": "给理由：网络烂梗、表情夸张"
+      },
+      "embedded_assets": [
+        {
+          "kind": "logo",
+          "description": "奶龙海报",
+          "is_real_material": true
+        }
+      ],
+      "ai_edits": [],
+      "same_clip_as": null,
+      "replication": {
+        "image_prompt": "米色印花墙前，奶龙海报配「全是网络烂梗」。",
+        "video_prompt": "米色印花墙前，奶龙海报配「全是网络烂梗」。 固定机位，手绘白框不动，中间海报卡片弹入后停住，底部大字幕后出现。",
+        "video_prompt_en": "Locked camera. A hand-drawn white frame stays put. A rounded poster card pops into the center and holds. A big caption appears at the bottom.",
+        "motion_prompt": "机位固定。海报卡片由小到大弹入并停住，底部字幕后出现。角色只有很小的身体动作。",
+        "motion_prompt_en": "Locked camera. Poster card scales in and holds. Caption appears at the bottom. Character motion stays small."
+      },
+      "performance": {
+        "who": "",
+        "emotion": "",
+        "intensity": "",
+        "face": "",
+        "body": "",
+        "arc": [],
+        "voice": "",
+        "key": false,
+        "move": "",
+        "movers": 0,
+        "full_body": null,
+        "backdrop": "",
+        "en": ""
+      }
+    },
+    {
+      "id": "shot_014",
+      "time": "19.53-21.47",
+      "label_probs": {
+        "cg_3d": 0.82,
+        "ai_video": 0.12,
+        "anim_2d": 0.06
+      },
+      "image_source": "graphic",
+      "evidence": [
+        "干净的3D毛绒角色：几何稳定、材质统一、没有手指融化或纹理沸腾，是现成三维动画底，不是实拍。",
+        "左右是3D蓝鸟和企鹅，身份稳定"
+      ],
+      "description": "两只3D鸟夹着奶龙海报，字幕说孩子容易模仿。",
+      "narrative": {
+        "role": "info",
+        "point": "给理由：孩子容易模仿"
+      },
+      "embedded_assets": [
+        {
+          "kind": "logo",
+          "description": "奶龙海报",
+          "is_real_material": true
+        }
+      ],
+      "ai_edits": [],
+      "same_clip_as": null,
+      "replication": {
+        "image_prompt": "两只3D鸟夹着奶龙海报，字幕说孩子容易模仿。",
+        "video_prompt": "两只3D鸟夹着奶龙海报，字幕说孩子容易模仿。 固定机位，手绘白框不动，中间海报卡片弹入后停住，底部大字幕后出现。",
+        "video_prompt_en": "Locked camera. A hand-drawn white frame stays put. A rounded poster card pops into the center and holds. A big caption appears at the bottom.",
+        "motion_prompt": "机位固定。海报卡片由小到大弹入并停住，底部字幕后出现。角色只有很小的身体动作。",
+        "motion_prompt_en": "Locked camera. Poster card scales in and holds. Caption appears at the bottom. Character motion stays small."
+      },
+      "performance": {
+        "who": "",
+        "emotion": "",
+        "intensity": "",
+        "face": "",
+        "body": "",
+        "arc": [],
+        "voice": "",
+        "key": false,
+        "move": "",
+        "movers": 0,
+        "full_body": null,
+        "backdrop": "",
+        "en": ""
+      }
+    },
+    {
+      "id": "shot_015",
+      "time": "21.47-24.10",
+      "label_probs": {
+        "cg_3d": 0.84,
+        "ai_video": 0.1,
+        "anim_2d": 0.06
+      },
+      "image_source": "graphic",
+      "evidence": [
+        "干净的3D毛绒角色：几何稳定、材质统一、没有手指融化或纹理沸腾，是现成三维动画底，不是实拍。",
+        "工程车四兄弟是海报静帧"
+      ],
+      "description": "同一对3D鸟，海报换成工程车四兄弟。",
+      "narrative": {
+        "role": "info",
+        "point": "点名第六部黑榜"
+      },
+      "embedded_assets": [
+        {
+          "kind": "logo",
+          "description": "工程车四兄弟海报",
+          "is_real_material": true
+        }
+      ],
+      "ai_edits": [],
+      "same_clip_as": null,
+      "replication": {
+        "image_prompt": "同一对3D鸟，海报换成工程车四兄弟。",
+        "video_prompt": "同一对3D鸟，海报换成工程车四兄弟。 固定机位，手绘白框不动，中间海报卡片弹入后停住，底部大字幕后出现。",
+        "video_prompt_en": "Locked camera. A hand-drawn white frame stays put. A rounded poster card pops into the center and holds. A big caption appears at the bottom.",
+        "motion_prompt": "机位固定。海报卡片由小到大弹入并停住，底部字幕后出现。角色只有很小的身体动作。",
+        "motion_prompt_en": "Locked camera. Poster card scales in and holds. Caption appears at the bottom. Character motion stays small."
+      },
+      "performance": {
+        "who": "",
+        "emotion": "",
+        "intensity": "",
+        "face": "",
+        "body": "",
+        "arc": [],
+        "voice": "",
+        "key": false,
+        "move": "",
+        "movers": 0,
+        "full_body": null,
+        "backdrop": "",
+        "en": ""
+      }
+    },
+    {
+      "id": "shot_016",
+      "time": "24.10-26.40",
+      "label_probs": {
+        "cg_3d": 0.8,
+        "ai_video": 0.12,
+        "anim_2d": 0.08
+      },
+      "image_source": "graphic",
+      "evidence": [
+        "干净的3D毛绒角色：几何稳定、材质统一、没有手指融化或纹理沸腾，是现成三维动画底，不是实拍。",
+        "背景换到室内但仍是同一套3D角色"
+      ],
+      "description": "3D室内，工程车海报，字幕写画面闪、伤眼睛。",
+      "narrative": {
+        "role": "info",
+        "point": "给理由：闪烁刺眼、影响专注"
+      },
+      "embedded_assets": [
+        {
+          "kind": "logo",
+          "description": "工程车海报",
+          "is_real_material": true
+        }
+      ],
+      "ai_edits": [],
+      "same_clip_as": null,
+      "replication": {
+        "image_prompt": "3D室内，工程车海报，字幕写画面闪、伤眼睛。",
+        "video_prompt": "3D室内，工程车海报，字幕写画面闪、伤眼睛。 固定机位，手绘白框不动，中间海报卡片弹入后停住，底部大字幕后出现。",
+        "video_prompt_en": "Locked camera. A hand-drawn white frame stays put. A rounded poster card pops into the center and holds. A big caption appears at the bottom.",
+        "motion_prompt": "机位固定。海报卡片由小到大弹入并停住，底部字幕后出现。角色只有很小的身体动作。",
+        "motion_prompt_en": "Locked camera. Poster card scales in and holds. Caption appears at the bottom. Character motion stays small."
+      },
+      "performance": {
+        "who": "",
+        "emotion": "",
+        "intensity": "",
+        "face": "",
+        "body": "",
+        "arc": [],
+        "voice": "",
+        "key": false,
+        "move": "",
+        "movers": 0,
+        "full_body": null,
+        "backdrop": "",
+        "en": ""
+      }
+    },
+    {
+      "id": "shot_017",
+      "time": "26.40-27.03",
+      "label_probs": {
+        "cg_3d": 0.78,
+        "ai_video": 0.14,
+        "anim_2d": 0.08
+      },
+      "image_source": "graphic",
+      "evidence": [
+        "短切，仍是工程车海报和3D底"
+      ],
+      "description": "工程车海报收束，准备转到白榜。",
+      "narrative": {
+        "role": "turn",
+        "point": "黑榜理由说完，准备反转"
+      },
+      "embedded_assets": [],
+      "ai_edits": [],
+      "same_clip_as": null,
+      "replication": {
+        "image_prompt": "工程车海报收束，准备转到白榜。",
+        "video_prompt": "工程车海报收束，准备转到白榜。 固定机位，手绘白框不动，中间海报卡片弹入后停住，底部大字幕后出现。",
+        "video_prompt_en": "Locked camera. A hand-drawn white frame stays put. A rounded poster card pops into the center and holds. A big caption appears at the bottom.",
+        "motion_prompt": "机位固定。海报卡片由小到大弹入并停住，底部字幕后出现。角色只有很小的身体动作。",
+        "motion_prompt_en": "Locked camera. Poster card scales in and holds. Caption appears at the bottom. Character motion stays small."
+      },
+      "performance": {
+        "who": "",
+        "emotion": "",
+        "intensity": "",
+        "face": "",
+        "body": "",
+        "arc": [],
+        "voice": "",
+        "key": false,
+        "move": "",
+        "movers": 0,
+        "full_body": null,
+        "backdrop": "",
+        "en": ""
+      }
+    },
+    {
+      "id": "shot_018",
+      "time": "27.03-29.40",
+      "label_probs": {
+        "anim_2d": 0.88,
+        "ai_video": 0.06,
+        "cg_3d": 0.06
+      },
+      "image_source": "graphic",
+      "evidence": [
+        "粗黑描边、平涂色块、一拍二的卡通动作，是二维动画，不是实拍也不是写实AI。",
+        "布鲁伊是二维海报卡片，底是巨大的二维黄鹿脸"
+      ],
+      "description": "二维黄鹿大脸充满黄底，布鲁伊卡片从下方升入。",
+      "narrative": {
+        "role": "turn",
+        "point": "口播改口：白榜一定要看，第一部布鲁伊"
+      },
+      "embedded_assets": [
+        {
+          "kind": "logo",
+          "description": "布鲁伊 Bluey 海报静帧",
+          "is_real_material": true
+        }
+      ],
+      "ai_edits": [],
+      "same_clip_as": null,
+      "replication": {
+        "image_prompt": "二维黄鹿大脸充满黄底，布鲁伊卡片从下方升入。",
+        "video_prompt": "二维黄鹿大脸充满黄底，布鲁伊卡片从下方升入。 固定机位，手绘白框不动，中间海报卡片弹入后停住，底部大字幕后出现。",
+        "video_prompt_en": "Locked camera. A hand-drawn white frame stays put. A rounded poster card pops into the center and holds. A big caption appears at the bottom.",
+        "motion_prompt": "机位固定。海报卡片由小到大弹入并停住，底部字幕后出现。角色只有很小的身体动作。",
+        "motion_prompt_en": "Locked camera. Poster card scales in and holds. Caption appears at the bottom. Character motion stays small."
+      },
+      "performance": {
+        "who": "",
+        "emotion": "",
+        "intensity": "",
+        "face": "",
+        "body": "",
+        "arc": [],
+        "voice": "",
+        "key": false,
+        "move": "",
+        "movers": 0,
+        "full_body": null,
+        "backdrop": "",
+        "en": ""
+      }
+    },
+    {
+      "id": "shot_019",
+      "time": "29.40-31.50",
+      "label_probs": {
+        "anim_2d": 0.86,
+        "ai_video": 0.08,
+        "cg_3d": 0.06
+      },
+      "image_source": "graphic",
+      "evidence": [
+        "粗黑描边、平涂色块、一拍二的卡通动作，是二维动画，不是实拍也不是写实AI。",
+        "绿手套从下方托住卡片，是二维角色的手"
+      ],
+      "description": "布鲁伊卡片居中，字幕写治愈、教情绪管理。",
+      "narrative": {
+        "role": "info",
+        "point": "给白榜理由：治愈，学情绪管理"
+      },
+      "embedded_assets": [
+        {
+          "kind": "logo",
+          "description": "布鲁伊海报",
+          "is_real_material": true
+        }
+      ],
+      "ai_edits": [],
+      "same_clip_as": null,
+      "replication": {
+        "image_prompt": "布鲁伊卡片居中，字幕写治愈、教情绪管理。",
+        "video_prompt": "布鲁伊卡片居中，字幕写治愈、教情绪管理。 固定机位，手绘白框不动，中间海报卡片弹入后停住，底部大字幕后出现。",
+        "video_prompt_en": "Locked camera. A hand-drawn white frame stays put. A rounded poster card pops into the center and holds. A big caption appears at the bottom.",
+        "motion_prompt": "机位固定。海报卡片由小到大弹入并停住，底部字幕后出现。角色只有很小的身体动作。",
+        "motion_prompt_en": "Locked camera. Poster card scales in and holds. Caption appears at the bottom. Character motion stays small."
+      },
+      "performance": {
+        "who": "",
+        "emotion": "",
+        "intensity": "",
+        "face": "",
+        "body": "",
+        "arc": [],
+        "voice": "",
+        "key": false,
+        "move": "",
+        "movers": 0,
+        "full_body": null,
+        "backdrop": "",
+        "en": ""
+      }
+    },
+    {
+      "id": "shot_020",
+      "time": "31.50-33.73",
+      "label_probs": {
+        "code_render": 0.58,
+        "anim_2d": 0.32,
+        "ai_video": 0.06,
+        "cg_3d": 0.04
+      },
+      "image_source": "graphic",
+      "evidence": [
+        "蓝底是重复雨滴纹理，没有立体角色",
+        "螺丝钉海报是静帧卡片"
+      ],
+      "description": "雨滴纹样底，中间贴螺丝钉海报。",
+      "narrative": {
+        "role": "info",
+        "point": "点名第二部白榜"
+      },
+      "embedded_assets": [
+        {
+          "kind": "logo",
+          "description": "螺丝钉海报",
+          "is_real_material": true
+        }
+      ],
+      "ai_edits": [],
+      "same_clip_as": null,
+      "replication": {
+        "image_prompt": "",
+        "video_prompt": "",
+        "video_prompt_en": "",
+        "motion_prompt": "",
+        "motion_prompt_en": ""
+      },
+      "performance": {
+        "who": "",
+        "emotion": "",
+        "intensity": "",
+        "face": "",
+        "body": "",
+        "arc": [],
+        "voice": "",
+        "key": false,
+        "move": "",
+        "movers": 0,
+        "full_body": null,
+        "backdrop": "",
+        "en": ""
+      }
+    },
+    {
+      "id": "shot_021",
+      "time": "33.73-34.50",
+      "label_probs": {
+        "code_render": 0.56,
+        "anim_2d": 0.32,
+        "ai_video": 0.08,
+        "cg_3d": 0.04
+      },
+      "image_source": "graphic",
+      "evidence": [
+        "仍是雨滴纹样底加海报，字幕铺满下三分之一"
+      ],
+      "description": "同一纹样底，字幕写出科普和生活常识。",
+      "narrative": {
+        "role": "info",
+        "point": "给理由：科普常识和简单科学"
+      },
+      "embedded_assets": [
+        {
+          "kind": "logo",
+          "description": "螺丝钉海报",
+          "is_real_material": true
+        }
+      ],
+      "ai_edits": [],
+      "same_clip_as": null,
+      "replication": {
+        "image_prompt": "",
+        "video_prompt": "",
+        "video_prompt_en": "",
+        "motion_prompt": "",
+        "motion_prompt_en": ""
+      },
+      "performance": {
+        "who": "",
+        "emotion": "",
+        "intensity": "",
+        "face": "",
+        "body": "",
+        "arc": [],
+        "voice": "",
+        "key": false,
+        "move": "",
+        "movers": 0,
+        "full_body": null,
+        "backdrop": "",
+        "en": ""
+      }
+    },
+    {
+      "id": "shot_022",
+      "time": "34.50-34.93",
+      "label_probs": {
+        "code_render": 0.55,
+        "anim_2d": 0.33,
+        "ai_video": 0.08,
+        "cg_3d": 0.04
+      },
+      "image_source": "graphic",
+      "evidence": [
+        "极短，纹样底还在"
+      ],
+      "description": "纹样底短切。",
+      "narrative": {
+        "role": "mood",
+        "point": "海报停留"
+      },
+      "embedded_assets": [],
+      "ai_edits": [],
+      "same_clip_as": null,
+      "replication": {
+        "image_prompt": "",
+        "video_prompt": "",
+        "video_prompt_en": "",
+        "motion_prompt": "",
+        "motion_prompt_en": ""
+      },
+      "performance": {
+        "who": "",
+        "emotion": "",
+        "intensity": "",
+        "face": "",
+        "body": "",
+        "arc": [],
+        "voice": "",
+        "key": false,
+        "move": "",
+        "movers": 0,
+        "full_body": null,
+        "backdrop": "",
+        "en": ""
+      }
+    },
+    {
+      "id": "shot_023",
+      "time": "34.93-38.33",
+      "label_probs": {
+        "anim_2d": 0.9,
+        "ai_video": 0.05,
+        "cg_3d": 0.05
+      },
+      "image_source": "graphic",
+      "evidence": [
+        "粗黑描边、平涂色块、一拍二的卡通动作，是二维动画，不是实拍也不是写实AI。",
+        "左侧是一排二维夸张人群，考拉卡片从右侧滑入"
+      ],
+      "description": "二维群像底，蓝色小考拉卡片滑到中央。",
+      "narrative": {
+        "role": "info",
+        "point": "点名第三部白榜：低幼友好、英语启蒙"
+      },
+      "embedded_assets": [
+        {
+          "kind": "logo",
+          "description": "蓝色小考拉 Penelope 海报，考拉抱苹果的三维静帧",
+          "is_real_material": true
+        }
+      ],
+      "ai_edits": [],
+      "same_clip_as": null,
+      "replication": {
+        "image_prompt": "二维群像底，蓝色小考拉卡片滑到中央。",
+        "video_prompt": "二维群像底，蓝色小考拉卡片滑到中央。 固定机位，手绘白框不动，中间海报卡片弹入后停住，底部大字幕后出现。",
+        "video_prompt_en": "Locked camera. A hand-drawn white frame stays put. A rounded poster card pops into the center and holds. A big caption appears at the bottom.",
+        "motion_prompt": "机位固定。海报卡片由小到大弹入并停住，底部字幕后出现。角色只有很小的身体动作。",
+        "motion_prompt_en": "Locked camera. Poster card scales in and holds. Caption appears at the bottom. Character motion stays small."
+      },
+      "performance": {
+        "who": "",
+        "emotion": "",
+        "intensity": "",
+        "face": "",
+        "body": "",
+        "arc": [],
+        "voice": "",
+        "key": false,
+        "move": "",
+        "movers": 0,
+        "full_body": null,
+        "backdrop": "",
+        "en": ""
+      }
+    },
+    {
+      "id": "shot_024",
+      "time": "38.33-39.80",
+      "label_probs": {
+        "cg_3d": 0.72,
+        "code_render": 0.14,
+        "ai_video": 0.08,
+        "anim_2d": 0.06
+      },
+      "image_source": "graphic",
+      "evidence": [
+        "底回到3D室内，中间先是一块黑卡再换成海报",
+        "黑卡是剪辑占位或转场，不是画面内容"
+      ],
+      "description": "3D楼梯场景，卡片从黑场切成《雨果带你看世界》海报。",
+      "narrative": {
+        "role": "info",
+        "point": "点名第四部白榜"
+      },
+      "embedded_assets": [
+        {
+          "kind": "logo",
+          "description": "What's the Big Idea 海报",
+          "is_real_material": true
+        }
+      ],
+      "ai_edits": [],
+      "same_clip_as": null,
+      "replication": {
+        "image_prompt": "3D楼梯场景，卡片从黑场切成《雨果带你看世界》海报。",
+        "video_prompt": "3D楼梯场景，卡片从黑场切成《雨果带你看世界》海报。 固定机位，手绘白框不动，中间海报卡片弹入后停住，底部大字幕后出现。",
+        "video_prompt_en": "Locked camera. A hand-drawn white frame stays put. A rounded poster card pops into the center and holds. A big caption appears at the bottom.",
+        "motion_prompt": "机位固定。海报卡片由小到大弹入并停住，底部字幕后出现。角色只有很小的身体动作。",
+        "motion_prompt_en": "Locked camera. Poster card scales in and holds. Caption appears at the bottom. Character motion stays small."
+      },
+      "performance": {
+        "who": "",
+        "emotion": "",
+        "intensity": "",
+        "face": "",
+        "body": "",
+        "arc": [],
+        "voice": "",
+        "key": false,
+        "move": "",
+        "movers": 0,
+        "full_body": null,
+        "backdrop": "",
+        "en": ""
+      }
+    },
+    {
+      "id": "shot_025",
+      "time": "39.80-40.50",
+      "label_probs": {
+        "cg_3d": 0.82,
+        "ai_video": 0.1,
+        "anim_2d": 0.08
+      },
+      "image_source": "graphic",
+      "evidence": [
+        "干净的3D毛绒角色：几何稳定、材质统一、没有手指融化或纹理沸腾，是现成三维动画底，不是实拍。"
+      ],
+      "description": "黄角色和蓝鸟看着雨果海报。",
+      "narrative": {
+        "role": "info",
+        "point": "给理由：培养独立思考"
+      },
+      "embedded_assets": [],
+      "ai_edits": [],
+      "same_clip_as": null,
+      "replication": {
+        "image_prompt": "黄角色和蓝鸟看着雨果海报。",
+        "video_prompt": "黄角色和蓝鸟看着雨果海报。 固定机位，手绘白框不动，中间海报卡片弹入后停住，底部大字幕后出现。",
+        "video_prompt_en": "Locked camera. A hand-drawn white frame stays put. A rounded poster card pops into the center and holds. A big caption appears at the bottom.",
+        "motion_prompt": "机位固定。海报卡片由小到大弹入并停住，底部字幕后出现。角色只有很小的身体动作。",
+        "motion_prompt_en": "Locked camera. Poster card scales in and holds. Caption appears at the bottom. Character motion stays small."
+      },
+      "performance": {
+        "who": "",
+        "emotion": "",
+        "intensity": "",
+        "face": "",
+        "body": "",
+        "arc": [],
+        "voice": "",
+        "key": false,
+        "move": "",
+        "movers": 0,
+        "full_body": null,
+        "backdrop": "",
+        "en": ""
+      }
+    },
+    {
+      "id": "shot_026",
+      "time": "40.50-41.37",
+      "label_probs": {
+        "cg_3d": 0.8,
+        "ai_video": 0.12,
+        "anim_2d": 0.08
+      },
+      "image_source": "graphic",
+      "evidence": [
+        "干净的3D毛绒角色：几何稳定、材质统一、没有手指融化或纹理沸腾，是现成三维动画底，不是实拍。",
+        "中间圆角海报是后期贴上的静帧卡片，不要当成正在播放的影视原片。"
+      ],
+      "description": "雨果海报居中，3D角色在两侧。",
+      "narrative": {
+        "role": "info",
+        "point": "白榜第四部理由收束"
+      },
+      "embedded_assets": [
+        {
+          "kind": "logo",
+          "description": "雨果带你看世界海报",
+          "is_real_material": true
+        }
+      ],
+      "ai_edits": [],
+      "same_clip_as": null,
+      "replication": {
+        "image_prompt": "雨果海报居中，3D角色在两侧。",
+        "video_prompt": "雨果海报居中，3D角色在两侧。 固定机位，手绘白框不动，中间海报卡片弹入后停住，底部大字幕后出现。",
+        "video_prompt_en": "Locked camera. A hand-drawn white frame stays put. A rounded poster card pops into the center and holds. A big caption appears at the bottom.",
+        "motion_prompt": "机位固定。海报卡片由小到大弹入并停住，底部字幕后出现。角色只有很小的身体动作。",
+        "motion_prompt_en": "Locked camera. Poster card scales in and holds. Caption appears at the bottom. Character motion stays small."
+      },
+      "performance": {
+        "who": "",
+        "emotion": "",
+        "intensity": "",
+        "face": "",
+        "body": "",
+        "arc": [],
+        "voice": "",
+        "key": false,
+        "move": "",
+        "movers": 0,
+        "full_body": null,
+        "backdrop": "",
+        "en": ""
+      }
+    },
+    {
+      "id": "shot_027",
+      "time": "41.37-42.30",
+      "label_probs": {
+        "code_render": 0.48,
+        "anim_2d": 0.4,
+        "ai_video": 0.08,
+        "cg_3d": 0.04
+      },
+      "image_source": "graphic",
+      "evidence": [
+        "黄底水果是平贴的剪贴画，没有立体光",
+        "米奇妙妙屋是海报静帧"
+      ],
+      "description": "水果剪贴底，米奇妙妙屋海报入画。",
+      "narrative": {
+        "role": "info",
+        "point": "点名第五部白榜"
+      },
+      "embedded_assets": [
+        {
+          "kind": "logo",
+          "description": "米奇妙妙屋海报",
+          "is_real_material": true
+        }
+      ],
+      "ai_edits": [],
+      "same_clip_as": null,
+      "replication": {
+        "image_prompt": "",
+        "video_prompt": "",
+        "video_prompt_en": "",
+        "motion_prompt": "",
+        "motion_prompt_en": ""
+      },
+      "performance": {
+        "who": "",
+        "emotion": "",
+        "intensity": "",
+        "face": "",
+        "body": "",
+        "arc": [],
+        "voice": "",
+        "key": false,
+        "move": "",
+        "movers": 0,
+        "full_body": null,
+        "backdrop": "",
+        "en": ""
+      }
+    },
+    {
+      "id": "shot_028",
+      "time": "42.30-42.77",
+      "label_probs": {
+        "cg_3d": 0.82,
+        "ai_video": 0.1,
+        "anim_2d": 0.08
+      },
+      "image_source": "graphic",
+      "evidence": [
+        "切回3D室内，海报还在"
+      ],
+      "description": "3D病房场景短切，米奇海报居中。",
+      "narrative": {
+        "role": "mood",
+        "point": "场景切回三维陪衬"
+      },
+      "embedded_assets": [],
+      "ai_edits": [],
+      "same_clip_as": null,
+      "replication": {
+        "image_prompt": "3D病房场景短切，米奇海报居中。",
+        "video_prompt": "3D病房场景短切，米奇海报居中。 固定机位，手绘白框不动，中间海报卡片弹入后停住，底部大字幕后出现。",
+        "video_prompt_en": "Locked camera. A hand-drawn white frame stays put. A rounded poster card pops into the center and holds. A big caption appears at the bottom.",
+        "motion_prompt": "机位固定。海报卡片由小到大弹入并停住，底部字幕后出现。角色只有很小的身体动作。",
+        "motion_prompt_en": "Locked camera. Poster card scales in and holds. Caption appears at the bottom. Character motion stays small."
+      },
+      "performance": {
+        "who": "",
+        "emotion": "",
+        "intensity": "",
+        "face": "",
+        "body": "",
+        "arc": [],
+        "voice": "",
+        "key": false,
+        "move": "",
+        "movers": 0,
+        "full_body": null,
+        "backdrop": "",
+        "en": ""
+      }
+    },
+    {
+      "id": "shot_029",
+      "time": "42.77-43.50",
+      "label_probs": {
+        "cg_3d": 0.84,
+        "ai_video": 0.1,
+        "anim_2d": 0.06
+      },
+      "image_source": "graphic",
+      "evidence": [
+        "干净的3D毛绒角色：几何稳定、材质统一、没有手指融化或纹理沸腾，是现成三维动画底，不是实拍。",
+        "两侧紫色3D角色对称入画"
+      ],
+      "description": "两只3D角色夹着米奇海报，字幕写锻炼数学逻辑。",
+      "narrative": {
+        "role": "info",
+        "point": "给理由：锻炼数学逻辑思维"
+      },
+      "embedded_assets": [
+        {
+          "kind": "logo",
+          "description": "米奇妙妙屋海报",
+          "is_real_material": true
+        }
+      ],
+      "ai_edits": [],
+      "same_clip_as": null,
+      "replication": {
+        "image_prompt": "两只3D角色夹着米奇海报，字幕写锻炼数学逻辑。",
+        "video_prompt": "两只3D角色夹着米奇海报，字幕写锻炼数学逻辑。 固定机位，手绘白框不动，中间海报卡片弹入后停住，底部大字幕后出现。",
+        "video_prompt_en": "Locked camera. A hand-drawn white frame stays put. A rounded poster card pops into the center and holds. A big caption appears at the bottom.",
+        "motion_prompt": "机位固定。海报卡片由小到大弹入并停住，底部字幕后出现。角色只有很小的身体动作。",
+        "motion_prompt_en": "Locked camera. Poster card scales in and holds. Caption appears at the bottom. Character motion stays small."
+      },
+      "performance": {
+        "who": "",
+        "emotion": "",
+        "intensity": "",
+        "face": "",
+        "body": "",
+        "arc": [],
+        "voice": "",
+        "key": false,
+        "move": "",
+        "movers": 0,
+        "full_body": null,
+        "backdrop": "",
+        "en": ""
+      }
+    },
+    {
+      "id": "shot_030",
+      "time": "43.50-44.20",
+      "label_probs": {
+        "cg_3d": 0.8,
+        "ai_video": 0.12,
+        "anim_2d": 0.08
+      },
+      "image_source": "graphic",
+      "evidence": [
+        "干净的3D毛绒角色：几何稳定、材质统一、没有手指融化或纹理沸腾，是现成三维动画底，不是实拍。"
+      ],
+      "description": "米奇海报停留在3D场景上。",
+      "narrative": {
+        "role": "mood",
+        "point": "海报停一下再换下一部"
+      },
+      "embedded_assets": [],
+      "ai_edits": [],
+      "same_clip_as": null,
+      "replication": {
+        "image_prompt": "米奇海报停留在3D场景上。",
+        "video_prompt": "米奇海报停留在3D场景上。 固定机位，手绘白框不动，中间海报卡片弹入后停住，底部大字幕后出现。",
+        "video_prompt_en": "Locked camera. A hand-drawn white frame stays put. A rounded poster card pops into the center and holds. A big caption appears at the bottom.",
+        "motion_prompt": "机位固定。海报卡片由小到大弹入并停住，底部字幕后出现。角色只有很小的身体动作。",
+        "motion_prompt_en": "Locked camera. Poster card scales in and holds. Caption appears at the bottom. Character motion stays small."
+      },
+      "performance": {
+        "who": "",
+        "emotion": "",
+        "intensity": "",
+        "face": "",
+        "body": "",
+        "arc": [],
+        "voice": "",
+        "key": false,
+        "move": "",
+        "movers": 0,
+        "full_body": null,
+        "backdrop": "",
+        "en": ""
+      }
+    },
+    {
+      "id": "shot_031",
+      "time": "44.20-46.17",
+      "label_probs": {
+        "cg_3d": 0.7,
+        "anim_2d": 0.18,
+        "ai_video": 0.12
+      },
+      "image_source": "graphic",
+      "evidence": [
+        "底是3D黄鹿跑过，巴巴爸爸海报是二维静帧",
+        "不要把海报上的二维角色当成这一镜的制作方式"
+      ],
+      "description": "3D黄鹿跑过，巴巴爸爸海报弹入。",
+      "narrative": {
+        "role": "info",
+        "point": "点名第六部白榜"
+      },
+      "embedded_assets": [
+        {
+          "kind": "logo",
+          "description": "新巴巴爸爸海报",
+          "is_real_material": true
+        }
+      ],
+      "ai_edits": [],
+      "same_clip_as": null,
+      "replication": {
+        "image_prompt": "3D黄鹿跑过，巴巴爸爸海报弹入。",
+        "video_prompt": "3D黄鹿跑过，巴巴爸爸海报弹入。 固定机位，手绘白框不动，中间海报卡片弹入后停住，底部大字幕后出现。",
+        "video_prompt_en": "Locked camera. A hand-drawn white frame stays put. A rounded poster card pops into the center and holds. A big caption appears at the bottom.",
+        "motion_prompt": "机位固定。海报卡片由小到大弹入并停住，底部字幕后出现。角色只有很小的身体动作。",
+        "motion_prompt_en": "Locked camera. Poster card scales in and holds. Caption appears at the bottom. Character motion stays small."
+      },
+      "performance": {
+        "who": "",
+        "emotion": "",
+        "intensity": "",
+        "face": "",
+        "body": "",
+        "arc": [],
+        "voice": "",
+        "key": false,
+        "move": "",
+        "movers": 0,
+        "full_body": null,
+        "backdrop": "",
+        "en": ""
+      }
+    },
+    {
+      "id": "shot_032",
+      "time": "46.17-46.67",
+      "label_probs": {
+        "cg_3d": 0.82,
+        "ai_video": 0.1,
+        "anim_2d": 0.08
+      },
+      "image_source": "graphic",
+      "evidence": [
+        "干净的3D毛绒角色：几何稳定、材质统一、没有手指融化或纹理沸腾，是现成三维动画底，不是实拍。"
+      ],
+      "description": "3D粉羊和蓝兔坐在桌边，巴巴爸爸海报居中。",
+      "narrative": {
+        "role": "info",
+        "point": "给理由：想象力、三观柔和"
+      },
+      "embedded_assets": [
+        {
+          "kind": "logo",
+          "description": "巴巴爸爸海报",
+          "is_real_material": true
+        }
+      ],
+      "ai_edits": [],
+      "same_clip_as": null,
+      "replication": {
+        "image_prompt": "3D粉羊和蓝兔坐在桌边，巴巴爸爸海报居中。",
+        "video_prompt": "3D粉羊和蓝兔坐在桌边，巴巴爸爸海报居中。 固定机位，手绘白框不动，中间海报卡片弹入后停住，底部大字幕后出现。",
+        "video_prompt_en": "Locked camera. A hand-drawn white frame stays put. A rounded poster card pops into the center and holds. A big caption appears at the bottom.",
+        "motion_prompt": "机位固定。海报卡片由小到大弹入并停住，底部字幕后出现。角色只有很小的身体动作。",
+        "motion_prompt_en": "Locked camera. Poster card scales in and holds. Caption appears at the bottom. Character motion stays small."
+      },
+      "performance": {
+        "who": "",
+        "emotion": "",
+        "intensity": "",
+        "face": "",
+        "body": "",
+        "arc": [],
+        "voice": "",
+        "key": false,
+        "move": "",
+        "movers": 0,
+        "full_body": null,
+        "backdrop": "",
+        "en": ""
+      }
+    },
+    {
+      "id": "shot_033",
+      "time": "46.67-47.33",
+      "label_probs": {
+        "cg_3d": 0.8,
+        "ai_video": 0.12,
+        "anim_2d": 0.08
+      },
+      "image_source": "graphic",
+      "evidence": [
+        "干净的3D毛绒角色：几何稳定、材质统一、没有手指融化或纹理沸腾，是现成三维动画底，不是实拍。"
+      ],
+      "description": "巴巴爸爸海报继续停在3D餐桌上。",
+      "narrative": {
+        "role": "mood",
+        "point": "理由字幕停留"
+      },
+      "embedded_assets": [],
+      "ai_edits": [],
+      "same_clip_as": null,
+      "replication": {
+        "image_prompt": "巴巴爸爸海报继续停在3D餐桌上。",
+        "video_prompt": "巴巴爸爸海报继续停在3D餐桌上。 固定机位，手绘白框不动，中间海报卡片弹入后停住，底部大字幕后出现。",
+        "video_prompt_en": "Locked camera. A hand-drawn white frame stays put. A rounded poster card pops into the center and holds. A big caption appears at the bottom.",
+        "motion_prompt": "机位固定。海报卡片由小到大弹入并停住，底部字幕后出现。角色只有很小的身体动作。",
+        "motion_prompt_en": "Locked camera. Poster card scales in and holds. Caption appears at the bottom. Character motion stays small."
+      },
+      "performance": {
+        "who": "",
+        "emotion": "",
+        "intensity": "",
+        "face": "",
+        "body": "",
+        "arc": [],
+        "voice": "",
+        "key": false,
+        "move": "",
+        "movers": 0,
+        "full_body": null,
+        "backdrop": "",
+        "en": ""
+      }
+    },
+    {
+      "id": "shot_034",
+      "time": "47.33-48.77",
+      "label_probs": {
+        "cg_3d": 0.78,
+        "ai_video": 0.12,
+        "anim_2d": 0.1
+      },
+      "image_source": "graphic",
+      "evidence": [
+        "干净的3D毛绒角色：几何稳定、材质统一、没有手指融化或纹理沸腾，是现成三维动画底，不是实拍。",
+        "莎拉与鸭是绘本风静帧海报"
+      ],
+      "description": "3D船舱，莎拉与乖乖鸭海报亮起。",
+      "narrative": {
+        "role": "info",
+        "point": "点名第七部白榜"
+      },
+      "embedded_assets": [
+        {
+          "kind": "logo",
+          "description": "莎拉与乖乖鸭海报",
+          "is_real_material": true
+        }
+      ],
+      "ai_edits": [],
+      "same_clip_as": null,
+      "replication": {
+        "image_prompt": "3D船舱，莎拉与乖乖鸭海报亮起。",
+        "video_prompt": "3D船舱，莎拉与乖乖鸭海报亮起。 固定机位，手绘白框不动，中间海报卡片弹入后停住，底部大字幕后出现。",
+        "video_prompt_en": "Locked camera. A hand-drawn white frame stays put. A rounded poster card pops into the center and holds. A big caption appears at the bottom.",
+        "motion_prompt": "机位固定。海报卡片由小到大弹入并停住，底部字幕后出现。角色只有很小的身体动作。",
+        "motion_prompt_en": "Locked camera. Poster card scales in and holds. Caption appears at the bottom. Character motion stays small."
+      },
+      "performance": {
+        "who": "",
+        "emotion": "",
+        "intensity": "",
+        "face": "",
+        "body": "",
+        "arc": [],
+        "voice": "",
+        "key": false,
+        "move": "",
+        "movers": 0,
+        "full_body": null,
+        "backdrop": "",
+        "en": ""
+      }
+    },
+    {
+      "id": "shot_035",
+      "time": "48.77-48.90",
+      "label_probs": {
+        "cg_3d": 0.7,
+        "anim_2d": 0.12,
+        "ai_video": 0.12,
+        "code_render": 0.06
+      },
+      "image_source": "graphic",
+      "evidence": [
+        "极短切，海报还在"
+      ],
+      "description": "海报短闪。",
+      "narrative": {
+        "role": "mood",
+        "point": "切镜闪一下"
+      },
+      "embedded_assets": [],
+      "ai_edits": [],
+      "same_clip_as": null,
+      "replication": {
+        "image_prompt": "海报短闪。",
+        "video_prompt": "海报短闪。 固定机位，手绘白框不动，中间海报卡片弹入后停住，底部大字幕后出现。",
+        "video_prompt_en": "Locked camera. A hand-drawn white frame stays put. A rounded poster card pops into the center and holds. A big caption appears at the bottom.",
+        "motion_prompt": "机位固定。海报卡片由小到大弹入并停住，底部字幕后出现。角色只有很小的身体动作。",
+        "motion_prompt_en": "Locked camera. Poster card scales in and holds. Caption appears at the bottom. Character motion stays small."
+      },
+      "performance": {
+        "who": "",
+        "emotion": "",
+        "intensity": "",
+        "face": "",
+        "body": "",
+        "arc": [],
+        "voice": "",
+        "key": false,
+        "move": "",
+        "movers": 0,
+        "full_body": null,
+        "backdrop": "",
+        "en": ""
+      }
+    },
+    {
+      "id": "shot_036",
+      "time": "48.90-49.50",
+      "label_probs": {
+        "code_render": 0.62,
+        "cg_3d": 0.18,
+        "anim_2d": 0.12,
+        "ai_video": 0.08
+      },
+      "image_source": "graphic",
+      "evidence": [
+        "这一刀很短，画面以海报白边和亮块为主，像卡片缩放而不是新的实拍"
+      ],
+      "description": "莎拉海报缩放的短刀。",
+      "narrative": {
+        "role": "mood",
+        "point": "卡片动效"
+      },
+      "embedded_assets": [
+        {
+          "kind": "logo",
+          "description": "莎拉与鸭海报",
+          "is_real_material": true
+        }
+      ],
+      "ai_edits": [],
+      "same_clip_as": null,
+      "replication": {
+        "image_prompt": "",
+        "video_prompt": "",
+        "video_prompt_en": "",
+        "motion_prompt": "",
+        "motion_prompt_en": ""
+      },
+      "performance": {
+        "who": "",
+        "emotion": "",
+        "intensity": "",
+        "face": "",
+        "body": "",
+        "arc": [],
+        "voice": "",
+        "key": false,
+        "move": "",
+        "movers": 0,
+        "full_body": null,
+        "backdrop": "",
+        "en": ""
+      }
+    },
+    {
+      "id": "shot_037",
+      "time": "49.50-50.80",
+      "label_probs": {
+        "cg_3d": 0.62,
+        "anim_2d": 0.16,
+        "code_render": 0.12,
+        "ai_video": 0.1
+      },
+      "image_source": "graphic",
+      "evidence": [
+        "暗底右侧有一颗星球，仍是动画场景不是实拍",
+        "海报是静帧"
+      ],
+      "description": "暗色星球背景前，莎拉海报配「适合英语启蒙」。",
+      "narrative": {
+        "role": "info",
+        "point": "给理由：画面柔和，适合英语启蒙"
+      },
+      "embedded_assets": [
+        {
+          "kind": "logo",
+          "description": "莎拉与鸭海报",
+          "is_real_material": true
+        }
+      ],
+      "ai_edits": [],
+      "same_clip_as": null,
+      "replication": {
+        "image_prompt": "暗色星球背景前，莎拉海报配「适合英语启蒙」。",
+        "video_prompt": "暗色星球背景前，莎拉海报配「适合英语启蒙」。 固定机位，手绘白框不动，中间海报卡片弹入后停住，底部大字幕后出现。",
+        "video_prompt_en": "Locked camera. A hand-drawn white frame stays put. A rounded poster card pops into the center and holds. A big caption appears at the bottom.",
+        "motion_prompt": "机位固定。海报卡片由小到大弹入并停住，底部字幕后出现。角色只有很小的身体动作。",
+        "motion_prompt_en": "Locked camera. Poster card scales in and holds. Caption appears at the bottom. Character motion stays small."
+      },
+      "performance": {
+        "who": "",
+        "emotion": "",
+        "intensity": "",
+        "face": "",
+        "body": "",
+        "arc": [],
+        "voice": "",
+        "key": false,
+        "move": "",
+        "movers": 0,
+        "full_body": null,
+        "backdrop": "",
+        "en": ""
+      }
+    },
+    {
+      "id": "shot_038",
+      "time": "50.80-53.73",
+      "label_probs": {
+        "anim_2d": 0.74,
+        "code_render": 0.16,
+        "ai_video": 0.06,
+        "cg_3d": 0.04
+      },
+      "image_source": "graphic",
+      "evidence": [
+        "白纸底、绿草地、颜料管都是平涂图形",
+        "左下小角色是二维，小鼠波波是绘本封面静帧"
+      ],
+      "description": "扁平白绿底，小鼠波波绘本封面居中，小角色从左下走过。",
+      "narrative": {
+        "role": "info",
+        "point": "点名第八部白榜：培养生活自理"
+      },
+      "embedded_assets": [
+        {
+          "kind": "logo",
+          "description": "Maisy's Bedtime 绘本封面",
+          "is_real_material": true
+        }
+      ],
+      "ai_edits": [],
+      "same_clip_as": null,
+      "replication": {
+        "image_prompt": "扁平白绿底，小鼠波波绘本封面居中，小角色从左下走过。",
+        "video_prompt": "扁平白绿底，小鼠波波绘本封面居中，小角色从左下走过。 固定机位，手绘白框不动，中间海报卡片弹入后停住，底部大字幕后出现。",
+        "video_prompt_en": "Locked camera. A hand-drawn white frame stays put. A rounded poster card pops into the center and holds. A big caption appears at the bottom.",
+        "motion_prompt": "机位固定。海报卡片由小到大弹入并停住，底部字幕后出现。角色只有很小的身体动作。",
+        "motion_prompt_en": "Locked camera. Poster card scales in and holds. Caption appears at the bottom. Character motion stays small."
+      },
+      "performance": {
+        "who": "",
+        "emotion": "",
+        "intensity": "",
+        "face": "",
+        "body": "",
+        "arc": [],
+        "voice": "",
+        "key": false,
+        "move": "",
+        "movers": 0,
+        "full_body": null,
+        "backdrop": "",
+        "en": ""
+      }
+    },
+    {
+      "id": "shot_039",
+      "time": "53.73-55.17",
+      "label_probs": {
+        "cg_3d": 0.9,
+        "ai_video": 0.06,
+        "anim_2d": 0.04
+      },
+      "image_source": "graphic",
+      "evidence": [
+        "黄鹿是完整3D模型：鹿角、眼睛高光、室内光一致",
+        "张嘴抬手，模型没有融化，不是AI视频也不是实拍"
+      ],
+      "description": "3D黄鹿在书房里侧身说话，一只手伸出，字幕总结红蓝榜。",
+      "narrative": {
+        "role": "payoff",
+        "point": "口播收束：以上动画都打包进清单"
+      },
+      "embedded_assets": [],
+      "ai_edits": [],
+      "same_clip_as": null,
+      "replication": {
+        "image_prompt": "3D黄鹿在书房里侧身说话，一只手伸出，字幕总结红蓝榜。",
+        "video_prompt": "3D黄鹿在书房里侧身说话，一只手伸出，字幕总结红蓝榜。 固定机位，手绘白框不动，中间海报卡片弹入后停住，底部大字幕后出现。",
+        "video_prompt_en": "Locked camera. A hand-drawn white frame stays put. A rounded poster card pops into the center and holds. A big caption appears at the bottom.",
+        "motion_prompt": "机位固定。海报卡片由小到大弹入并停住，底部字幕后出现。角色只有很小的身体动作。",
+        "motion_prompt_en": "Locked camera. Poster card scales in and holds. Caption appears at the bottom. Character motion stays small."
+      },
+      "performance": {
+        "who": "三维黄鹿",
+        "emotion": "热情",
+        "intensity": "中",
+        "face": "张嘴",
+        "body": "单手向前摊开",
+        "arc": [],
+        "voice": "女声旁白，不是角色原声",
+        "key": true,
+        "move": "",
+        "movers": 0,
+        "full_body": null,
+        "backdrop": "3D书房",
+        "en": ""
+      }
+    },
+    {
+      "id": "shot_040",
+      "time": "55.17-56.40",
+      "label_probs": {
+        "anim_2d": 0.88,
+        "ai_video": 0.07,
+        "cg_3d": 0.05
+      },
+      "image_source": "graphic",
+      "evidence": [
+        "粗黑描边、平涂色块、一拍二的卡通动作，是二维动画，不是实拍也不是写实AI。",
+        "讲台、话筒、鹿角都是粗描边平涂"
+      ],
+      "description": "二维黄鹿站在讲台后，三支话筒，表情紧张。",
+      "narrative": {
+        "role": "cta",
+        "point": "说清单已经打包，引向评论"
+      },
+      "embedded_assets": [],
+      "ai_edits": [],
+      "same_clip_as": null,
+      "replication": {
+        "image_prompt": "二维黄鹿站在讲台后，三支话筒，表情紧张。",
+        "video_prompt": "二维黄鹿站在讲台后，三支话筒，表情紧张。 固定机位，手绘白框不动，中间海报卡片弹入后停住，底部大字幕后出现。",
+        "video_prompt_en": "Locked camera. A hand-drawn white frame stays put. A rounded poster card pops into the center and holds. A big caption appears at the bottom.",
+        "motion_prompt": "机位固定。海报卡片由小到大弹入并停住，底部字幕后出现。角色只有很小的身体动作。",
+        "motion_prompt_en": "Locked camera. Poster card scales in and holds. Caption appears at the bottom. Character motion stays small."
+      },
+      "performance": {
+        "who": "二维黄鹿",
+        "emotion": "紧张",
+        "intensity": "中",
+        "face": "眼神躲闪",
+        "body": "只露出上半身",
+        "arc": [],
+        "voice": "女声旁白",
+        "key": false,
+        "move": "",
+        "movers": 0,
+        "full_body": null,
+        "backdrop": "青色网格",
+        "en": ""
+      }
+    },
+    {
+      "id": "shot_041",
+      "time": "56.40-58.90",
+      "label_probs": {
+        "anim_2d": 0.92,
+        "ai_video": 0.04,
+        "cg_3d": 0.02,
+        "live_action": 0.02
+      },
+      "image_source": "graphic",
+      "evidence": [
+        "讲台后只露出半张二维鹿脸，粗黑边、平涂",
+        "工具曾倾向实拍，画面没有皮肤、景深或传感器噪声，是二维动画"
+      ],
+      "description": "二维黄鹿躲到讲台后面，字幕「公益分享给你」。",
+      "narrative": {
+        "role": "cta",
+        "point": "引导需要的家长去要清单"
+      },
+      "embedded_assets": [],
+      "ai_edits": [],
+      "same_clip_as": null,
+      "replication": {
+        "image_prompt": "二维黄鹿躲到讲台后面，字幕「公益分享给你」。",
+        "video_prompt": "二维黄鹿躲到讲台后面，字幕「公益分享给你」。 固定机位，手绘白框不动，中间海报卡片弹入后停住，底部大字幕后出现。",
+        "video_prompt_en": "Locked camera. A hand-drawn white frame stays put. A rounded poster card pops into the center and holds. A big caption appears at the bottom.",
+        "motion_prompt": "机位固定。海报卡片由小到大弹入并停住，底部字幕后出现。角色只有很小的身体动作。",
+        "motion_prompt_en": "Locked camera. Poster card scales in and holds. Caption appears at the bottom. Character motion stays small."
+      },
+      "aspects": {
+        "framing": {
+          "shot_size": "",
+          "camera_angle": "",
+          "composition": ""
+        },
+        "camera": {
+          "camera_support": "",
+          "lens": "",
+          "speed": ""
+        },
+        "lighting": {
+          "location": "",
+          "key_light": "",
+          "light_quality": "",
+          "fill_light": "",
+          "rim_light": "",
+          "catchlight": "",
+          "practicals": "",
+          "color_temp": "",
+          "lighting_setup": ""
+        },
+        "grade": {
+          "color_grade": ""
+        }
+      },
+      "performance": {
+        "who": "二维黄鹿",
+        "emotion": "害羞",
+        "intensity": "低",
+        "face": "只露半边脸",
+        "body": "躲在讲台后",
+        "arc": [],
+        "voice": "女声旁白：需要的家长交清单",
+        "key": true,
+        "move": "",
+        "movers": 0,
+        "full_body": null,
+        "backdrop": "青色网格",
+        "en": ""
+      }
+    }
+  ],
+  "aspects": {
+    "camera": {
+      "setups": "几乎全是固定机位，没有推拉摇移",
+      "gear_guess": "不是实拍，二维和三维动画底加剪辑包装"
+    },
+    "lighting": {
+      "lighting_overall": "三维底是柔和棚光，二维是平涂无真实光源"
+    },
+    "grade": {
+      "grade_overall": "高饱和儿童色，没有电影调色"
+    },
+    "editing": {
+      "editing": "硬切为主，一张海报配一句理由，大约3秒一卡"
+    },
+    "format": {
+      "format": "16:9横屏口播清单，中文大字加英文小字"
+    }
+  },
+  "story": {
+    "summary": "59秒的儿童动画红黑榜：手绘白框里每隔几秒换一张剧集海报，底下用同一套二维和三维卡通角色当陪衬，一句字幕给一个理由，结尾让家长来要清单。",
+    "hook": "0秒二维橘熊探出头，字幕直接说「动画片黑榜，建议不看」，先给结论再展开名单。",
+    "highlights": [
+      "0–27秒先列6部黑榜，每部只留海报和一句理由，大约3秒一部，家长不用看正片就能扫完。",
+      "27秒口播从「建议不看」转成「白榜一定要看」，同一套版式反过来用，节奏不断。",
+      "真正在动的是后期贴上去的圆角海报和描边大字，底片角色只是陪衬，复刻时不用重做整部动画。",
+      "53秒之后角色出镜收束，并说清单已经打包、需要的家长来要，把评论引导放在最后。"
+    ]
+  },
+  "cast": {
+    "style": "儿童向，粗描边二维角色和毛绒三维角色交替，中间永远是一张圆角海报。",
+    "characters": [
+      {
+        "id": "A",
+        "name": "橘熊",
+        "kind": "cartoon",
+        "look": "圆身体、黑描边、黄帽子，平涂",
+        "role": "开场探头",
+        "voice": "不说话，女声旁白",
+        "shots": [
+          "shot_001"
+        ]
+      },
+      {
+        "id": "B",
+        "name": "三维配角群",
+        "kind": "cartoon",
+        "look": "粉猪、粉羊、黄鹿、蓝鸟、企鹅，毛绒材质",
+        "role": "海报两侧的陪衬",
+        "voice": "不说话",
+        "shots": [
+          "shot_002",
+          "shot_014",
+          "shot_039"
+        ]
+      },
+      {
+        "id": "C",
+        "name": "二维黄鹿",
+        "kind": "cartoon",
+        "look": "粗黑边、棕鹿角、大眼睛",
+        "role": "白榜段落和结尾出镜",
+        "voice": "女声旁白盖在画面上",
+        "shots": [
+          "shot_018",
+          "shot_040",
+          "shot_041"
+        ]
+      }
+    ],
+    "scenes": [
+      {
+        "id": "S1",
+        "where": "手绘白框里的卡通片场",
+        "when": "全片",
+        "look": "纸纹、三维室内外、扁平纹样底来回切，白框一直在",
+        "shots": [
+          "shot_001",
+          "shot_020",
+          "shot_039",
+          "shot_041"
+        ]
+      }
+    ],
+    "props": [
+      {
+        "name": "剧集海报卡片",
+        "note": "圆角白边静帧，每2到4秒换一张，是这条片子的主体",
+        "shots": [
+          "shot_002",
+          "shot_018",
+          "shot_038"
+        ]
+      },
+      {
+        "name": "描边大字幕",
+        "note": "黑字白边，中文主字幕，下面一行英文",
+        "shots": [
+          "shot_001",
+          "shot_041"
+        ]
+      }
+    ]
+  },
+  "packaging": {
+    "stickers": [
+      {
+        "id": "sticker_01",
+        "is_overlay": true,
+        "what": "后期贴上的剧集海报或图形，不是底片里的物体"
+      },
+      {
+        "id": "sticker_02",
+        "is_overlay": true,
+        "what": "后期贴上的剧集海报或图形，不是底片里的物体"
+      },
+      {
+        "id": "sticker_03",
+        "is_overlay": true,
+        "what": "后期贴上的剧集海报或图形，不是底片里的物体"
+      },
+      {
+        "id": "sticker_04",
+        "is_overlay": true,
+        "what": "后期贴上的剧集海报或图形，不是底片里的物体"
+      },
+      {
+        "id": "sticker_05",
+        "is_overlay": true,
+        "what": "后期贴上的剧集海报或图形，不是底片里的物体"
+      },
+      {
+        "id": "sticker_06",
+        "is_overlay": true,
+        "what": "后期贴上的剧集海报或图形，不是底片里的物体"
+      }
+    ],
+    "text": [
+      {
+        "id": "text_001",
+        "kind": "caption"
+      },
+      {
+        "id": "text_003",
+        "kind": "caption"
+      },
+      {
+        "id": "text_005",
+        "kind": "caption"
+      },
+      {
+        "id": "text_006",
+        "kind": "caption"
+      },
+      {
+        "id": "text_007",
+        "kind": "caption"
+      },
+      {
+        "id": "text_009",
+        "kind": "caption"
+      },
+      {
+        "id": "text_010",
+        "kind": "caption"
+      },
+      {
+        "id": "text_011",
+        "kind": "caption"
+      },
+      {
+        "id": "text_012",
+        "kind": "caption"
+      },
+      {
+        "id": "text_013",
+        "kind": "caption"
+      },
+      {
+        "id": "text_015",
+        "kind": "caption"
+      },
+      {
+        "id": "text_016",
+        "kind": "caption"
+      },
+      {
+        "id": "text_017",
+        "kind": "caption"
+      },
+      {
+        "id": "text_018",
+        "kind": "caption"
+      },
+      {
+        "id": "text_020",
+        "kind": "caption"
+      },
+      {
+        "id": "text_023",
+        "kind": "caption"
+      },
+      {
+        "id": "text_025",
+        "kind": "caption"
+      },
+      {
+        "id": "text_027",
+        "kind": "caption"
+      },
+      {
+        "id": "text_029",
+        "kind": "caption"
+      },
+      {
+        "id": "text_030",
+        "kind": "caption"
+      },
+      {
+        "id": "text_032",
+        "kind": "caption"
+      },
+      {
+        "id": "text_033",
+        "kind": "caption"
+      },
+      {
+        "id": "text_034",
+        "kind": "caption"
+      },
+      {
+        "id": "text_035",
+        "kind": "caption"
+      },
+      {
+        "id": "text_036",
+        "kind": "caption"
+      },
+      {
+        "id": "text_038",
+        "kind": "caption"
+      },
+      {
+        "id": "text_041",
+        "kind": "caption"
+      },
+      {
+        "id": "text_042",
+        "kind": "caption"
+      },
+      {
+        "id": "text_044",
+        "kind": "caption"
+      },
+      {
+        "id": "text_045",
+        "kind": "caption"
+      },
+      {
+        "id": "text_046",
+        "kind": "caption"
+      },
+      {
+        "id": "text_048",
+        "kind": "caption"
+      },
+      {
+        "id": "text_049",
+        "kind": "caption"
+      },
+      {
+        "id": "text_050",
+        "kind": "caption"
+      },
+      {
+        "id": "text_052",
+        "kind": "caption"
+      },
+      {
+        "id": "text_053",
+        "kind": "caption"
+      },
+      {
+        "id": "text_055",
+        "kind": "caption"
+      },
+      {
+        "id": "text_056",
+        "kind": "caption"
+      },
+      {
+        "id": "text_058",
+        "kind": "caption"
+      },
+      {
+        "id": "text_060",
+        "kind": "caption"
+      },
+      {
+        "id": "text_062",
+        "kind": "caption"
+      },
+      {
+        "id": "text_063",
+        "kind": "caption"
+      },
+      {
+        "id": "text_064",
+        "kind": "caption"
+      },
+      {
+        "id": "text_065",
+        "kind": "caption"
+      },
+      {
+        "id": "text_066",
+        "kind": "caption"
+      },
+      {
+        "id": "text_067",
+        "kind": "caption"
+      },
+      {
+        "id": "text_069",
+        "kind": "caption"
+      },
+      {
+        "id": "text_071",
+        "kind": "caption"
+      },
+      {
+        "id": "text_072",
+        "kind": "caption"
+      },
+      {
+        "id": "text_074",
+        "kind": "caption"
+      },
+      {
+        "id": "text_075",
+        "kind": "caption"
+      },
+      {
+        "id": "text_076",
+        "kind": "caption"
+      },
+      {
+        "id": "text_078",
+        "kind": "caption"
+      },
+      {
+        "id": "text_079",
+        "kind": "caption"
+      },
+      {
+        "id": "text_080",
+        "kind": "caption"
+      },
+      {
+        "id": "text_082",
+        "kind": "caption"
+      },
+      {
+        "id": "text_084",
+        "kind": "caption"
+      },
+      {
+        "id": "text_086",
+        "kind": "caption"
+      },
+      {
+        "id": "text_087",
+        "kind": "caption"
+      },
+      {
+        "id": "text_088",
+        "kind": "caption"
+      },
+      {
+        "id": "text_089",
+        "kind": "caption"
+      },
+      {
+        "id": "text_091",
+        "kind": "caption"
+      },
+      {
+        "id": "text_093",
+        "kind": "caption"
+      },
+      {
+        "id": "text_095",
+        "kind": "caption"
+      },
+      {
+        "id": "text_097",
+        "kind": "caption"
+      },
+      {
+        "id": "text_098",
+        "kind": "caption"
+      },
+      {
+        "id": "text_100",
+        "kind": "caption"
+      },
+      {
+        "id": "text_103",
+        "kind": "caption"
+      },
+      {
+        "id": "text_104",
+        "kind": "caption"
+      },
+      {
+        "id": "text_105",
+        "kind": "caption"
+      },
+      {
+        "id": "text_107",
+        "kind": "caption"
+      },
+      {
+        "id": "text_109",
+        "kind": "caption"
+      },
+      {
+        "id": "text_110",
+        "kind": "caption"
+      },
+      {
+        "id": "text_112",
+        "kind": "caption"
+      },
+      {
+        "id": "text_114",
+        "kind": "caption"
+      },
+      {
+        "id": "text_116",
+        "kind": "caption"
+      },
+      {
+        "id": "text_117",
+        "kind": "caption"
+      },
+      {
+        "id": "text_118",
+        "kind": "caption"
+      },
+      {
+        "id": "text_115",
+        "kind": "caption"
+      },
+      {
+        "id": "text_121",
+        "kind": "caption"
+      }
+    ],
+    "missed": []
+  }
+}

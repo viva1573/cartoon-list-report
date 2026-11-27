@@ -1,0 +1,110 @@
+{
+  "label_probs": {
+    "live_action": 0.02,
+    "ai_video": 0.78,
+    "avatar": 0.0,
+    "cg_3d": 0.05,
+    "code_render": 0.02,
+    "screen_capture": 0.0,
+    "still_motion": 0.08,
+    "static_hold": 0.03,
+    "anim_2d": 0.02,
+    "stop_motion": 0.0,
+    "film_footage": 0.0
+  },
+  "image_source": "ai_image",
+  "evidence": [
+    "中心白边圆角卡片上的金发女孩与 Love Diana 标志、卡通角色条带，整体像品牌海报贴图",
+    "背景为夸张玩具屋/游乐场布景（紫毛绒大角色、彩色滑道、挂衣绳），透视与材质偏合成",
+    "时间轴多帧卡片几乎不动，仅背景有轻微漂移/闪烁，符合 AI 视频或图生视频的低运动",
+    "中文叠字「爱」「爱发脾气」「挑三拣四」与英文 picky/lose 为后期字幕，非场景内文字",
+    "hints: temporal_family=dynamic, motion_regime=anchored_pose, local_motion 很低, camera=static"
+  ],
+  "generator_guess": "Kling/Seedance/Runway 类图生视频或剪映模板+AI 背景",
+  "description": "横屏中景：画面中央固定一张 Love Diana 品牌圆角卡片（金发双马尾女孩举手微笑、彩虹条与卡通独角兽/男孩/长发女孩），卡片下方后期大字中文成语/情绪词；背景为明亮玩具屋游乐场，左侧有大型紫色毛绒角色，右侧有滑道与挂着的衣物，整体几乎固定机位，主体卡片锚定，背景仅有微弱漂移。",
+  "shot_size": "中景",
+  "camera_move": "固定",
+  "style": "合成儿童品牌广告风；中心平面海报卡片+偏 3D/AI 玩具屋背景；高饱和粉彩、柔光漫射、轻微辉光；卡片边缘干净圆角白边",
+  "overlay_text": [
+    "爱",
+    "lose",
+    "爱发脾气",
+    "挑三拣四",
+    "picky"
+  ],
+  "aspects": {
+    "framing": {
+      "shot_size": "中景",
+      "camera_angle": "平视",
+      "composition": "主体卡片居中框中框，横屏，四周可见玩具屋背景"
+    },
+    "camera": {
+      "camera_support": "三脚架/支架固定",
+      "lens": "无法判断",
+      "speed": "正常"
+    },
+    "lighting": {
+      "location": "室内；白天；玩具屋/游乐场布景",
+      "key_light": "正面偏上柔光（合成主光）",
+      "light_quality": "柔光，阴影弱",
+      "fill_light": "高补光，暗部很少",
+      "rim_light": "背景偶有亮边，不明显",
+      "catchlight": "不适用（卡片内人像为印刷/生成图）",
+      "practicals": "背景装饰灯/环境亮部",
+      "color_temp": "暖粉混合高饱和",
+      "lighting_setup": "正面平柔光打亮中心卡片 + 高饱和彩色环境光"
+    },
+    "grade": {
+      "color_grade": "高饱和儿童向粉彩，亮部偏粉紫"
+    }
+  },
+  "material_origin": "mixed",
+  "embedded_assets": [
+    {
+      "kind": "logo",
+      "description": "卡片上的 Love Diana 标志与中文「小公主戴安娜」",
+      "is_real_material": true
+    },
+    {
+      "kind": "ai_image",
+      "description": "卡片内金发女孩人像与底部卡通角色条，以及整卡作为中心贴图",
+      "is_real_material": false
+    },
+    {
+      "kind": "ai_image",
+      "description": "背景玩具屋、紫毛绒角色、滑道等环境",
+      "is_real_material": false
+    }
+  ],
+  "ai_edits": [],
+  "performance": null,
+  "replication": {
+    "image_prompt": "横屏中景平视，画面正中一张圆角白边品牌卡片：金发双马尾小女孩举手微笑，粉衣，Love Diana 标志与彩虹条，底部一排卡通独角兽与儿童角色；卡片叠在明亮玩具屋游乐场背景上，左侧大型紫色毛绒怪物，右侧彩色滑道与晾衣绳，高饱和粉彩柔光，轻微辉光，卡片清晰锐利背景略柔。",
+    "video_prompt": "固定机位，中心 Love Diana 卡片保持锚定几乎不动，背景玩具屋与紫毛绒角色仅有极其轻微的漂移与光影闪烁，无大幅运镜，高饱和儿童广告氛围持续。",
+    "video_prompt_en": "Locked-off camera, centered Love Diana promo card stays anchored with almost no motion; toy-house background and purple plush figure show only tiny drift and light shimmer; no big camera move; bright saturated kids-ad look holds.",
+    "motion_prompt": "卡片固定不动，背景极轻微漂移闪烁，机位完全固定。",
+    "motion_prompt_en": "Card remains fixed; background only tiny drift/shimmer; camera completely locked."
+  },
+  "segments": [
+    {
+      "description": "中心 Diana 卡片固定，下方叠字「爱」/lose，背景玩具屋微动，段末仍为同一构图。",
+      "replication": {
+        "video_prompt": "固定镜头，Love Diana 卡片居中不动，底部出现「爱」与 lose 字幕，背景紫毛绒与游乐场只有微弱漂移，结束时卡片仍居中。",
+        "video_prompt_en": "Locked shot, Love Diana card centered and still, subtitles 爱 and lose at bottom, background plush and playground barely drift, ends same framing.",
+        "motion_prompt": "卡片不动，字幕已在，背景微漂。",
+        "motion_prompt_en": "Card still, subtitles present, background micro-drift."
+      }
+    },
+    {
+      "description": "同一机位同一卡片，叠字改为「挑三拣四」/picky，背景继续极轻微动态，构图不变。",
+      "replication": {
+        "video_prompt": "同一固定镜头与 Diana 卡片，底部字幕换为「挑三拣四」与 picky，背景玩具屋微闪，无运镜，结束仍居中卡片。",
+        "video_prompt_en": "Same locked shot and Diana card, bottom text changes to 挑三拣四 and picky, toy background micro-shimmer, no camera move, ends on centered card.",
+        "motion_prompt": "仅字幕内容切换，卡片与机位不动，背景微闪。",
+        "motion_prompt_en": "Only subtitle text changes; card and camera locked; background micro-shimmer."
+      }
+    }
+  ],
+  "_model": "grok-4.5",
+  "_seconds": 22.1
+}

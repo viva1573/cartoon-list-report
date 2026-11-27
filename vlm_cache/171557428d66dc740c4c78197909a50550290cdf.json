@@ -1,0 +1,119 @@
+{
+  "label_probs": {
+    "live_action": 0,
+    "ai_video": 0.08,
+    "avatar": 0,
+    "cg_3d": 0.82,
+    "code_render": 0.05,
+    "screen_capture": 0,
+    "still_motion": 0.03,
+    "static_hold": 0.02,
+    "anim_2d": 0,
+    "stop_motion": 0,
+    "film_footage": 0
+  },
+  "image_source": "graphic",
+  "evidence": [
+    "画面主体为无描边 3D 卡通角色（超级宝贝 JOJO 及家人），几何干净、材质规则、光影一致",
+    "角色皮肤光滑次表面感、服装布料与毛发有规则高光，无 AI 常见手指/肢体形变或纹理沸腾",
+    "背景为室内 3D 场景（盆栽、黄色鹿形玩偶），景深与视差稳定",
+    "中央叠加带圆角白边的节目封面卡片，卡片内角色姿态固定，整体像片头/选曲 UI 卡",
+    "时间码序列中卡片轻微缩放/位移动效，角色本身几乎无独立关节动画，符合 CG 合成+模板动效",
+    "中文标题「超级宝贝 JOJO」「第二季」及底部「爱做怪表情」为清晰矢量叠字，无乱码"
+  ],
+  "generator_guess": "Blender/C4D/UE 角色资产 + 剪映/AE 模板卡片动效",
+  "description": "竖屏儿童节目风格镜头：中央为超级宝贝 JOJO 第二季封面卡片（圆角白边），卡内是 3D 卡通婴儿 JOJO 居中前跑姿势，两侧女孩、男孩与后方父母；卡片下方大字「爱做怪表情」及英文 Weird expression；背景虚化的室内 3D 场景可见绿植与右侧黄色鹿偶；镜头基本固定，卡片有轻微推近/呼吸感缩放，整体为片头或曲目展示卡。",
+  "shot_size": "中景",
+  "camera_move": "固定",
+  "style": "无描边 3D CG 卡通渲染；光滑塑料感皮肤与布料、柔和漫射主光+轻微轮廓光；高饱和马卡龙色、干净高光；浅景深背景虚化，卡片边缘轻微投影与白边 UI 质感",
+  "overlay_text": [
+    "爱做怪表情",
+    "Weird expression",
+    "3超",
+    "3 Su"
+  ],
+  "aspects": {
+    "framing": {
+      "shot_size": "中景",
+      "camera_angle": "平视",
+      "composition": "竖屏，主体封面卡片居中偏上，框中框构图，背景左右留白见场景道具"
+    },
+    "camera": {
+      "camera_support": "三脚架/支架固定",
+      "lens": "无法判断",
+      "speed": "正常"
+    },
+    "lighting": {
+      "location": "室内；白天；卡通客厅/儿童房场景",
+      "key_light": "不适用（CG 场景光，正面偏上柔光）",
+      "light_quality": "柔光",
+      "fill_light": "不适用",
+      "rim_light": "角色边缘有轻微亮边",
+      "catchlight": "不适用",
+      "practicals": "无真实灯具",
+      "color_temp": "中性偏暖",
+      "lighting_setup": "不适用（3D 场景统一柔光棚拍感）"
+    },
+    "grade": {
+      "color_grade": "高饱和儿童向清新，亮部干净、暗部抬升"
+    }
+  },
+  "material_origin": "rendered",
+  "embedded_assets": [
+    {
+      "kind": "ai_image",
+      "description": "中央 JOJO 第二季 3D 角色群像封面图（节目官方视觉资产）",
+      "is_real_material": false
+    },
+    {
+      "kind": "logo",
+      "description": "顶部「超级宝贝 JOJO」节目标识与季标",
+      "is_real_material": false
+    }
+  ],
+  "ai_edits": [],
+  "performance": {
+    "who": "JOJO 及家人（封面定格造型）",
+    "emotion": "开心",
+    "intensity": "low",
+    "face": "JOJO 大眼微笑看镜头，两侧孩子笑脸",
+    "body": "JOJO 双臂微张前倾跑姿定格，其余角色站立摆拍",
+    "arc": [],
+    "voice": "",
+    "key": false,
+    "move": "",
+    "movers": 0,
+    "full_body": null,
+    "backdrop": "",
+    "en": "JOJO center in running pose with open arms and smile; siblings and parents posed smiling behind"
+  },
+  "replication": {
+    "image_prompt": "竖屏中景，无描边 3D CG 儿童卡通风格，中央圆角白边节目封面卡片，卡内超级宝贝 JOJO 婴儿角色居中跑步姿势微笑看镜头，左侧粉衣女孩、右侧蓝衣男孩，后方父母，顶部中文标题超级宝贝 JOJO 与第二季标，高饱和马卡龙色，光滑次表面皮肤与布料材质，柔光漫射+轻微轮廓光，背景虚化室内绿植与黄色鹿偶，浅景深，干净高光无描边线稿",
+    "video_prompt": "竖屏固定机位，中央 JOJO 第二季 3D 封面卡片轻微缓慢推近呼吸缩放，卡内角色保持跑步微笑定格姿态，背景室内 3D 场景轻微视差，底部字幕爱做怪表情与 Weird expression 稳定，光影材质始终干净无闪烁形变",
+    "video_prompt_en": "Vertical locked-off shot, centered Super Baby JOJO season-2 3D cover card with gentle slow push-in breathing scale, characters hold running smile pose, slight parallax on indoor CG background with plant and yellow deer toy, bottom title stable, clean materials no flicker or deformation",
+    "motion_prompt": "封面卡片轻微缓慢推近并带一点呼吸缩放，背景产生微弱视差，角色姿态保持锚定不动，结束时卡片略更大",
+    "motion_prompt_en": "Cover card gently pushes in with subtle breathing scale, faint background parallax, characters stay pose-locked, ends slightly larger in frame"
+  },
+  "segments": [
+    {
+      "description": "封面卡片居中展示，JOJO 跑姿群像定格，底部已有或淡入「爱做怪表情/Weird expression」，卡片轻微推近，至切点前保持开心摆拍",
+      "replication": {
+        "video_prompt": "固定竖屏，JOJO 第二季 3D 封面卡居中，角色保持跑步微笑定格，卡片缓慢轻微推近，背景室内绿植与黄鹿轻微视差，字幕爱做怪表情稳定，干净 3D 光影无闪烁",
+        "video_prompt_en": "Locked vertical frame, JOJO S2 3D cover centered, cast frozen in running smile, card slow gentle push-in, slight parallax on indoor plant and yellow deer, title stable, clean CG lighting",
+        "motion_prompt": "卡片缓慢推近呼吸感，背景微视差，角色姿态锁定",
+        "motion_prompt_en": "Card slow push-in with breathing scale, micro parallax on background, poses locked"
+      }
+    },
+    {
+      "description": "同一机位跳剪续段：同一封面卡继续轻微缩放/停住，文案与构图一致，黄色鹿偶仍在右侧虚化处，至镜头结束仍为卡片展示",
+      "replication": {
+        "video_prompt": "接同一固定机位，封面卡片从稍近景别继续极缓缩放或静止展示，JOJO 群像姿态不变，背景黄鹿与盆栽位置一致，字幕保持，整体仍为曲目卡展示结束",
+        "video_prompt_en": "Same locked shot continues, cover card from slightly closer scale eases or holds, JOJO group pose unchanged, yellow deer and plant same place, titles hold, ends as song-card display",
+        "motion_prompt": "卡片极缓缩放或静止，背景无新增动作，姿态锁定到结束",
+        "motion_prompt_en": "Card ultra-slow scale or hold, no new background action, poses locked to end"
+      }
+    }
+  ],
+  "_model": "grok-4.5",
+  "_seconds": 25.3
+}

@@ -1,0 +1,25 @@
+{
+  "filled": true,
+  "by": "vlm",
+  "look": "code_render .9",
+  "shots": {
+    "shot_023": {
+      "frames": {
+        "00": "first",
+        "02": "expression .8",
+        "05": "extreme .85",
+        "09": "last"
+      }
+    },
+    "shot_031": {
+      "frames": {
+        "00": "first",
+        "01": "enter .9",
+        "03": "extreme .8",
+        "05": "last"
+      }
+    }
+  },
+  "_model": "grok-4.5",
+  "_seconds": 1.5
+}

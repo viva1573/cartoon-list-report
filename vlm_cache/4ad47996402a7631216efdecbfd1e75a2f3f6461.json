@@ -1,0 +1,89 @@
+{
+  "label_probs": {
+    "live_action": 0.02,
+    "ai_video": 0.03,
+    "avatar": 0.0,
+    "cg_3d": 0.72,
+    "code_render": 0.08,
+    "screen_capture": 0.0,
+    "still_motion": 0.05,
+    "static_hold": 0.08,
+    "anim_2d": 0.02,
+    "stop_motion": 0.0,
+    "film_footage": 0.0
+  },
+  "image_source": "graphic",
+  "evidence": [
+    "画面主体是居中的圆角矩形商品/节目卡，卡上有真人女孩照片、Love Diana 标志、中文「小公主戴安娜」及底部卡通角色条，卡本身无独立内部运动",
+    "背景为蓝/黄大块卡通角色背影（圆润几何、无真实布料褶皱与传感器噪声），舞台红毯与星空/楼梯布景为干净 3D 渲染风格",
+    "多帧时间码显示卡片位置与大小几乎不变，仅有轻微整体缩放/晃动，符合模板合成而非实拍或 AI 视频形变",
+    "底部大字「挑三拣四」「看完孩子脾气变差」及英文翻译为后期字幕叠层，非场景内实物文字",
+    "hints: camera_traj=static, local_motion_ratio极低, motion_regime=anchored_pose, graphic_score偏低但整体为图形卡片+3D背景"
+  ],
+  "generator_guess": "C4D/Blender 或剪映/AE 模板合成（3D 角色场景 + 静态海报卡）",
+  "description": "横屏中景：舞台中央悬浮一张 Love Diana「小公主戴安娜」圆角粉紫海报卡（真人金发女孩举手微笑照 + 彩虹条 + 底部独角兽/卡通角色），左右为蓝色与黄色圆润 3D 卡通角色背影，背景为红地毯舞台、栏杆与星空/楼梯；卡片基本静止，仅有极轻微整体缩放或晃动，底部叠加中文字幕与英文翻译。",
+  "shot_size": "中景",
+  "camera_move": "固定",
+  "style": "无描边 3D CG 卡通角色与舞台布景 + 平面印刷海报卡合成；材质为光滑塑料感卡通表面与印刷照片纸质；柔和舞台主光与彩色环境光；轻微景深与卡片边缘投影",
+  "overlay_text": [
+    "挑三拣四",
+    "picky",
+    "看完孩子脾气变差",
+    "After watching the child's temper becomes worse"
+  ],
+  "aspects": {
+    "framing": {
+      "shot_size": "中景",
+      "camera_angle": "平视",
+      "composition": "主体卡片绝对居中，左右对称留白给蓝黄角色背影，横屏"
+    },
+    "camera": {
+      "camera_support": "三脚架/支架固定",
+      "lens": "无法判断",
+      "speed": "正常"
+    },
+    "lighting": {
+      "location": "室内；夜晚；舞台/演播厅式布景",
+      "key_light": "正面略上方柔光打亮卡片与角色",
+      "light_quality": "柔光，阴影软",
+      "fill_light": "有环境补光，暗部不死黑",
+      "rim_light": "角色边缘有轻微轮廓亮边",
+      "catchlight": "不适用（前景为印刷照片）",
+      "practicals": "背景星空/舞台灯带",
+      "color_temp": "混合（暖红地毯 + 冷蓝星空）",
+      "lighting_setup": "正面柔光主光 + 彩色环境光与背景点光"
+    },
+    "grade": {
+      "color_grade": "高饱和卡通商业风，粉紫卡片与蓝黄角色对比鲜明"
+    }
+  },
+  "material_origin": "mixed",
+  "embedded_assets": [
+    {
+      "kind": "product_photo",
+      "description": "居中 Love Diana 海报卡上的真人金发女孩举手照片及品牌 Logo/卡通条，为贴入的平面素材",
+      "is_real_material": true
+    },
+    {
+      "kind": "logo",
+      "description": "卡片上的 Love Diana 粉红心形 Logo 与中文标题",
+      "is_real_material": true
+    },
+    {
+      "kind": "ai_image",
+      "description": "若卡片人像经美化/生成则属参考；整体卡片作为版式内嵌平面图",
+      "is_real_material": false
+    }
+  ],
+  "ai_edits": [],
+  "performance": null,
+  "replication": {
+    "image_prompt": "横屏中景平视，舞台中央悬浮一张圆角粉紫 Love Diana 小公主戴安娜海报卡，卡上金发双马尾女孩举手微笑照片、彩虹条与底部卡通角色，左右对称站着蓝色与黄色圆润无描边 3D 卡通角色背影，红地毯舞台、栏杆与星空楼梯背景，柔和正面光，高饱和卡通商业质感，卡片边缘轻微投影",
+    "video_prompt": "卡片与蓝黄 3D 角色背影保持锚定姿态几乎不动，仅有极轻微整体呼吸式缩放或微晃，背景星空微闪，运镜固定，底部字幕已叠好，无大幅肢体动作",
+    "video_prompt_en": "Centered Love Diana poster card and blue/yellow 3D character backs remain anchored with only tiny breathing scale/wobble, starry backdrop subtle twinkle, locked-off camera, no large body motion",
+    "motion_prompt": "整体极轻微呼吸缩放与微晃，背景星点微闪，结束仍居中静止",
+    "motion_prompt_en": "Very subtle overall breathing scale and micro-wobble, faint star twinkle, ends still centered"
+  },
+  "_model": "grok-4.5",
+  "_seconds": 18.7
+}

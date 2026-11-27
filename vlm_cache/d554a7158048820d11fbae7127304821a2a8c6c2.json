@@ -1,0 +1,24 @@
+{
+  "look": "code_render .9",
+  "shots": {
+    "shot_038": {
+      "frames": {
+        "00": "first",
+        "01": "enter",
+        "04": "extreme",
+        "09": "last"
+      }
+    },
+    "shot_041": {
+      "frames": {
+        "00": "first",
+        "02": "expression",
+        "03": "enter",
+        "05": "extreme",
+        "06": "last"
+      }
+    }
+  },
+  "_model": "grok-4.5",
+  "_seconds": 1.4
+}

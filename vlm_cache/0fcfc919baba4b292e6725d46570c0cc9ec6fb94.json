@@ -1,0 +1,125 @@
+{
+  "label_probs": {
+    "live_action": 0.0,
+    "ai_video": 0.08,
+    "avatar": 0.0,
+    "cg_3d": 0.78,
+    "code_render": 0.02,
+    "screen_capture": 0.0,
+    "still_motion": 0.02,
+    "static_hold": 0.0,
+    "anim_2d": 0.08,
+    "stop_motion": 0.0,
+    "film_footage": 0.02
+  },
+  "image_source": "graphic",
+  "evidence": [
+    "整镜为稳定的室内卡通厨房/餐厅场景：蓝白瓷砖墙、圆形舷窗、前景桌上胡萝卜与玻璃杯、背景电线与杂物，几何干净、材质规则、无传感器噪声与手持抖动",
+    "左侧青绿色卡通角色（沙拉/Sarah）仅有轻微点头/伸手指向中央卡片的小动作，肢体无形变、无纹理沸腾，符合传统 3D/高质量 2D 角色动画而非 AI 视频常见破绽",
+    "中央白色圆角卡片为后期叠加的节目封面：先出现巴巴爸爸全家福封面（BARBAPAPA / 新巴巴爸爸），后切为沙拉与乖乖鸭封面（SARAH & DUCK），卡片本身几乎静止，仅有轻微缩放/切换",
+    "底部大号描边中文字幕 + 英文翻译为后期包装，非场景内实物文字",
+    "hints: camera=static, local_motion_ratio≈0.03, motion_regime=anchored_pose, pose_change 主要来自角色微动与卡片切换，非 Ken Burns 推拉",
+    "光线柔和均匀、无真实光追噪点，整体为儿童向 3D/CG 动画质感"
+  ],
+  "generator_guess": "传统 3D 角色动画管线（或高质量 2D/2.5D 儿童动画）+ 剪映/AE 类后期贴图与字幕；封面图可能为官方物料或平面设计",
+  "description": "横屏儿童动画室内景：蓝白瓷砖厨房/餐厅，前景蓝桌上摆胡萝卜与白杯，左侧青绿色圆头角色（沙拉）面向画面中央，右手指向中央悬浮的白色圆角节目卡片；卡片先显示巴巴爸爸全家福封面，后切换为沙拉与乖乖鸭封面；底部叠加中文标题与英文翻译；机位固定，角色仅有轻微指向/点头，卡片切换为跳剪。",
+  "shot_size": "中景",
+  "camera_move": "固定",
+  "style": "儿童向无描边/细描边 3D CG 卡通（或高质量 2.5D），塑料感光滑角色皮肤与蔬菜，柔光漫射室内，高饱和清新配色，轻微景深但主体与前景均较清晰，无胶片颗粒",
+  "overlay_text": [
+    "三观柔和",
+    "Three views are soft",
+    "7 沙拉和乖乖鸭",
+    "7 Salad and Good Duck",
+    "卡片内：BARBAPAPA / 新巴巴爸爸；SARAH & DUCK / 沙拉与乖乖鸭"
+  ],
+  "aspects": {
+    "framing": {
+      "shot_size": "中景",
+      "camera_angle": "平视",
+      "composition": "横屏；左侧角色 + 中央大卡片居中偏上，前景桌面蔬菜形成框，留白在卡片周围"
+    },
+    "camera": {
+      "camera_support": "三脚架/支架固定",
+      "lens": "无法判断",
+      "speed": "正常"
+    },
+    "lighting": {
+      "location": "室内；白天；卡通厨房/餐厅",
+      "key_light": "不适用（CG 场景整体柔光，模拟窗光/顶光从左上）",
+      "light_quality": "柔光",
+      "fill_light": "不适用",
+      "rim_light": "不适用（角色边缘有轻微分离光）",
+      "catchlight": "不适用",
+      "practicals": "背景可见彩色线缆/小灯点缀，非主光源",
+      "color_temp": "中性偏暖",
+      "lighting_setup": "不适用（CG 均匀柔光）"
+    },
+    "grade": {
+      "color_grade": "高饱和儿童向清新，蓝瓷砖与橙胡萝卜对比鲜明，暗部干净"
+    }
+  },
+  "material_origin": "rendered",
+  "embedded_assets": [
+    {
+      "kind": "ai_image",
+      "description": "中央白色圆角卡片上的巴巴爸爸全家福封面插画（BARBAPAPA / 新巴巴爸爸）",
+      "is_real_material": false
+    },
+    {
+      "kind": "ai_image",
+      "description": "中央白色圆角卡片上的沙拉与乖乖鸭封面插画（SARAH & DUCK / 沙拉与乖乖鸭）",
+      "is_real_material": false
+    },
+    {
+      "kind": "logo",
+      "description": "卡片内 BARBAPAPA 彩色标题字与 SARAH & DUCK 标识（作为封面设计元素）",
+      "is_real_material": false
+    }
+  ],
+  "ai_edits": [],
+  "performance": {
+    "who": "左侧青绿色卡通角色（沙拉/Sarah）",
+    "emotion": "平静",
+    "intensity": "low",
+    "face": "圆眼看向中央卡片，表情平稳",
+    "body": "身体朝向中央，右手抬起指向/轻触卡片方向，头部轻微点动",
+    "arc": [],
+    "voice": "",
+    "key": false,
+    "move": "",
+    "movers": 0,
+    "full_body": null,
+    "backdrop": "",
+    "en": "green round character on the left faces center card, right hand raised pointing toward the card, slight head nod"
+  },
+  "replication": {
+    "image_prompt": "儿童 3D 卡通横屏中景，室内蓝白瓷砖厨房，前景蓝桌上胡萝卜与玻璃杯，左侧青绿色圆头大眼角色身体朝右、右手抬起指向画面中央，中央悬浮白色圆角节目卡片（封面为彩色卡通角色全家福），柔光漫射、高饱和清新、无黑色粗描边、光滑塑料感材质，机位平视固定",
+    "video_prompt": "固定机位儿童 3D 卡通厨房中景：左侧青绿角色保持指向中央白色圆角卡片的姿势，轻微点头；卡片先显示巴巴爸爸封面，随后切换为沙拉与乖乖鸭封面；前景胡萝卜与背景杂物静止；柔光高饱和，无运镜",
+    "video_prompt_en": "Locked-off medium shot of a children's 3D cartoon kitchen: green round character on the left holds a pointing pose toward a floating white rounded card in the center, slight head nod; card first shows Barbapapa cover then cuts to Sarah & Duck cover; foreground carrots and background props static; soft bright high-saturation lighting, no camera move",
+    "motion_prompt": "角色右手保持指向中央卡片，头部轻微点动；中央卡片由巴巴爸爸封面切换为沙拉与乖乖鸭封面；其余场景静止，机位固定",
+    "motion_prompt_en": "Character keeps right hand pointing at center card with a slight head nod; center card switches from Barbapapa cover to Sarah & Duck cover; rest of scene static, camera locked"
+  },
+  "segments": [
+    {
+      "description": "固定中景：左侧青绿角色指向中央卡片，卡片为巴巴爸爸全家福封面（BARBAPAPA/新巴巴爸爸），底部字幕「三观柔和 / Three views are soft」，角色轻微点头，卡片基本静止后切走。",
+      "replication": {
+        "video_prompt": "固定机位：青绿角色指向中央巴巴爸爸封面卡片，轻微点头，卡片稳定展示，底部中英文字幕，场景其余静止",
+        "video_prompt_en": "Locked shot: green character points at center Barbapapa cover card, slight head nod, card held steady, bilingual bottom titles, rest static",
+        "motion_prompt": "角色轻点头并保持指向；巴巴爸爸卡片稳定展示至切点",
+        "motion_prompt_en": "Character slight head nod while holding point; Barbapapa card held until cut"
+      }
+    },
+    {
+      "description": "同一机位跳剪续段：中央卡片已换为沙拉与乖乖鸭封面（SARAH & DUCK），底部字幕改为「7 沙拉和乖乖鸭 / 7 Salad and Good Duck」，角色仍指向卡片并有极轻微动作，卡片稳定。",
+      "replication": {
+        "video_prompt": "固定机位续：中央卡片为沙拉与乖乖鸭封面，青绿角色继续指向，极轻微点头，底部更新为第7集中英文字幕，场景静止",
+        "video_prompt_en": "Same locked shot continued: center card is Sarah & Duck cover, green character still pointing with tiny nod, bottom titles updated to episode 7 bilingual text, scene static",
+        "motion_prompt": "卡片已是沙拉与乖乖鸭封面并保持；角色继续轻点头指向；无运镜",
+        "motion_prompt_en": "Card already on Sarah & Duck cover and holds; character continues slight pointing nod; no camera move"
+      }
+    }
+  ],
+  "_model": "grok-4.5",
+  "_seconds": 22.7
+}

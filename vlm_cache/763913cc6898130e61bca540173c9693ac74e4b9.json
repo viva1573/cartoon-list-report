@@ -1,0 +1,82 @@
+{
+  "label_probs": {
+    "live_action": 0.01,
+    "ai_video": 0.08,
+    "avatar": 0.0,
+    "cg_3d": 0.05,
+    "code_render": 0.42,
+    "screen_capture": 0.02,
+    "still_motion": 0.12,
+    "static_hold": 0.18,
+    "anim_2d": 0.1,
+    "stop_motion": 0.01,
+    "film_footage": 0.01
+  },
+  "image_source": "graphic",
+  "evidence": [
+    "画面中央是一张带圆角白边的竖版插画卡片，内容为扁平卡通角色（绿帽大眼女孩+树丛），线条平涂、无真实皮肤毛孔或镜头光学，属2D插画封面",
+    "背景为虚化书架/室内场景+顶部放射状丁达尔光柱，光柱边缘平滑、无传感器噪声，像后期叠加的辉光层",
+    "时间线三帧（00:48.900→00:49.467）仅见底部字幕由「画面」补全为「画面柔和」并出现英文 Soft picture，卡片与背景主体几乎无位移、无视差、无角色骨骼动作",
+    "角色姿态、树丛位置帧间不变（pose_change≈0），符合静态图+字幕/光效模板，而非逐帧动画或实拍",
+    "整体构图像片头/书封展示卡：居中卡片+柔光背景+底部大字，常见于剪映/AE MG模板"
+  ],
+  "generator_guess": "剪映/AE 模板 + 静态插画封面（可能为现成 Sarah & Duck 风格图或轻微AI修图）",
+  "description": "横屏镜头，中央悬浮一张浅蓝底圆角白边的儿童绘本封面：左侧英文 SARAH & DUCK，右侧竖排黑金描边中文「沙拉与乖乖鸭」，左下角卡通女孩（绿帽、黑发、大圆眼仰视），周围几簇黄绿树丛。背景为暗调虚化书架/书房，顶部有多束白色体积光向下散射。镜头固定，封面与背景基本静止；仅底部叠加白边黑字中文「画面柔和」与英文 Soft picture 做补全/淡入出现。无角色表演动作，无运镜推拉。",
+  "shot_size": "中景",
+  "camera_move": "固定",
+  "style": "2D平涂插画封面（清晰描边+色块，非无描边3D）叠在暗调虚化实景/绘景背景上；柔和体积光柱与轻微辉光Bloom；低纹理、高图形感、字幕描边清晰的片头卡片质感",
+  "overlay_text": [
+    "画面柔和",
+    "Soft picture"
+  ],
+  "aspects": {
+    "framing": {
+      "shot_size": "中景",
+      "camera_angle": "平视",
+      "composition": "主体封面居中偏上，框中框（白边卡片），横屏，上下留暗背景与底部字幕区"
+    },
+    "camera": {
+      "camera_support": "无法判断",
+      "lens": "无法判断",
+      "speed": "正常"
+    },
+    "lighting": {
+      "location": "不适用",
+      "key_light": "不适用",
+      "light_quality": "不适用",
+      "fill_light": "不适用",
+      "rim_light": "不适用",
+      "catchlight": "不适用",
+      "practicals": "不适用",
+      "color_temp": "不适用",
+      "lighting_setup": "不适用"
+    },
+    "grade": {
+      "color_grade": "暗调背景+高亮体积光，封面本身高明度浅蓝，整体偏柔和展示风"
+    }
+  },
+  "material_origin": "mixed",
+  "embedded_assets": [
+    {
+      "kind": "ai_image",
+      "description": "中央 Sarah & Duck 风格绘本封面插画（卡通女孩+树丛+中英书名），作为主视觉卡片",
+      "is_real_material": false
+    },
+    {
+      "kind": "photo",
+      "description": "虚化书架/书房背景层（可能来自实拍或库存图再加光效）",
+      "is_real_material": false
+    }
+  ],
+  "ai_edits": [],
+  "performance": null,
+  "replication": {
+    "image_prompt": "横屏片头构图，中央一张圆角白边竖版儿童绘本封面，浅蓝底，左侧小字SARAH & DUCK，右侧竖排黑金描边中文「沙拉与乖乖鸭」，左下角2D平涂卡通女孩：绿色毛线帽、黑色短发、超大圆眼仰视、白皮肤简单五官，周围几簇黄绿色圆润树丛；背景暗调虚化书房书架，顶部多束白色丁达尔体积光向下散射，轻微辉光，整体柔和图形卡片感，无真实皮肤毛孔，清晰描边平涂",
+    "video_prompt": "固定机位，中央绘本封面卡片与虚化书架背景保持完全静止锚定，仅顶部体积光柱有极轻微闪烁流动，底部白边大字「画面柔和」与下方英文 Soft picture 在约半秒内补全出现并稳住，无推拉摇移，无角色肢体动作",
+    "video_prompt_en": "Locked camera, centered illustrated book-cover card and blurred bookshelf background stay fully anchored and still; only soft volumetric light rays from the top shimmer very slightly; bottom outlined Chinese title 画面柔和 and Soft picture complete/fade in over about half a second then hold; no pan zoom or character body motion",
+    "motion_prompt": "主体封面与背景静止，顶部光柱轻微流动闪烁，底部中英文字幕快速补全出现后定住",
+    "motion_prompt_en": "Cover card and background remain still; top light rays shimmer slightly; bottom Chinese and English captions complete and hold"
+  },
+  "_model": "grok-4.5",
+  "_seconds": 34.2
+}

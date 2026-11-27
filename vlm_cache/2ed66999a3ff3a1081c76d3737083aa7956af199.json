@@ -1,0 +1,101 @@
+{
+  "label_probs": {
+    "live_action": 0.01,
+    "ai_video": 0.08,
+    "avatar": 0.01,
+    "cg_3d": 0.82,
+    "code_render": 0.02,
+    "screen_capture": 0.0,
+    "still_motion": 0.01,
+    "static_hold": 0.0,
+    "anim_2d": 0.03,
+    "stop_motion": 0.01,
+    "film_footage": 0.01
+  },
+  "image_source": "graphic",
+  "evidence": [
+    "黄色圆润驼鹿/麋鹿角色：无描边硬表面+次表面感卡通材质，几何稳定、关节与手套边界清晰，无AI常见形变/纹理沸腾",
+    "室内书架、书脊、垃圾桶、墙面贴纸等道具透视与投影一致，光影统一，属传统三渲二/卡通3D场景",
+    "角色双臂外展、头部微转、眨眼等动作精确无漂移，符合骨骼绑定关键帧而非生成视频的漂浮感",
+    "时间轴多帧对比（00:53–00:55）姿态连续、无插帧鬼影或局部融化",
+    "画面内出现的《Maisy's Bedtime》封面为平面插画贴图/道具，与主角色3D渲染层级分明",
+    "中英双语字幕为后期叠加，非场景内文字"
+  ],
+  "generator_guess": "传统CG管线（Maya/Blender/C4D + 卡通着色），儿童向IP动画；非Seedance/Kling等AI视频",
+  "description": "横屏儿童向3D卡通镜头：中景偏近，黄色圆球身驼鹿角色（红角、橙鼻、蓝眼、红手套）站在杂乱书房中央，双臂向两侧张开做介绍/展示手势，身体与头部轻微左右摆动并眨眼；背景为暖黄墙面、满架彩色书本、左侧梯子与垃圾桶、地面散落纸张；固定机位，柔和室内主光；后期叠加中英字幕。",
+  "shot_size": "中景",
+  "camera_move": "固定",
+  "style": "无描边卡通3D CG（硬表面+轻微次表面散射）、塑料/橡胶感光滑皮肤与织物手套、柔光漫射低反差、轻微环境遮蔽与接触影、无实拍镜头光斑/景深虚化",
+  "overlay_text": [
+    "以上提到红蓝榜动画",
+    "The above mentioned red and blue list animation"
+  ],
+  "aspects": {
+    "framing": {
+      "shot_size": "中景（头至腰/大腿）",
+      "camera_angle": "平视",
+      "composition": "主体略偏右居中，横屏，左右书架形成框中框式环境"
+    },
+    "camera": {
+      "camera_support": "三脚架/支架固定",
+      "lens": "无法判断",
+      "speed": "正常"
+    },
+    "lighting": {
+      "location": "室内；白天；儿童书房/图书角",
+      "key_light": "画面前方略高主光（模拟窗户/顶灯）",
+      "light_quality": "柔光，阴影边缘软",
+      "fill_light": "有环境补光，暗部仍可读",
+      "rim_light": "弱，角色边缘轻微分离",
+      "catchlight": "点状/小高光在双眼",
+      "practicals": "无明确可见灯具，靠场景环境光",
+      "color_temp": "暖",
+      "lighting_setup": "正向柔光主光 + 暖色环境填充，低反差卡通布光"
+    },
+    "grade": {
+      "color_grade": "高饱和儿童向鲜艳调，暖黄主色，暗部干净不发灰"
+    }
+  },
+  "material_origin": "rendered",
+  "embedded_assets": [
+    {
+      "kind": "product_photo",
+      "description": "《Maisy's Bedtime》实体绘本封面插画（红底白鼠躺床），出现在前序/转场镜头中作为道具或贴图",
+      "is_real_material": true
+    }
+  ],
+  "ai_edits": [],
+  "performance": {
+    "who": "黄色驼鹿角色",
+    "emotion": "开心",
+    "intensity": "mid",
+    "face": "双眼睁大看向镜头/略偏，嘴角上扬呈微笑，偶有眨眼",
+    "body": "双臂向两侧平举张开，手掌朝外，头部与上身轻微左右晃动",
+    "arc": [
+      {
+        "t": 0.0,
+        "state": "双臂张开，微笑面向镜头"
+      },
+      {
+        "t": 0.5,
+        "state": "头部微转、眨眼，手臂保持外展"
+      }
+    ],
+    "voice": "",
+    "key": true,
+    "move": "",
+    "movers": 0,
+    "full_body": null,
+    "backdrop": "",
+    "en": "eyes wide open toward camera, slight smile with upturned mouth corners, blinks; arms spread wide to the sides with palms out, head and torso gently swaying"
+  },
+  "replication": {
+    "image_prompt": "儿童向无描边3D卡通中景，平视横屏：圆润黄色驼鹿角色居中偏右，大红分叉角、大橙鼻、蓝色大眼、红手套，双臂向两侧平举张开，微笑看镜头；身后暖黄墙面贴满彩色贴纸，左侧木质书架塞满书、梯子与铁丝垃圾桶，地面有散落纸张；柔和正向漫射暖光，光滑塑料感皮肤与轻微接触影，高饱和鲜艳，无黑色线稿描边",
+    "video_prompt": "固定机位中景，黄色3D卡通驼鹿角色核心姿态锚定：双臂持续向两侧张开，上身与头部做小幅度左右轻晃并眨眼微笑，表情保持开心；书架与墙面贴纸静止，无大幅位移；暖色柔光不变，动作流畅精确如传统骨骼动画，结束时仍保持展臂微笑朝向镜头",
+    "video_prompt_en": "Locked-off medium shot, yellow stylized 3D cartoon moose character with anchored pose: arms held out to both sides, gentle left-right sway of head and torso, occasional blink and smile; bookshelves and wall stickers static; warm soft lighting constant; precise skeletal animation, ends still facing camera with arms open",
+    "motion_prompt": "角色保持双臂外展，头部与上身轻微左右晃动，眨眼一次，嘴角保持上扬；环境静止；固定机位",
+    "motion_prompt_en": "Keep arms spread wide; slight head and torso sway side to side, one blink, smile held; environment static; locked camera"
+  },
+  "_model": "grok-4.5",
+  "_seconds": 29.5
+}

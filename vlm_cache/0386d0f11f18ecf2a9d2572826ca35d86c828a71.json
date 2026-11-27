@@ -1,0 +1,82 @@
+{
+  "label_probs": {
+    "live_action": 0.0,
+    "ai_video": 0.08,
+    "avatar": 0.0,
+    "cg_3d": 0.05,
+    "code_render": 0.52,
+    "screen_capture": 0.12,
+    "still_motion": 0.18,
+    "static_hold": 0.03,
+    "anim_2d": 0.02,
+    "stop_motion": 0.0,
+    "film_footage": 0.0
+  },
+  "image_source": "graphic",
+  "evidence": [
+    "画面主体是带白边圆角的迪士尼《米奇妙妙屋》第二季官方封面卡（米奇站火车头、唐老鸭黛丝高飞等角色固定构图），内部角色与火车无独立骨骼/逐帧动画",
+    "封面下方叠加中文大标题「5米奇妙妙屋」与英文「5 Mickey Wonderful House」，属后期排版文字而非场景内实物字",
+    "多帧时间码（00:42.300–00:42.733）显示卡片本身几乎静止，仅外围出现蓝色环形辉光/能量圈与右侧闪电状光效的强弱变化，符合 MG/模板动效而非实拍或完整 3D 镜头",
+    "背景为虚化的卡通乐园色块与圆形光斑，无真实镜头呼吸、传感器噪声或手持抖动；parallax/kenburns 实测接近 0，local_motion 极低",
+    "确定性信号：camera=static、dup_ratio≈0.33、motion_regime=anchored_pose，与「静态卡片+参数化辉光」一致"
+  ],
+  "generator_guess": "剪映/AE 模板或 App 选片 UI 动效（封面贴图 + 辉光/粒子预设）",
+  "description": "竖/方画幅中心放置一张迪士尼米奇妙妙屋第二季官方封面卡片（蓝天绿地、米奇戴厨师帽站红色火车头指向前方，车身挂唐老鸭、黛丝、高飞等），白边圆角；卡片下方黑字标题；背景为柔和虚化的乐园色调与大光斑；镜头期间卡片姿态锚定，仅外围蓝色环形辉光脉冲、右侧出现黄紫闪电能量光效，无推拉摇移。",
+  "shot_size": "中景",
+  "camera_move": "固定",
+  "style": "平面UI/MG合成质感；主体为官方2D/轻3D宣传插画（平涂+简单体积光、无真实毛孔织物）；柔和漫射高饱和卡通色、背景大光斑虚化；外圈霓虹蓝辉光Bloom与能量闪电光效，无实拍光学畸变",
+  "overlay_text": [
+    "5米奇妙妙屋",
+    "5 Mickey Wonderful House"
+  ],
+  "aspects": {
+    "framing": {
+      "shot_size": "中景",
+      "camera_angle": "平视",
+      "composition": "主体封面卡居中，白边框中框，竖/方构图，上下留白放标题"
+    },
+    "camera": {
+      "camera_support": "无法判断",
+      "lens": "无法判断",
+      "speed": "正常"
+    },
+    "lighting": {
+      "location": "不适用",
+      "key_light": "不适用",
+      "light_quality": "不适用",
+      "fill_light": "不适用",
+      "rim_light": "不适用",
+      "catchlight": "不适用",
+      "practicals": "不适用",
+      "color_temp": "不适用",
+      "lighting_setup": "不适用"
+    },
+    "grade": {
+      "color_grade": "高饱和卡通清新，封面原色保留，外圈冷蓝辉光对比"
+    }
+  },
+  "material_origin": "mixed",
+  "embedded_assets": [
+    {
+      "kind": "logo",
+      "description": "封面左上角 Disney 标志与「米奇妙妙屋」中文标题、第二季字样",
+      "is_real_material": true
+    },
+    {
+      "kind": "ai_image",
+      "description": "整张米奇妙妙屋第二季官方角色火车宣传封面图（居中主卡片）——作为贴图素材使用；若为官方扫描/宣发图则属真实像素宣传图，此处按可见官方美术列出",
+      "is_real_material": true
+    }
+  ],
+  "ai_edits": [],
+  "performance": null,
+  "replication": {
+    "image_prompt": "方画幅居中一张圆角白边卡片，卡片内是迪士尼米奇妙妙屋第二季官方封面：蓝天绿地小山，红色火车头上米奇戴蓝白条纹厨师帽右手指向前方，车身依次是唐老鸭、黛丝、高飞等卡通角色，左上Disney标志与中文「米奇妙妙屋」「第二季」；卡片下方大号黑字「5米奇妙妙屋」与小号英文；背景虚化乐园色块与圆形柔光斑，整体高饱和卡通插画风，无黑色描边线稿以外的实拍质感",
+    "video_prompt": "静态官方封面卡片居中锚定不动，仅外围蓝色环形辉光由弱到强脉冲一圈，右侧出现短暂黄紫闪电能量光效闪烁后回落，背景光斑轻微呼吸，无推拉、无卡片内角色位移，镜头固定",
+    "video_prompt_en": "Centered static Disney Mickey Mouse Clubhouse season 2 cover card stays anchored; only a blue circular glow ring pulses around the card and a brief yellow-purple lightning energy flash appears on the right then fades; soft background bokeh breathes slightly; camera locked off, no pan/zoom, no character motion inside the cover",
+    "motion_prompt": "卡片保持不动，蓝色外圈辉光脉冲增强再减弱，右侧闪电光效闪一下消失，背景光斑微微呼吸",
+    "motion_prompt_en": "Card remains still; blue outer glow ring pulses stronger then softer; brief lightning flash on the right fades out; background bokeh breathes slightly"
+  },
+  "_model": "grok-4.5",
+  "_seconds": 29.5
+}

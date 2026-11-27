@@ -1,0 +1,84 @@
+{
+  "label_probs": {
+    "live_action": 0.0,
+    "ai_video": 0.08,
+    "avatar": 0.0,
+    "cg_3d": 0.12,
+    "code_render": 0.55,
+    "screen_capture": 0.0,
+    "still_motion": 0.18,
+    "static_hold": 0.05,
+    "anim_2d": 0.02,
+    "stop_motion": 0.0,
+    "film_footage": 0.0
+  },
+  "image_source": "graphic",
+  "evidence": [
+    "画面主体是一张带白边的竖版宣传卡，卡上是奶龙IP的3D卡通角色定妆海报（黄龙举手、蓝龙在后），角色姿态在整段镜头内几乎不变",
+    "卡外背景为浅黄粉笔墙+灯泡线稿涂鸦+浅蓝兔子剪影，属平面插画底板，无真实景深与传感器噪声",
+    "右侧绿色低多边形晶体从完整到碎裂并爆出黄色星芒粒子，属参数化MG特效",
+    "底部中文大字与英文小字随时间切换（全是网络烂梗→表情夸张），典型字幕/花字模板叠层",
+    "hints: camera=static, local_motion_ratio=0, pose_change≈0.036, kenburns_score=0, motion_regime=anchored_pose，符合静图+局部动效而非角色表演或实拍"
+  ],
+  "generator_guess": "剪映/AE 模板 + 官方3D角色静帧海报",
+  "description": "竖屏中景：居中一张圆角白边宣传卡，卡面为蓝天游乐园背景的奶龙3D角色（前景黄龙双臂张开微笑，后景蓝龙举手），卡外浅黄粉笔墙底，左后浅蓝兔子剪影，右后绿色低多边形晶体。镜头固定。晶体碎裂并爆出星芒粒子；底部叠加大号黑边白底中文花字与英文翻译，文案从“全是网络烂梗”切到“表情夸张”。无运镜，无角色独立骨骼动画。",
+  "shot_size": "中景",
+  "camera_move": "固定",
+  "style": "平面MG合成 + 嵌入无描边3D CG角色静帧海报；卡面角色次表面柔塑料质、干净几何；背景粉笔涂鸦平涂；高饱和卡通色、正面柔光无强投影；无实拍光学散景，仅有星芒Bloom粒子辉光",
+  "overlay_text": [
+    "全是网络烂梗",
+    "It's all internet crap",
+    "表情夸张",
+    "exaggerated expression"
+  ],
+  "aspects": {
+    "framing": {
+      "shot_size": "中景",
+      "camera_angle": "平视",
+      "composition": "主体宣传卡居中偏上，竖屏，上下留粉笔墙与花字区"
+    },
+    "camera": {
+      "camera_support": "不适用",
+      "lens": "不适用",
+      "speed": "正常"
+    },
+    "lighting": {
+      "location": "不适用",
+      "key_light": "不适用",
+      "light_quality": "不适用",
+      "fill_light": "不适用",
+      "rim_light": "不适用",
+      "catchlight": "不适用",
+      "practicals": "不适用",
+      "color_temp": "不适用",
+      "lighting_setup": "不适用"
+    },
+    "grade": {
+      "color_grade": "高饱和卡通明快，浅黄底+青蓝卡面，黑位干净"
+    }
+  },
+  "material_origin": "mixed",
+  "embedded_assets": [
+    {
+      "kind": "ai_image",
+      "description": "居中白边宣传卡上的奶龙3D角色海报（黄龙+蓝龙+游乐园元素），作为静帧贴图嵌入版式；若为官方渲染图则属rendered参考，像素上以贴图形式出现",
+      "is_real_material": false
+    },
+    {
+      "kind": "logo",
+      "description": "卡面顶部“奶龙 爆笑嘉年华2”标题字标",
+      "is_real_material": false
+    }
+  ],
+  "ai_edits": [],
+  "performance": null,
+  "replication": {
+    "image_prompt": "竖屏中景，浅黄粉笔墙背景布满淡色灯泡线稿涂鸦，左后侧半透明浅蓝兔子剪影，右侧绿色低多边形晶体完整未碎。画面正中一张圆角白边竖版宣传卡，卡面为蓝天白云游乐园：前景无描边3D卡通黄龙双臂张开微笑面向镜头，后景浅蓝圆润角色举手，左下角小摩天轮，顶部中文标题“奶龙 爆笑嘉年华2”。卡面角色塑料次表面柔光、几何干净无黑色线稿。底部预留花字区。正面柔和漫射光，高饱和明快卡通色。",
+    "video_prompt": "固定机位，宣传卡与背景角色剪影保持锚定不动。右侧绿色低多边形晶体迅速碎裂，爆出黄色星芒与细碎三角粒子向外飞散后消散。底部大号中文花字带黑边从“全是网络烂梗”切换为“表情夸张”，下方同步英文字幕。无推拉摇移，无角色肢体额外动作，仅局部粒子与字幕动效。",
+    "video_prompt_en": "Locked-off shot. The centered promo card and background bunny silhouette stay anchored. The green low-poly crystal on the right shatters, bursting yellow starburst and small triangular particles that fly outward and fade. Bottom bold Chinese caption with black outline switches from the internet-meme line to “exaggerated expression”, with matching English subtitle. No camera move, no character body animation—only particle burst and text change.",
+    "motion_prompt": "绿色晶体碎裂并爆出星芒粒子向外飞散消散；底部中文花字与英文从网络烂梗文案切换为“表情夸张”；卡片与背景剪影保持静止，无运镜。",
+    "motion_prompt_en": "Green crystal shatters with yellow starburst particles flying outward and fading; bottom Chinese and English captions switch to “exaggerated expression”; card and background silhouettes remain still, camera locked."
+  },
+  "_model": "grok-4.5",
+  "_seconds": 33.7
+}

@@ -1,0 +1,82 @@
+{
+  "label_probs": {
+    "live_action": 0.0,
+    "ai_video": 0.05,
+    "avatar": 0.0,
+    "cg_3d": 0.55,
+    "code_render": 0.05,
+    "screen_capture": 0.0,
+    "still_motion": 0.1,
+    "static_hold": 0.0,
+    "anim_2d": 0.25,
+    "stop_motion": 0.0,
+    "film_footage": 0.0
+  },
+  "image_source": "graphic",
+  "evidence": [
+    "蓝底上规则排布的浅色水滴/泪滴图案，几何整齐、无传感器噪声与真实景深",
+    "中心出现带圆角白边的竖版角色卡片，三名卡通角色（红发、蓝体、粉紫发）为光滑无描边的3D卡通造型",
+    "卡片自下而上弹出并轻微缩放定格，角色姿态固定无独立骨骼动画，背景水滴几乎静止",
+    "底部大字中文标题+英文副标题为后期叠加字幕，非场景内实物文字",
+    "整体为儿童科普片头式图形包装，非实拍、非定格、非影视成片"
+  ],
+  "generator_guess": "AE/C4D 或剪映模板 + 预渲染3D角色资产",
+  "description": "横屏镜头：满屏浅蓝底均匀铺满浅青白水滴图案；画面中央自下弹入一张竖版圆角卡片，橙粉放射渐变底上站着三名螺丝钉IP卡通角色（上方红发男孩举手V字、左下蓝皮肤角色、右下粉紫发女孩），卡片上方有品牌Logo；卡片到位后轻微缩放定格；底部叠加大号白描边中文标题「科普生活常识和简单科学知识」及英文副标题；机位固定无推拉。",
+  "shot_size": "中景",
+  "camera_move": "固定",
+  "style": "无描边光滑3D卡通CG角色+扁平矢量水滴底纹，塑料感光滑皮肤与服装，柔和正面主光+轻微轮廓高光，卡片边缘轻微辉光，横屏图形包装片头质感",
+  "overlay_text": [
+    "科普生活常识和简单科学知识",
+    "Popular life common sense and simple scientific knowledge"
+  ],
+  "aspects": {
+    "framing": {
+      "shot_size": "中景",
+      "camera_angle": "平视",
+      "composition": "主体卡片居中，横屏，四周水滴底纹留白"
+    },
+    "camera": {
+      "camera_support": "无法判断",
+      "lens": "无法判断",
+      "speed": "正常"
+    },
+    "lighting": {
+      "location": "不适用",
+      "key_light": "不适用",
+      "light_quality": "不适用",
+      "fill_light": "不适用",
+      "rim_light": "不适用",
+      "catchlight": "不适用",
+      "practicals": "不适用",
+      "color_temp": "不适用",
+      "lighting_setup": "不适用"
+    },
+    "grade": {
+      "color_grade": "高饱和儿童向橙蓝对比，干净亮部"
+    }
+  },
+  "material_origin": "rendered",
+  "embedded_assets": [
+    {
+      "kind": "logo",
+      "description": "卡片顶部「螺丝钉」品牌Logo与角色立绘",
+      "is_real_material": false
+    },
+    {
+      "kind": "ai_image",
+      "description": "三名卡通角色与橙粉放射背景的竖版角色卡（预渲染或设计稿）",
+      "is_real_material": false
+    }
+  ],
+  "ai_edits": [],
+  "performance": null,
+  "replication": {
+    "image_prompt": "横屏儿童科普片头：浅蓝底均匀铺满浅青白水滴图案，中央一张竖版圆角白边卡片，橙粉放射渐变背景上站着三名无描边光滑3D卡通角色——上方红发男孩举手比V、左下蓝皮肤小角色、右下粉紫双马尾女孩，卡片顶有螺丝钉Logo，柔和正面光，轻微边缘辉光，干净高饱和",
+    "video_prompt": "固定机位，浅蓝水滴底纹静止，中央竖版角色卡片自下向上弹出并轻微放大后定格，角色姿态保持不变，底部标题文字同步淡入，无镜头推拉",
+    "video_prompt_en": "Locked camera, light-blue teardrop pattern background stays still, a vertical character card pops up from bottom center with a slight scale-up then holds, characters remain posed, title text fades in at bottom, no camera move",
+    "motion_prompt": "中央卡片自下弹入并轻微放大后定格，底部标题淡入，背景水滴几乎不动",
+    "motion_prompt_en": "Center card pops up from bottom with slight scale then holds; bottom title fades in; background teardrops nearly static"
+  },
+  "_model": "grok-4.5",
+  "_seconds": 14.8
+}

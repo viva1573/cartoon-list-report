@@ -1,0 +1,102 @@
+{
+  "label_probs": {
+    "live_action": 0,
+    "ai_video": 0.05,
+    "avatar": 0,
+    "cg_3d": 0.05,
+    "code_render": 0.05,
+    "screen_capture": 0,
+    "still_motion": 0.08,
+    "static_hold": 0.05,
+    "anim_2d": 0.72,
+    "stop_motion": 0,
+    "film_footage": 0
+  },
+  "image_source": "graphic",
+  "evidence": [
+    "黄色圆润卡通驼鹿角色，粗黑描边、平涂色块、无真实材质与传感器噪声",
+    "背景为重复的黄底蓝橙小太阳/圆点图案，典型2D插画循环贴图",
+    "时间线中角色有轻微眨眼/嘴角与身体晃动，线条稳定无AI形变沸腾",
+    "后半段叠入带圆角白边的《布鲁伊 Bluey》官方风格宣传卡（蓝狗、客厅、中文标题）",
+    "画面有白色矩形框与中文字幕「动画」「动画片白榜一定要看」「一布鲁伊」等后期字"
+  ],
+  "generator_guess": "2D角色动画+剪映/AE模板合成（可能含官方Bluey静帧素材）",
+  "description": "横屏偏竖构图：居中近景黄色卡通驼鹿（棕角、橙鼻、小鳍状手）面对镜头，背景满铺黄底彩色小太阳圆点；角色轻微晃动/表情变化后，画面中央叠入带白边的Bluey宣传卡（蓝狗挥手、客厅场景、中英标题），下方出现「一布鲁伊」等字幕；整体为2D动画角色镜头+节目推荐卡叠层。",
+  "shot_size": "近景",
+  "camera_move": "固定",
+  "style": "2D线稿平涂卡通动画；粗黑描边、纯色块填充、无真实皮肤/布料微观；明亮高饱和平光、几乎无投影；平面图形无镜头光学散景",
+  "overlay_text": [
+    "动画",
+    "动画片白榜一定要看",
+    "You must watch the animation white list",
+    "布鲁伊",
+    "Bluey",
+    "一布鲁伊",
+    "学会生活化地道口语",
+    "A Bruy"
+  ],
+  "aspects": {
+    "framing": {
+      "shot_size": "近景",
+      "camera_angle": "平视",
+      "composition": "主体居中，横屏画面内有白框，竖向信息流感"
+    },
+    "camera": {
+      "camera_support": "不适用",
+      "lens": "不适用",
+      "speed": "正常"
+    },
+    "lighting": {
+      "location": "不适用",
+      "key_light": "不适用",
+      "light_quality": "不适用",
+      "fill_light": "不适用",
+      "rim_light": "不适用",
+      "catchlight": "不适用",
+      "practicals": "不适用",
+      "color_temp": "不适用",
+      "lighting_setup": "不适用"
+    },
+    "grade": {
+      "color_grade": "高饱和扁平卡通色，黄底+蓝橙点缀"
+    }
+  },
+  "material_origin": "mixed",
+  "embedded_assets": [
+    {
+      "kind": "logo",
+      "description": "画面中部叠入的Bluey/布鲁伊官方风格标题Logo与角色宣传静帧卡",
+      "is_real_material": true
+    },
+    {
+      "kind": "ai_image",
+      "description": "若Bluey卡为重绘则属参考图；从画风看更接近官方2D静帧或官方素材截取",
+      "is_real_material": false
+    }
+  ],
+  "ai_edits": [],
+  "performance": {
+    "who": "黄色卡通驼鹿",
+    "emotion": "平静",
+    "intensity": "low",
+    "face": "大眼看镜头，嘴角略下弯或一侧牵动，偶有眨眼",
+    "body": "身体轻微左右晃，鳍状手臂微动",
+    "arc": [],
+    "voice": "",
+    "key": false,
+    "move": "",
+    "movers": 0,
+    "full_body": null,
+    "backdrop": "",
+    "en": "large eyes looking at camera, slight mouth corner pull; body gently sways"
+  },
+  "replication": {
+    "image_prompt": "2D平涂卡通近景，居中黄色圆润驼鹿角色，棕色分叉鹿角，橙色大鼻子，白色大眼睛黑色瞳孔，粗黑色描边，鳍状小手臂，黄底满铺蓝色橙色小太阳与圆点图案背景，明亮高饱和扁平色块，无真实光影投影，横屏构图",
+    "video_prompt": "2D卡通黄色驼鹿近景固定镜头，角色核心姿态锚定面向镜头，身体轻微左右晃动，偶有眨眼与嘴角微动，背景图案静止，随后画面中央淡入带白边圆角的Bluey宣传卡片（蓝狗挥手客厅场景与中英标题），底部叠中文字幕，整体线条稳定无形变",
+    "video_prompt_en": "2D flat cartoon yellow moose close-up, locked facing camera, gentle body sway and occasional blinks, static yellow patterned background, then a rounded white-bordered Bluey promo card fades in center with Chinese/English titles and bottom subtitles, stable clean linework",
+    "motion_prompt": "角色轻微左右晃、眨眼、嘴角微动；中央淡入Bluey白边宣传卡；字幕出现；镜头固定",
+    "motion_prompt_en": "gentle body sway, blinks, slight mouth movement; Bluey promo card fades in center; subtitles appear; camera locked"
+  },
+  "_model": "grok-4.5",
+  "_seconds": 16.8
+}

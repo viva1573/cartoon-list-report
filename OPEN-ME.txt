@@ -1,0 +1,5 @@
+这是完整拆解资料，和教程里 outputs 文件夹是同一种东西。
+1. 把解压出来的 cartoon_list 整个文件夹放进 D:\视频拆解报告就在这里啦
+2. 进入 cartoon_list
+3. 双击 report.html，选择用 Chrome 或 Edge 打开
+4. 同目录还有 shots、packaging、stems、storyboard.jpg、breakdown.json、report.md

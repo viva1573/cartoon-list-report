@@ -1,0 +1,76 @@
+{
+  "label_probs": {
+    "live_action": 0.0,
+    "ai_video": 0.05,
+    "avatar": 0.0,
+    "cg_3d": 0.88,
+    "code_render": 0.02,
+    "screen_capture": 0.0,
+    "still_motion": 0.0,
+    "static_hold": 0.02,
+    "anim_2d": 0.03,
+    "stop_motion": 0.0,
+    "film_footage": 0.0
+  },
+  "image_source": "graphic",
+  "evidence": [
+    "竖屏中央为带白边的红色海报卡：卡通红发小人倚靠巨大立体问号，标题「雨果带你看世界 / WHAT'S THE BIG IDEA?」",
+    "背景为星空穹顶下的科幻飞船内景：金色管线、圆窗、木质扶手楼梯、远处粉色角色，几何干净、材质规则、光影一致",
+    "时间轴 00:38.333 黑卡切入后约 00:38.867 起海报稳定出现并轻微缩放/定格，无手指形变、纹理沸腾或物理穿帮",
+    "角色与场景为无描边 3D 卡通风格，运动精确，符合传统 CG 渲染而非 AI 视频常见破绽"
+  ],
+  "generator_guess": "Blender/C4D 或同类 3D 管线 + 后期合成（剪映/AE 类模板叠卡）",
+  "description": "镜头为竖屏科幻飞船内景：星空穹顶、金色机械管线与圆窗在左，木质扶手楼梯在右，远处有粉色卡通角色。中央叠入带白边的红色竖版海报卡，卡上为 3D 卡通红发小人倚靠巨大立体问号，中英标题「雨果带你看世界 / WHAT'S THE BIG IDEA?」。底层场景基本固定，海报从黑卡切入后轻微缩放定格；底部有中英字幕。景别为中全景，运镜固定。",
+  "shot_size": "中景",
+  "camera_move": "固定",
+  "style": "无描边 3D CG 卡通渲染；金属管线拉丝高光、木质扶手规则纹理、星空点状辉光；高反差暖红海报主光 + 冷蓝星空环境光；轻微 bloom 与边缘轮廓光，干净几何无手绘描边",
+  "overlay_text": [
+    "4雨果带你看世界",
+    "4 Hugo shows you the world"
+  ],
+  "aspects": {
+    "framing": {
+      "shot_size": "中景",
+      "camera_angle": "平视",
+      "composition": "竖屏，中央框中框海报居中，左右飞船结构对称留白"
+    },
+    "camera": {
+      "camera_support": "三脚架/支架固定",
+      "lens": "无法判断",
+      "speed": "正常"
+    },
+    "lighting": {
+      "location": "室内；夜晚；科幻飞船舱内",
+      "key_light": "海报自身暖红主光 + 穹顶星光/顶光略高",
+      "light_quality": "柔光为主，金属高光偏硬",
+      "fill_light": "环境漫反射补亮暗部",
+      "rim_light": "角色与问号边缘有暖色轮廓光",
+      "catchlight": "不适用",
+      "practicals": "穹顶星光、舱内灯带/管线反光",
+      "color_temp": "混合（海报暖红 + 背景冷蓝紫）",
+      "lighting_setup": "海报自发光暖主光 + 星空冷环境光与金属高光"
+    },
+    "grade": {
+      "color_grade": "高饱和卡通 CG，暖红主色对冷蓝背景，黑位干净"
+    }
+  },
+  "material_origin": "rendered",
+  "embedded_assets": [
+    {
+      "kind": "ai_image",
+      "description": "中央红色竖版节目海报卡（雨果/What's the Big Idea 标题与 3D 卡通角色），作为合成图层叠在飞船背景上",
+      "is_real_material": false
+    }
+  ],
+  "ai_edits": [],
+  "performance": null,
+  "replication": {
+    "image_prompt": "竖屏中景，平视，无描边 3D CG 卡通科幻飞船内景：左侧金色管线与圆窗，右侧木质扶手楼梯，顶部星空穹顶透下光束，远处粉色卡通角色。画面正中叠一张带白边的红色竖版海报，海报上红发 3D 小人倚靠巨大立体问号，标题「雨果带你看世界」「WHAT'S THE BIG IDEA?」。金属拉丝高光、木质规则纹理、星空点状辉光，暖红海报主光对冷蓝环境光，轻微 bloom，干净几何无描边。",
+    "video_prompt": "固定机位。黑场后中央红色白边海报卡淡入并轻微放大定格在飞船内景中央，背景星空与舱内结构保持静止，远处粉色角色几乎不动；海报与底部中英字幕稳定停留至镜头结束。无大幅肢体动作，仅卡片入场缩放。",
+    "video_prompt_en": "Locked-off camera. After black, a red poster card with white border fades in and slightly scales up to hold center over the spaceship interior; starry dome and cabin geometry stay still, distant pink character barely moves; poster and bottom bilingual subtitles remain stable to the end. No large body motion, only card entrance scale.",
+    "motion_prompt": "黑场后红色白边海报从中心淡入并轻微放大后定格，背景完全静止，仅保留微弱星光闪烁感。",
+    "motion_prompt_en": "From black, red white-bordered poster fades in at center with a slight scale-up then holds; background fully static except faint star twinkle."
+  },
+  "_model": "grok-4.5",
+  "_seconds": 17.3
+}

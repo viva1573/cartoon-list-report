@@ -1,0 +1,113 @@
+{
+  "label_probs": {
+    "live_action": 0.0,
+    "ai_video": 0.08,
+    "avatar": 0.0,
+    "cg_3d": 0.82,
+    "code_render": 0.02,
+    "screen_capture": 0.0,
+    "still_motion": 0.0,
+    "static_hold": 0.0,
+    "anim_2d": 0.05,
+    "stop_motion": 0.0,
+    "film_footage": 0.03
+  },
+  "image_source": "graphic",
+  "evidence": [
+    "主体为圆润无描边的黄色3D卡通熊形角色，毛发/表面为均匀软塑胶质感，几何干净无AI形变沸腾",
+    "背景为室内圆形剧场式多层看台与彩色灯光，景深虚化一致、光影稳定，符合传统3D渲染",
+    "前景白色圆角卡片为平面贴图：佩奇猪全家插画、中英标题与版权字清晰可读无乱码，卡片随角色轻微晃动",
+    "时间轴序列显示卡片从斜置到正中并叠加中文字幕，角色头部/肩部有小幅关节运动，无逐帧手绘线稿",
+    "hints: camera=static, local_motion_ratio低、pose_change中等、articulated_action，符合3D角色小动作"
+  ],
+  "generator_guess": "Blender/C4D 或儿童向3D引擎 + 后期合成卡片/字幕（剪映类）",
+  "description": "近景横屏：一只黄色圆润3D卡通熊（红鼻、红手套）居中偏右，双手持一张蓝色佩奇猪英文版第一季封面卡片在胸前；卡片从略倾斜摆正，角色头部与肩部轻微晃动；背景为虚化的室内圆形剧场看台与暖色舞台光；底部叠加中文字幕「消极情节多」及英文 More negative episodes；镜头基本固定。",
+  "shot_size": "近景",
+  "camera_move": "固定",
+  "style": "无描边3D CG卡通软表面渲染；均匀哑光塑胶/短绒材质无毛孔织物细节；柔和舞台主光+背景彩色点光、中等反差；浅景深背景虚化、轻微高光Bloom",
+  "overlay_text": [
+    "消极情节多",
+    "More negative episodes",
+    "2小猪佩奇",
+    "消",
+    "消极情",
+    "消极情节多"
+  ],
+  "aspects": {
+    "framing": {
+      "shot_size": "近景",
+      "camera_angle": "平视",
+      "composition": "主体居中偏右，前景卡片框中框，横屏"
+    },
+    "camera": {
+      "camera_support": "三脚架/支架固定",
+      "lens": "无法判断",
+      "speed": "正常"
+    },
+    "lighting": {
+      "location": "室内；舞台/剧场场景",
+      "key_light": "画面前方略高的柔和主光（舞台灯）",
+      "light_quality": "柔光，阴影边缘软",
+      "fill_light": "有环境补光，暗部仍可见黄色固有色",
+      "rim_light": "头部与肩部有弱轮廓亮边",
+      "catchlight": "不适用（卡通无写实眼球高光结构）",
+      "practicals": "背景看台与舞台彩色灯、光斑",
+      "color_temp": "暖（主体黄）+ 背景混合彩光",
+      "lighting_setup": "正面柔光主光 + 背景彩色点光与环境反射"
+    },
+    "grade": {
+      "color_grade": "高饱和儿童向卡通，暖黄主体、背景彩灯对比鲜明"
+    }
+  },
+  "material_origin": "mixed",
+  "embedded_assets": [
+    {
+      "kind": "logo",
+      "description": "卡片上的 Peppa Pig 品牌Logo与小猪佩奇中英标题、全家插画及 © LTD/Ent. One UK Ltd 2003 版权字",
+      "is_real_material": true
+    },
+    {
+      "kind": "ai_image",
+      "description": "整张蓝色圆角节目封面卡片作为前景平面资产贴在3D角色手上（插画风，非实拍）",
+      "is_real_material": false
+    }
+  ],
+  "ai_edits": [],
+  "performance": {
+    "who": "黄色3D卡通熊",
+    "emotion": "平静",
+    "intensity": "low",
+    "face": "圆眼向前，嘴部为固定微笑造型几乎无变化",
+    "body": "双手持卡片于胸前，头部与肩部轻微左右晃动，卡片从斜到正",
+    "arc": [
+      {
+        "t": 0.0,
+        "state": "双手持斜置卡片，头略偏"
+      },
+      {
+        "t": 0.5,
+        "state": "卡片逐渐摆正，肩部微动"
+      },
+      {
+        "t": 1.0,
+        "state": "卡片居中稳定，身体小幅晃"
+      }
+    ],
+    "voice": "",
+    "key": false,
+    "move": "",
+    "movers": 0,
+    "full_body": null,
+    "backdrop": "",
+    "en": "holds card at chest, slight head and shoulder sway as card levels from tilted to upright"
+  },
+  "replication": {
+    "image_prompt": "近景平视，横屏，一只圆润无黑色描边的黄色3D卡通熊居中偏右，红色鼻子与红色手套，双手在胸前举起一张蓝色圆角佩奇猪英文版第一季封面卡片，卡片略倾斜；软塑胶短绒质感、几何干净；背景为虚化的室内圆形剧场多层看台与暖色彩色舞台灯光，浅景深散景光斑，柔和正面主光与弱轮廓光，儿童向高饱和暖色调",
+    "video_prompt": "近景固定机位，黄色3D卡通熊双手持佩奇猪封面卡片于胸前，卡片从轻微倾斜逐渐摆正居中，头部与肩部做小幅度自然左右晃动，背景剧场灯光稳定虚化，底部陆续叠出中文字幕；无大幅度位移，关节运动精确无变形",
+    "video_prompt_en": "Medium close-up locked-off shot of a yellow rounded 3D cartoon bear holding a Peppa Pig season cover card at chest; card eases from slight tilt to upright center while head and shoulders sway gently; soft stage bokeh background stays stable; Chinese captions appear at bottom; precise articulated micro-motion, no deformation",
+    "motion_prompt": "双手持卡片从斜置缓慢摆正，头部肩部轻微左右晃，卡片随手微动后稳定，背景光斑不动，底部字幕依次出现",
+    "motion_prompt_en": "card in paws levels from tilted to upright; slight head and shoulder sway; card settles; background lights static; bottom captions sequence in"
+  },
+  "_model": "grok-4.5",
+  "_seconds": 21.1
+}

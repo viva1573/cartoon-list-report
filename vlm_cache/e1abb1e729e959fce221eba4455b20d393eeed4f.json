@@ -1,0 +1,97 @@
+{
+  "label_probs": {
+    "live_action": 0.01,
+    "ai_video": 0.08,
+    "avatar": 0.0,
+    "cg_3d": 0.84,
+    "code_render": 0.01,
+    "screen_capture": 0.0,
+    "still_motion": 0.01,
+    "static_hold": 0.0,
+    "anim_2d": 0.03,
+    "stop_motion": 0.01,
+    "film_footage": 0.01
+  },
+  "image_source": "graphic",
+  "evidence": [
+    "两只圆润卡通角色（紫猫头鹰、粉猪）几何体干净、拓扑稳定，无AI常见的肢体/手指融化或帧间形变",
+    "金属舱壁铆钉、铜管、号角、吸尘器壳体材质规则、高光与反射一致，符合传统PBR/光追渲染",
+    "地面散落纸张边缘锐利、投影与接触阴影稳定，无纹理沸腾",
+    "角色持扫帚/水桶与吸尘器姿态锚定，局部关节运动精确，无漂浮感",
+    "墙上海报与舱门圆形框为场景内嵌3D贴图/模型，非后期贴图抖动",
+    "中文字幕为后期叠加，非场景内乱码文字"
+  ],
+  "generator_guess": "Blender/Maya/C4D 或国产三维管线（类似Kikoriki/Smeshariki风格儿童向3D动画）",
+  "description": "横屏中景固定镜头：金属圆形舱室内，左侧紫色猫头鹰角色戴红白条纹帽、持扫帚与小木桶，右侧粉色猪角色戴红发带与白花、背吸尘器；地面满是散落纸张；背景有金色圆拱门、左侧大号角、右侧绿植与角色海报；两角色面向镜头略带不满表情，扫帚有轻微挥动；暖黄顶灯照明；画面下方叠加中文字幕与英文翻译",
+  "shot_size": "中景",
+  "camera_move": "固定",
+  "style": "无描边3D CG卡通渲染；塑料/软胶感皮肤与织物帽檐微纹理、金属舱壁拉丝与铆钉、纸张纤维；柔和室内顶光+轮廓高光，中等反差；轻微景深与高光Bloom，无实拍镜头眩光",
+  "overlay_text": [
+    "我都打包在清单中",
+    "I packed it all in the list."
+  ],
+  "aspects": {
+    "framing": {
+      "shot_size": "中景",
+      "camera_angle": "平视",
+      "composition": "双主体居中偏对称，横屏，圆拱门形成框中框"
+    },
+    "camera": {
+      "camera_support": "三脚架/支架固定",
+      "lens": "无法判断",
+      "speed": "正常"
+    },
+    "lighting": {
+      "location": "室内；舱室/工作室场景",
+      "key_light": "顶部略前主光（舱顶灯）",
+      "light_quality": "柔光，阴影边缘较软",
+      "fill_light": "有环境补光，暗部仍可见细节",
+      "rim_light": "角色边缘有轻微轮廓亮边",
+      "catchlight": "点状/小高光",
+      "practicals": "顶部吊灯、舱内环境灯",
+      "color_temp": "暖",
+      "lighting_setup": "顶部暖色主光+环境漫反射补光，金属表面带高光"
+    },
+    "grade": {
+      "color_grade": "高饱和儿童向卡通调色，暖黄主调，暗部不压死"
+    }
+  },
+  "material_origin": "rendered",
+  "embedded_assets": [
+    {
+      "kind": "logo",
+      "description": "右侧墙上彩色角色群像海报/贴图，属3D场景内贴图",
+      "is_real_material": false
+    }
+  ],
+  "ai_edits": [],
+  "performance": {
+    "who": "紫猫头鹰 + 粉猪",
+    "emotion": "无奈",
+    "intensity": "mid",
+    "face": "紫猫头鹰眉压低、眼眯起、嘴紧抿；粉猪眉皱、眼半睁、嘴角下压",
+    "body": "紫猫头鹰持扫帚与桶站立，扫帚有小幅抬动；粉猪背吸尘器站立，身体几乎不动",
+    "arc": [
+      {
+        "t": 0.0,
+        "state": "两角色面向镜头，不满/无奈表情固定，扫帚轻微上抬"
+      }
+    ],
+    "voice": "",
+    "key": true,
+    "move": "",
+    "movers": 0,
+    "full_body": null,
+    "backdrop": "",
+    "en": "purple owl brows lowered, eyes narrowed, mouth tight; pink pig brows furrowed, eyes half-open, mouth corners down; owl slightly lifts broom"
+  },
+  "replication": {
+    "image_prompt": "横屏中景平视，无描边3D CG儿童卡通：金属圆形舱室，金色圆拱门居中背景，左侧大铜号角，右侧绿植与彩色角色海报。前景地面满是散落白纸。左侧紫色圆润猫头鹰角色戴红白条纹绒球帽，橙喙，持木柄扫帚与小木桶；右侧粉色圆润猪角色红发带白花，背蓝色吸尘器。暖黄顶灯柔光，金属拉丝与铆钉高光，塑料感皮肤次表面，纸张微纹理，轻微Bloom。两角色面向镜头，略带无奈皱眉表情。",
+    "video_prompt": "固定机位中景，主体姿态锚定。紫猫头鹰与粉猪面向镜头保持站立，猫头鹰小幅抬动扫帚，表情持续皱眉抿嘴；粉猪几乎静止，仅有细微呼吸感。地面纸张静止，舱内灯光稳定，无运镜。结束时仍为双人面向镜头的无奈站姿。",
+    "video_prompt_en": "Locked-off medium shot, anchored poses. Purple owl and pink pig face camera standing; owl slightly raises broom, sustained frown and tight mouth; pig nearly still with subtle breathing. Floor papers static, cabin lights steady, no camera move. Ends still in dual facing frustrated stance.",
+    "motion_prompt": "双角色姿态锚定面向镜头；猫头鹰扫帚轻微上抬再回落，表情保持皱眉；粉猪几乎不动；无运镜，环境静止。",
+    "motion_prompt_en": "Both characters pose-anchored facing camera; owl slightly lifts then settles broom, frown held; pig nearly still; no camera move, environment static."
+  },
+  "_model": "grok-4.5",
+  "_seconds": 25.9
+}

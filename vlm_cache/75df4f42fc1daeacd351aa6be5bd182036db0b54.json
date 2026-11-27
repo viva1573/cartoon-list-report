@@ -1,0 +1,109 @@
+{
+  "label_probs": {
+    "live_action": 0.01,
+    "ai_video": 0.18,
+    "avatar": 0.0,
+    "cg_3d": 0.05,
+    "code_render": 0.04,
+    "screen_capture": 0.0,
+    "still_motion": 0.02,
+    "static_hold": 0.0,
+    "anim_2d": 0.55,
+    "stop_motion": 0.0,
+    "film_footage": 0.15
+  },
+  "image_source": "graphic",
+  "evidence": [
+    "全片主体为大量老年卡通男性角色，黑色描边+平涂色块、夸张五官与西装领结，典型传统2D电视动画造型",
+    "中央两名角色牵手对舞，四肢关节式摆动，周围群演同步晃动欢呼，符合2D骨骼/逐帧动画的articulated_action",
+    "红地毯网格透视稳定、无3D体积光与真实材质噪点；角色边缘干净无AI常见的手指/衣褶沸腾",
+    "后半段叠入圆角白底产品卡：蓝色3D质感考拉抱苹果+中英标题，属后期图形合成而非底层画面",
+    "镜头几乎固定，仅角色肢体局部运动，无真实摄像机呼吸/运动模糊"
+  ],
+  "generator_guess": "传统2D动画素材（可能来自既有卡通片剪辑）+ 剪映/AE模板叠加产品卡；考拉形象偏现代3D/AI吉祥物",
+  "description": "横屏全景：红色菱格地毯大厅内，众多西装卡通老头围成圈；画面中央两名矮胖老头（一蓝西装粉领结、一紫西装黄领结）面对面牵手小步对舞，周围群演张嘴笑、挥手起哄。镜头固定。约00:35起画面中央淡入圆角产品卡：蓝天白云下3D蓝考拉抱红苹果，右侧中文「蓝色小考拉 Penelope」与小屋，底部大字「适合英语启蒙」及英文副标题。",
+  "shot_size": "全景",
+  "camera_move": "固定",
+  "style": "传统2D电视动画平涂：黑色清晰描边、色块填充、无真实皮肤毛孔与布料经纬；舞台式平光、高饱和红地毯与西装对比色；无景深虚化与光学眩光，后期叠加现代3D吉祥物卡片与矢量文字",
+  "overlay_text": [
+    "3蓝色",
+    "3 blue ko",
+    "蓝色小考拉 Penelope",
+    "适合英语启蒙",
+    "Suitable for English enlightenment",
+    "适合英语启蒙（卡片内重复）"
+  ],
+  "aspects": {
+    "framing": {
+      "shot_size": "全景",
+      "camera_angle": "平视",
+      "composition": "中央对舞双人居中，群演环绕形成框中框；横屏"
+    },
+    "camera": {
+      "camera_support": "无法判断",
+      "lens": "无法判断",
+      "speed": "正常"
+    },
+    "lighting": {
+      "location": "不适用",
+      "key_light": "不适用",
+      "light_quality": "不适用",
+      "fill_light": "不适用",
+      "rim_light": "不适用",
+      "catchlight": "不适用",
+      "practicals": "不适用",
+      "color_temp": "不适用",
+      "lighting_setup": "不适用"
+    },
+    "grade": {
+      "color_grade": "高饱和卡通色，红地毯与各色西装对比强烈，无电影调色"
+    }
+  },
+  "material_origin": "mixed",
+  "embedded_assets": [
+    {
+      "kind": "ai_image",
+      "description": "画面中央圆角卡片内的蓝色考拉吉祥物（抱苹果、3D绒毛质感）及小屋插画",
+      "is_real_material": false
+    },
+    {
+      "kind": "logo",
+      "description": "卡片右上「蓝色小考拉 Penelope」品牌名与造型",
+      "is_real_material": false
+    }
+  ],
+  "ai_edits": [],
+  "performance": {
+    "who": "中央蓝西装粉领结老头与紫西装黄领结白发老头",
+    "emotion": "开心",
+    "intensity": "mid",
+    "face": "双眼眯起弯月、嘴角大幅上扬露齿、眉上扬",
+    "body": "双手相握前后轻晃，身体小幅度左右摆，脚部交替点地；周围群演举手晃动",
+    "arc": [
+      {
+        "t": 0.0,
+        "state": "两人已牵手对视微笑并开始小步对舞"
+      },
+      {
+        "t": 1.0,
+        "state": "持续牵手晃动，群演同步欢呼姿态"
+      }
+    ],
+    "voice": "",
+    "key": true,
+    "move": "dance",
+    "movers": 2,
+    "full_body": true,
+    "backdrop": "busy",
+    "en": "two elderly cartoon men hold hands, eyes squinted in smiles, mouths open grinning; bodies sway side to side with alternating foot taps while the surrounding crowd waves and cheers"
+  },
+  "replication": {
+    "image_prompt": "横屏全景2D卡通动画风，红色菱格地毯大厅，中央两名矮胖西装老头面对面牵手：左蓝西装粉领结、右紫西装黄领结白发，周围二十多名各色西装卡通老头围观欢呼，黑色清晰描边、平涂色块、无写实材质，舞台平光高饱和，构图居中对称",
+    "video_prompt": "2D卡通全景固定镜头，中央两名西装老头牵手小步对舞，身体左右轻晃、脚交替点地，面部保持眯眼大笑，周围群演同步举手晃动欢呼，动作一拍二节奏，红地毯与背景角色位置稳定无漂移，约两秒后中央淡入圆角产品卡",
+    "video_prompt_en": "2D cartoon wide shot, locked camera, two short suited old men hold hands and do a small side-to-side dance with alternating foot taps, eyes squinted smiling, surrounding crowd of cartoon elders wave and cheer in sync, limited animation on twos, stable background, product card fades in center after about two seconds",
+    "motion_prompt": "两名中央角色继续牵手左右轻晃对舞，脚点地，群演保持举手欢呼小幅摆动，镜头固定，随后中央淡入产品卡片",
+    "motion_prompt_en": "central pair keeps holding hands swaying side to side with foot taps, crowd continues small cheering waves, camera locked, product card fades in at center"
+  },
+  "_model": "grok-4.5",
+  "_seconds": 39.4
+}

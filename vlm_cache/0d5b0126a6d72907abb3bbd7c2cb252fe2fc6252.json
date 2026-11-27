@@ -1,0 +1,84 @@
+{
+  "label_probs": {
+    "live_action": 0.02,
+    "ai_video": 0.12,
+    "avatar": 0.0,
+    "cg_3d": 0.25,
+    "code_render": 0.08,
+    "screen_capture": 0.05,
+    "still_motion": 0.15,
+    "static_hold": 0.28,
+    "anim_2d": 0.03,
+    "stop_motion": 0.0,
+    "film_footage": 0.02
+  },
+  "image_source": "graphic",
+  "evidence": [
+    "中心为带白边圆角卡片的工程车卡通封面，四辆Q版工程车（黄挖机、紫履带车、红自卸、蓝挖机）造型固定无骨骼/逐帧位移",
+    "时间轴多帧（00:24–00:26）主体姿态、表情、背景挂肉几乎不变，仅后期字幕切换，local_motion_ratio极低、kenburns≈0、camera=static",
+    "背景为强烈虚化的红肉/香肠悬挂物与彩色挂件，景深断层明显，像静态图+高斯模糊而非连续实拍运动",
+    "卡片边缘有白色虚线选框与半透明遮罩，像剪辑时间线或模板里的静帧贴图",
+    "无手指/肢体形变沸腾、无物理漂浮、无对口型，排除典型ai_video动态破绽；几何干净但整体无镜头内独立动画"
+  ],
+  "generator_guess": "unknown（封面本身可能为Blender/C4D或国内儿童向3D管线渲染后导出静帧，再经剪映/AE模板叠加字幕与虚化背景）",
+  "description": "竖屏构图中心放置一张「工程车四兄弟」3D卡通封面静帧：四辆戴安全帽的Q版工程车（前景蓝挖机+红自卸车，中景黄挖机与紫车）在绿色山丘草地上，顶部中文标题带齿轮装饰；背景为重度虚化的室内挂肉/腊肠与彩色挂饰，整体被半透明暗角与白色虚线框住；镜头内无角色独立运动，仅后期中文字幕（伤眼睛还影响专注力等）切换；机位固定，几乎无推拉。",
+  "shot_size": "中景",
+  "camera_move": "固定",
+  "style": "无描边3D CG儿童向Q版硬表面+塑料感材质，色彩高饱和糖果色，柔光漫射、低对比，背景强高斯虚化+轻微暗角，无实拍光学散景Bokeh或胶片颗粒",
+  "overlay_text": [
+    "伤眼睛还影响专注力",
+    "Eye damage also affects concentration",
+    "画面闪烁刺眼",
+    "伤眼睛还影响专注力"
+  ],
+  "aspects": {
+    "framing": {
+      "shot_size": "中景",
+      "camera_angle": "平视",
+      "composition": "主体卡片绝对居中，框中框（白边卡片+虚线选框），竖屏"
+    },
+    "camera": {
+      "camera_support": "无法判断",
+      "lens": "无法判断",
+      "speed": "正常"
+    },
+    "lighting": {
+      "location": "不适用",
+      "key_light": "不适用",
+      "light_quality": "不适用",
+      "fill_light": "不适用",
+      "rim_light": "不适用",
+      "catchlight": "不适用",
+      "practicals": "不适用",
+      "color_temp": "不适用",
+      "lighting_setup": "不适用"
+    },
+    "grade": {
+      "color_grade": "高饱和儿童向糖果色，背景降饱和虚化，依据封面高饱和与背景灰雾对比"
+    }
+  },
+  "material_origin": "rendered",
+  "embedded_assets": [
+    {
+      "kind": "ai_image",
+      "description": "中心「工程车四兄弟」3D卡通封面图（含四辆Q版工程车与中文标题）",
+      "is_real_material": false
+    },
+    {
+      "kind": "photo",
+      "description": "重度虚化的背景挂肉/香肠与彩色挂件，可能来自实拍图或素材库后处理",
+      "is_real_material": false
+    }
+  ],
+  "ai_edits": [],
+  "performance": null,
+  "replication": {
+    "image_prompt": "竖屏居中一张圆角白边卡片，卡片内是无描边3D CG儿童向封面：四辆Q版工程车（前景蓝色小挖机与红色自卸车微笑看镜头，中景黄色挖机与紫色履带车），绿色山丘草地背景，顶部蓝绿渐变中文「工程车四兄弟」带黄色安全帽与齿轮装饰，塑料感光滑材质、高饱和糖果色、柔光均匀无强阴影；卡片外是重度高斯虚化的室内挂红肉腊肠与彩色挂饰，半透明暗角，整体像剪辑软件里的静帧贴图，平视居中构图",
+    "video_prompt": "竖屏固定机位，中心白边卡通封面卡片完全静止，四辆工程车姿态表情锁定，仅背景虚化层保持不动，后期字幕在下方淡入切换；无推拉摇移，无角色肢体动作，结束仍为同一静帧卡片",
+    "video_prompt_en": "Vertical locked-off shot, centered white-bordered 3D cartoon cover card remains completely still, four construction vehicle characters frozen in pose, only lower subtitle text fades/changes, no camera move, no character animation, ends on same static card",
+    "motion_prompt": "画面保持静止，仅下方字幕切换出现，无任何主体或镜头运动",
+    "motion_prompt_en": "Hold completely static, only lower subtitles change, no subject or camera motion"
+  },
+  "_model": "grok-4.5",
+  "_seconds": 29.0
+}

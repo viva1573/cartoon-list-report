@@ -1,0 +1,100 @@
+{
+  "label_probs": {
+    "live_action": 0.0,
+    "ai_video": 0.05,
+    "avatar": 0.0,
+    "cg_3d": 0.72,
+    "code_render": 0.08,
+    "screen_capture": 0.0,
+    "still_motion": 0.05,
+    "static_hold": 0.0,
+    "anim_2d": 0.1,
+    "stop_motion": 0.0,
+    "film_footage": 0.0
+  },
+  "image_source": "graphic",
+  "evidence": [
+    "绿色足球场式平面背景上有白色虚线边框与多组同心圆轨道，轨道上分布红/蓝/绿/紫彩色圆点，像原子电子轨道或粒子环",
+    "画面中央是一张带圆角白边的竖卡，卡面为奶龙（黄色圆润卡通龙）与蓝色小角色在游乐园场景，标题「奶龙 爆笑嘉年华2」",
+    "序列帧显示卡片从倾斜飞入后逐渐摆正并轻微缩放/抖动，背景粒子环有轻微位移，几何与材质稳定无沸腾形变",
+    "角色为光滑无描边的3D卡通造型，光影一致，符合传统3D渲染或游戏卡牌资产而非实拍或强AI形变",
+    "底部有「5」「5 n」及中文字幕「全是」「It's a」等后期叠字"
+  ],
+  "generator_guess": "Unity/UE/C4D 卡牌翻转入场 + AE/剪映粒子轨道模板，或同类 MG 合成",
+  "description": "横屏镜头：浅绿足球场纹理平面为底，白色虚线矩形框与多组同心虚线圆轨道，轨道上漂浮彩色圆点。中央一张圆角白边竖向卡牌从左上倾斜飞入并摆正，卡面是3D卡通「奶龙」黄龙开心举手、旁有蓝色小怪与摩天轮等游乐园元素，标题中文「奶龙 爆笑嘉年华2」。卡片轻微弹跳/缩放后稳定，背景粒子微动。景别为中全景展示卡牌，运镜基本固定，光线为均匀亮调卡通光。",
+  "shot_size": "中景",
+  "camera_move": "固定",
+  "style": "无描边3D卡通CG光滑次表面质感；塑料/软胶感皮肤与平涂天空；高饱和亮调柔光漫射；轻微辉光与干净矢量式粒子轨道",
+  "overlay_text": [
+    "5",
+    "5 n",
+    "全是",
+    "It's a",
+    "奶龙（卡面内标题）",
+    "爆笑嘉年华2（卡面内）"
+  ],
+  "aspects": {
+    "framing": {
+      "shot_size": "中景",
+      "camera_angle": "平视",
+      "composition": "主体卡牌居中偏上，横屏，背景对称轨道装饰"
+    },
+    "camera": {
+      "camera_support": "三脚架/支架固定",
+      "lens": "无法判断",
+      "speed": "正常"
+    },
+    "lighting": {
+      "location": "不适用",
+      "key_light": "不适用",
+      "light_quality": "不适用",
+      "fill_light": "不适用",
+      "rim_light": "不适用",
+      "catchlight": "不适用",
+      "practicals": "不适用",
+      "color_temp": "不适用",
+      "lighting_setup": "不适用"
+    },
+    "grade": {
+      "color_grade": "高饱和卡通亮调，绿底+蓝天卡面，黑位干净"
+    }
+  },
+  "material_origin": "rendered",
+  "embedded_assets": [
+    {
+      "kind": "ai_image",
+      "description": "中央卡牌上的奶龙与蓝色角色及「奶龙 爆笑嘉年华2」封面图，为3D/卡通渲染资产",
+      "is_real_material": false
+    },
+    {
+      "kind": "logo",
+      "description": "卡面顶部中文标题与角色IP标识",
+      "is_real_material": false
+    }
+  ],
+  "ai_edits": [],
+  "performance": {
+    "who": "奶龙",
+    "emotion": "开心",
+    "intensity": "mid",
+    "face": "眼睛弯成笑眼，嘴巴大张露齿",
+    "body": "双臂上举张开，身体略前倾站在黄色圆台上",
+    "arc": [],
+    "voice": "",
+    "key": false,
+    "move": "",
+    "movers": 0,
+    "full_body": null,
+    "backdrop": "",
+    "en": "eyes squinted in a smile, mouth wide open showing teeth; both arms raised outward while standing on a yellow round platform"
+  },
+  "replication": {
+    "image_prompt": "横屏中景，浅绿足球场纹理平面背景，白色虚线矩形边框，多组同心虚线圆轨道上散布红蓝绿紫彩色圆点。画面中央一张圆角白边竖向卡牌居中，卡面为无描边3D卡通：黄色圆润奶龙开心大笑双臂上举，旁有蓝色小角色举手，背景蓝天白云与摩天轮旋转木马，顶部中文标题「奶龙 爆笑嘉年华2」。均匀亮调柔光，高饱和，光滑塑料感皮肤，无黑色线稿描边。",
+    "video_prompt": "固定机位。浅绿足球场背景上的同心圆轨道与彩色圆点轻微缓慢漂移。一张圆角白边竖卡从左上倾斜飞入画面中央，边飞边摆正并带轻微弹性缩放后稳定停留，卡面奶龙保持双臂上举大笑姿势几乎不动。整体干净卡通3D光影，无剧烈形变。",
+    "video_prompt_en": "Locked camera. Soft green soccer-field plane with concentric dashed orbital rings and colored dots drifting slowly. A rounded white-bordered vertical card flies in from upper-left, tilts upright with a slight elastic scale bounce, then holds center. On the card the yellow cartoon milk dragon stays arms-up smiling; clean 3D cartoon lighting, no deformation.",
+    "motion_prompt": "卡牌从左上倾斜飞入并摆正，带轻微弹性缩放后静止；背景同心圆轨道上的彩色圆点缓慢漂移；角色姿态保持不变。",
+    "motion_prompt_en": "Card flies in from upper-left while tilting upright, slight elastic scale bounce then settles; colored dots on orbital rings drift slowly; character pose remains fixed."
+  },
+  "_model": "grok-4.5",
+  "_seconds": 20.5
+}

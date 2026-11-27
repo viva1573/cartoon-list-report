@@ -1,0 +1,67 @@
+{
+  "look": "code_render .9",
+  "shots": {
+    "shot_012": {
+      "frames": {
+        "00": "first",
+        "01": "enter",
+        "02": "enter",
+        "07": "last"
+      }
+    },
+    "shot_014": {
+      "frames": {
+        "00": "first",
+        "01": "enter",
+        "02": "enter",
+        "03": "expression",
+        "05": "last"
+      }
+    },
+    "shot_015": {
+      "frames": {
+        "00": "first",
+        "01": "enter",
+        "02": "enter",
+        "03": "enter",
+        "07": "last"
+      }
+    },
+    "shot_016": {
+      "frames": {
+        "00": "first",
+        "02": "enter",
+        "03": "enter",
+        "06": "last"
+      }
+    },
+    "shot_018": {
+      "frames": {
+        "00": "first",
+        "01": "enter",
+        "02": "expression",
+        "03": "enter",
+        "04": "enter",
+        "06": "last"
+      }
+    },
+    "shot_019": {
+      "frames": {
+        "00": "first",
+        "01": "enter",
+        "02": "enter",
+        "05": "last"
+      }
+    },
+    "shot_020": {
+      "frames": {
+        "00": "first",
+        "02": "enter",
+        "04": "enter",
+        "07": "last"
+      }
+    }
+  },
+  "_model": "grok-4.5",
+  "_seconds": 2.2
+}

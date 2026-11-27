@@ -1,0 +1,83 @@
+{
+  "label_probs": {
+    "live_action": 0.01,
+    "ai_video": 0.18,
+    "avatar": 0.0,
+    "cg_3d": 0.52,
+    "code_render": 0.08,
+    "screen_capture": 0.05,
+    "still_motion": 0.06,
+    "static_hold": 0.05,
+    "anim_2d": 0.04,
+    "stop_motion": 0.0,
+    "film_footage": 0.01
+  },
+  "image_source": "graphic",
+  "evidence": [
+    "背景为干净几何的卡通三维场景：紫色小鸟、红色环形地毯、黄色带青色灯孔的机械/游乐结构、顶部体积光光束，材质与投影规则一致，符合传统3D渲染",
+    "画面中央叠加一张圆角浅蓝卡片，印有《莎拉与乖乖鸭 / SARAH & DUCK》2D插画封面（绿帽女孩+绿头鸭+花椰菜），卡片本身无独立形变",
+    "外圈有手绘感白色不规则边框；第三帧底部出现“画面 Soft”字样，像后期标注/调色对比标签",
+    "三帧时间码 00:48.767–00:48.867 间隔极短，主体姿态几乎不动（pose_change极低），仅卡片/标注轻微显现，无手指沸腾、文字乱码或明显AI形变",
+    "运动信号：camera_traj=static、local_motion_ratio≈0.04、anchored_pose，符合3D场景微动或定镜+图层叠加"
+  ],
+  "generator_guess": "传统3D动画镜头（Blender/C4D/UE或儿童向CG制片）+ 后期合成2D封面卡片（剪映/AE类），非纯文生视频",
+  "description": "横屏卡通三维场景中景：左侧紫色戴帽小鸟站在红地毯上，右侧黄色多层游乐/机械结构带青色圆形灯，顶部有舞台式体积光；正中央叠加《莎拉与乖乖鸭》书籍封面卡片（2D插画：绿帽大眼女孩与绿头鸭、花椰菜装饰，竖排中文标题+英文SARAH & DUCK）；外框手绘白边；镜头几乎固定，仅有极轻微环境光效/图层显现，底部一度标“画面 Soft”。",
+  "shot_size": "中景",
+  "camera_move": "固定",
+  "style": "无描边卡通3D CG渲染；塑料/软胶感角色与布料地毯微粒、金属灯孔高光；柔和舞台顶光+体积光束、中低反差；轻微景深与边缘光晕，叠加2D平涂插画卡片与手绘白框",
+  "overlay_text": [
+    "画面 Soft",
+    "莎拉与乖乖鸭",
+    "SARAH & DUCK"
+  ],
+  "aspects": {
+    "framing": {
+      "shot_size": "中景",
+      "camera_angle": "略俯拍",
+      "composition": "中央卡片居中框中框，横屏，左右3D角色与装置对称留白"
+    },
+    "camera": {
+      "camera_support": "三脚架/支架固定",
+      "lens": "无法判断",
+      "speed": "正常"
+    },
+    "lighting": {
+      "location": "室内；舞台/游乐场式虚拟场景",
+      "key_light": "上方略前顶光（舞台聚光/体积光）",
+      "light_quality": "柔光，阴影边缘软",
+      "fill_light": "环境漫射补光，暗部仍可见",
+      "rim_light": "结构边缘与角色有轻微亮边",
+      "catchlight": "不适用",
+      "practicals": "黄色结构上的青色圆形灯孔、顶部光束",
+      "color_temp": "混合（暖红地毯+冷青灯光）",
+      "lighting_setup": "顶部舞台体积主光 + 环境漫射 + 装置自发光灯孔"
+    },
+    "grade": {
+      "color_grade": "高饱和儿童向卡通，亮部柔和、黑位抬起，略带柔焦/Soft观感"
+    }
+  },
+  "material_origin": "mixed",
+  "embedded_assets": [
+    {
+      "kind": "ai_image",
+      "description": "中央浅蓝圆角卡片上的《莎拉与乖乖鸭》封面插画（绿帽女孩、鸭子、花椰菜与中英标题），作为版式主视觉贴入",
+      "is_real_material": false
+    },
+    {
+      "kind": "logo",
+      "description": "卡片上的 SARAH & DUCK / 莎拉与乖乖鸭 标题与角色形象（知名儿童IP封面样式，作参考复刻）",
+      "is_real_material": false
+    }
+  ],
+  "ai_edits": [],
+  "performance": null,
+  "replication": {
+    "image_prompt": "横屏中景略俯拍，儿童向无描边3D卡通场景：红色环形地毯，左侧紫色圆润小鸟戴小帽，右侧黄色多层游乐机械结构镶嵌一圈青色圆形灯孔，顶部舞台体积光束洒下；画面正中央悬浮一张圆角浅蓝色书籍封面卡片，2D平涂插画风格，绿帽大眼女孩与绿头小鸭、深色花椰菜装饰，竖排金色中文“莎拉与乖乖鸭”与英文SARAH & DUCK；外圈手绘不规则白边框；柔和顶光、中低反差、轻微光晕，色彩高饱和儿童向。",
+    "video_prompt": "镜头固定略俯，3D卡通游乐场景保持锚定：紫色小鸟与黄色灯孔结构仅有极轻微呼吸感光影，顶部体积光缓慢流动；中央浅蓝圆角《莎拉与乖乖鸭》封面卡片稳定居中，可有极淡的显现或软焦点标注“画面 Soft”在底部淡入；无大幅位移或角色行走，结束仍为卡片居中的定镜柔光画面。",
+    "video_prompt_en": "Locked-off slight high-angle shot of a kids CG playground: purple bird and yellow structure with cyan lights stay pose-anchored with only subtle light breathing and soft volumetric beams drifting; centered light-blue rounded Sarah & Duck book-cover card holds steady, optional faint bottom label “画面 Soft” fading in; no walking or big gestures, ends on the same soft centered card hold.",
+    "motion_prompt": "固定机位，仅顶部体积光缓慢流动、环境轻微光影呼吸；中央封面卡片保持居中稳定，底部“画面 Soft”字样可淡入；无角色位移。",
+    "motion_prompt_en": "Static camera; only slow volumetric beam drift and gentle light breathing; centered book card stays put, optional soft “画面 Soft” label fades in at bottom; no character translation."
+  },
+  "_model": "grok-4.5",
+  "_seconds": 45.6
+}

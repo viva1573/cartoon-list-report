@@ -1,0 +1,102 @@
+{
+  "label_probs": {
+    "live_action": 0.0,
+    "ai_video": 0.05,
+    "avatar": 0.0,
+    "cg_3d": 0.78,
+    "code_render": 0.02,
+    "screen_capture": 0.0,
+    "still_motion": 0.08,
+    "static_hold": 0.05,
+    "anim_2d": 0.02,
+    "stop_motion": 0.0,
+    "film_footage": 0.0
+  },
+  "image_source": "graphic",
+  "evidence": [
+    "中心为带圆角白边的迪士尼《米奇妙妙屋》第二季封面卡：米奇开红黄火车、米妮高飞唐老鸭等角色，几何干净、材质规则、无手指/形变/纹理沸腾",
+    "背景为模糊的 3D 室内（棋盘格地板、病床、粉紫毛绒角色背影），景深虚化稳定，无实拍传感器噪声与手持抖动",
+    "多帧时间码 00:43.500–00:44.167 显示封面卡几乎静止，仅有轻微整体缩放/定格感；角色与火车无独立骨骼动画",
+    "中文大字「锻炼数学逻辑思维」+ 英文副标题为后期叠加字幕，非场景内实物字",
+    "hints: camera=static, local_motion_ratio=0, pose_change≈0, kenburns_score=0, dup_ratio高，符合 CG 静帧/轻推或模板卡"
+  ],
+  "generator_guess": "Disney Junior 官方 3D 资产/宣传卡 + 剪映/AE 模板合成",
+  "description": "横屏室内虚化背景前，居中悬浮一张圆角白边迪士尼《米奇妙妙屋》第二季封面：蓝天绿地、米奇戴蓝白帽开红色火车头，米妮高飞唐老鸭等乘车，右上有小房子；下方叠加大号白边黑字中文标题与英文副标题。镜头基本固定，封面卡几乎静止或极轻微缩放，背景毛绒角色与病床无独立运动。",
+  "shot_size": "中景",
+  "camera_move": "固定",
+  "style": "无描边 3D CG 卡通渲染、塑料/毛绒干净材质、柔和漫射棚光、浅景深背景虚化、宣传卡平面合成质感",
+  "overlay_text": [
+    "锻炼数学逻辑思维",
+    "Exercise mathematical logical thinking"
+  ],
+  "aspects": {
+    "framing": {
+      "shot_size": "中景",
+      "camera_angle": "平视",
+      "composition": "主体封面卡居中，框中框，横屏"
+    },
+    "camera": {
+      "camera_support": "三脚架/支架固定",
+      "lens": "无法判断",
+      "speed": "正常"
+    },
+    "lighting": {
+      "location": "室内；虚拟卡通病房/儿童房场景",
+      "key_light": "不适用",
+      "light_quality": "不适用",
+      "fill_light": "不适用",
+      "rim_light": "不适用",
+      "catchlight": "不适用",
+      "practicals": "不适用",
+      "color_temp": "中性偏暖（封面）+ 冷青背景",
+      "lighting_setup": "不适用"
+    },
+    "grade": {
+      "color_grade": "高饱和卡通宣传色，封面鲜艳、背景青冷虚化"
+    }
+  },
+  "material_origin": "rendered",
+  "embedded_assets": [
+    {
+      "kind": "logo",
+      "description": "封面卡上的 Disney 标志与《米奇妙妙屋》中文标题/第二季字样",
+      "is_real_material": true
+    },
+    {
+      "kind": "ai_image",
+      "description": "居中的米奇妙妙屋第二季 3D 风格封面整图（火车与角色）",
+      "is_real_material": false
+    }
+  ],
+  "ai_edits": [],
+  "performance": null,
+  "replication": {
+    "image_prompt": "横屏中景，平视，居中一张圆角白色边框的迪士尼米奇妙妙屋第二季 3D 宣传封面：蓝天绿地小山，米奇戴蓝白条纹帽站在红色火车头上指向前方，米妮高飞唐老鸭等角色坐在黄蓝车厢，右上角小房子；背景是虚化的青绿色棋盘格地板儿童病房，左右前景有粉紫毛绒玩偶背影与白色病床栏杆，浅景深柔和棚光，无黑色描边，卡通 3D CG 干净材质",
+    "video_prompt": "镜头固定，居中的米奇妙妙屋封面卡几乎静止，仅有极轻微的整体呼吸感或定格，背景虚化毛绒与病床无独立运动，下方保持中文「锻炼数学逻辑思维」与英文副标题叠加，结束仍为同一构图",
+    "video_prompt_en": "Locked-off camera, centered Mickey Mouse Clubhouse season 2 cover card almost completely still with only tiny hold breathing, blurred plush toys and hospital beds in background stay motionless, Chinese and English title overlays remain, ends on same framing",
+    "motion_prompt": "封面卡保持锚定几乎不动，可有极轻微整体缩放呼吸，背景无运动，字幕固定",
+    "motion_prompt_en": "Cover card stays anchored nearly still with optional tiny global scale breathe, background static, titles fixed"
+  },
+  "segments": [
+    {
+      "description": "封面卡居中定格展示，无内部角色运动，仅整体静止或极轻 hold，字幕已叠在下方",
+      "replication": {
+        "video_prompt": "固定机位，米奇妙妙屋第二季封面卡居中静止展示，背景虚化不动，中英文字幕保持，整段无推拉",
+        "video_prompt_en": "Static locked shot, Mickey Mouse Clubhouse S2 cover card centered and still, blurred background frozen, bilingual titles held, no camera move",
+        "motion_prompt": "画面静止 hold，无运动",
+        "motion_prompt_en": "Hold still, no motion"
+      }
+    },
+    {
+      "description": "同一机位跳剪续段：封面卡仍居中，可能有极轻微缩放或继续静帧，字幕不变，至镜头结束",
+      "replication": {
+        "video_prompt": "同一固定机位续接，封面卡继续居中微持或极轻缩放，背景与字幕不变，结束于静止构图",
+        "video_prompt_en": "Same locked camera continues, cover card remains centered with optional tiny scale hold, background and titles unchanged, ends still",
+        "motion_prompt": "极轻微整体呼吸缩放或继续静止，无角色位移",
+        "motion_prompt_en": "Optional tiny global breathe/scale or continued hold, no character movement"
+      }
+    }
+  ],
+  "_model": "grok-4.5",
+  "_seconds": 22.6
+}

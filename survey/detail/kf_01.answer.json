@@ -1,0 +1,68 @@
+{
+  "filled": true,
+  "by": "vlm",
+  "look": "code_render .9",
+  "shots": {
+    "shot_001": {
+      "frames": {
+        "00": "first",
+        "02": "expression .85",
+        "03": "extreme .9",
+        "04": "enter .8",
+        "05": "last"
+      },
+      "missing": []
+    },
+    "shot_002": {
+      "frames": {
+        "00": "first",
+        "01": "enter .85",
+        "04": "framing .8",
+        "06": "framing .8",
+        "09": "last"
+      },
+      "missing": []
+    },
+    "shot_003": {
+      "frames": {
+        "00": "first",
+        "01": "enter .85",
+        "03": "expression .8",
+        "04": "enter .85",
+        "07": "last"
+      },
+      "missing": []
+    },
+    "shot_004": {
+      "frames": {
+        "00": "first",
+        "02": "enter .85",
+        "04": "enter .85",
+        "07": "last"
+      },
+      "missing": []
+    },
+    "shot_005": {
+      "frames": {
+        "00": "first",
+        "01": "enter .85",
+        "04": "enter .85",
+        "05": "enter .8",
+        "06": "enter .8",
+        "09": "last"
+      },
+      "missing": []
+    },
+    "shot_008": {
+      "frames": {
+        "00": "first",
+        "01": "enter .85",
+        "03": "expression .8",
+        "04": "last"
+      },
+      "missing": []
+    }
+  },
+  "_model": "grok-4.5",
+  "_seconds": 3.3
+}

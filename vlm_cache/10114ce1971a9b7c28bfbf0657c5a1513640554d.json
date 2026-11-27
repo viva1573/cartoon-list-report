@@ -1,0 +1,82 @@
+{
+  "label_probs": {
+    "live_action": 0.0,
+    "ai_video": 0.08,
+    "avatar": 0.0,
+    "cg_3d": 0.05,
+    "code_render": 0.12,
+    "screen_capture": 0.0,
+    "still_motion": 0.55,
+    "static_hold": 0.15,
+    "anim_2d": 0.05,
+    "stop_motion": 0.0,
+    "film_footage": 0.0
+  },
+  "image_source": "graphic",
+  "evidence": [
+    "整幅为迪士尼米奇妙妙屋第二季风格的卡通封面卡：米奇火车与角色、蓝天绿丘，几何与色块稳定无形变",
+    "背景为暖黄网格上的扁平蔬果插画（草莓、橙子、番茄、南瓜、胡萝卜、苹果），无独立物理运动",
+    "时间轴多帧显示卡片仅轻微旋转/位移后趋于静止，内部角色与蔬果无骨骼或逐帧动画，符合 Ken Burns/静图推拉",
+    "底部叠加中英文字幕「5米奇妙妙屋 / 5 Mickey Wonderful House」，属后期字幕",
+    "无传感器噪声、手持呼吸、真实光影或材质沸腾；palette 丰富但 flat_ratio 极低、local_motion≈0、parallax=0"
+  ],
+  "generator_guess": "剪映/AE 模板 + 官方封面静图或矢量插画",
+  "description": "横屏暖黄网格背景上散布扁平卡通蔬果；画面中央偏左一张圆角白边的迪士尼《米奇妙妙屋》第二季封面卡（米奇开火车、米妮唐老鸭高飞等），卡片有轻微旋转/位移后基本定住；底部居中黑描边白字中英标题。景别为全景图形排版，运镜近似固定或极微 Ken Burns，无内部角色表演。",
+  "shot_size": "全景",
+  "camera_move": "固定",
+  "style": "2D 扁平插画/儿童卡通封面质感；平涂色块无描边线稿游移、蔬果与角色印刷级平滑；柔和均匀铺光无强投影；无真实镜头光学散景，整体像印刷品+后期合成",
+  "overlay_text": [
+    "5米奇妙妙屋",
+    "5 Mickey Wonderful House"
+  ],
+  "aspects": {
+    "framing": {
+      "shot_size": "全景",
+      "camera_angle": "平视",
+      "composition": "封面卡略偏左居中，蔬果散落四周，横屏留白网格背景"
+    },
+    "camera": {
+      "camera_support": "无法判断",
+      "lens": "无法判断",
+      "speed": "正常"
+    },
+    "lighting": {
+      "location": "不适用",
+      "key_light": "不适用",
+      "light_quality": "不适用",
+      "fill_light": "不适用",
+      "rim_light": "不适用",
+      "catchlight": "不适用",
+      "practicals": "不适用",
+      "color_temp": "暖",
+      "lighting_setup": "不适用"
+    },
+    "grade": {
+      "color_grade": "高饱和儿童卡通暖黄调，平涂鲜艳无电影调色"
+    }
+  },
+  "material_origin": "mixed",
+  "embedded_assets": [
+    {
+      "kind": "logo",
+      "description": "封面卡上的 Disney 与米奇妙妙屋第二季官方标题/角色插画",
+      "is_real_material": true
+    },
+    {
+      "kind": "ai_image",
+      "description": "背景扁平蔬果与南瓜等装饰插画（或同源矢量/模板素材）",
+      "is_real_material": false
+    }
+  ],
+  "ai_edits": [],
+  "performance": null,
+  "replication": {
+    "image_prompt": "横屏儿童卡通平面设计：暖黄细网格背景，四周散落扁平平涂蔬果（红草莓、切开的橙子、红番茄、橙色南瓜、胡萝卜、红苹果），中央略偏左一张圆角白边竖版迪士尼米奇妙妙屋第二季封面卡，卡上蓝天绿丘、米奇戴厨师帽开红色火车、米妮唐老鸭高飞等角色，印刷级平滑色块无黑色描边游移，柔和均匀亮光，底部预留字幕区",
+    "video_prompt": "静图为主的轻微动效：封面卡片从轻微倾斜缓慢回正并几乎定住，背景蔬果保持静止或极微浮动，无角色肢体动画，镜头固定，结束时卡片稳定居中偏左，底部字幕常驻",
+    "video_prompt_en": "Mostly still graphic shot: the Mickey Mouse Clubhouse season-2 cover card gently rotates from a slight tilt back to upright and holds, background flat fruit illustrations stay still or barely float, no character body animation, locked camera, ends with the card stable slightly left of center and bottom titles on",
+    "motion_prompt": "卡片轻微回正后定住，背景蔬果几乎不动，镜头固定",
+    "motion_prompt_en": "Card eases from slight tilt to upright hold; background fruits nearly static; camera locked"
+  },
+  "_model": "grok-4.5",
+  "_seconds": 17.4
+}
